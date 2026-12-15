@@ -51,7 +51,7 @@ The dashboard presents the following key indicators:
 
 ## Dashboard Preview
 
-The dashboard is available in the `Dashboard.pdf` file included in this repository.
+The dashboard is available in the `📊 View Betting Addiction Dashboard (PDF)` file included in this repository.
 
 ## Project Files
 
