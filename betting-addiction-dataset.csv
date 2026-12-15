@@ -1,0 +1,2001 @@
+﻿ID,Age_Group,Gender,Avg_Weekly_Bets,Avg_Bet_Amount ($),Monthly_Income ($),%_Income_Spent_on_Betting,Hours_Spent_Betting_Per_Week,Addiction_Level (1–10),Most_Used_Betting_App,Has_Financial_Debt,Affected_Work_Life,Relationship_Strained,Years_Betting,Awareness_of_Risk,Stopped_Betting_Before,Region
+1,Youth (18–25),Male,16,51.99,1225,5.3,15,2,1xBet,Yes,Yes,No,5,High,No,Port Harcourt
+2,Youth (18–25),Male,8,48.12,306,23.5,10,6,Bet9ja,Yes,No,Yes,4,Medium,Yes,Abuja
+3,Adult (26–40),Male,17,55.2,1381,31.3,12,8,1xBet,Yes,No,No,11,High,No,Enugu
+4,Adult (26–40),Male,20,17.62,1488,7.5,11,10,SportyBet,Yes,Yes,No,6,Low,No,Ibadan
+5,Adult (26–40),Male,19,18.62,1485,32.9,9,5,BetKing,Yes,No,Yes,3,Medium,Yes,Kano
+6,Old (41–60),Female,7,35.75,787,25.5,3,4,Bet9ja,No,Yes,Yes,11,Medium,Yes,Kano
+7,Old (41–60),Female,9,19.54,1151,4,10,8,Bet9ja,Yes,Yes,No,3,High,Yes,Ibadan
+8,Adult (26–40),Female,5,37.83,1012,15.1,12,10,NairaBet,Yes,Yes,Yes,4,Medium,No,Lagos
+9,Old (41–60),Female,15,41.6,811,16.9,19,7,SportyBet,No,Yes,Yes,4,Low,Yes,Abuja
+10,Adult (26–40),Male,7,26.01,432,32.5,10,8,SportyBet,Yes,No,Yes,10,Medium,Yes,Port Harcourt
+11,Old (41–60),Male,21,41.52,1495,19.8,19,3,NairaBet,No,Yes,Yes,4,High,No,Lagos
+12,Youth (18–25),Male,16,41.28,827,28.7,4,6,BetKing,Yes,Yes,No,3,Medium,Yes,Enugu
+13,Old (41–60),Male,19,12.27,681,14.3,4,5,SportyBet,Yes,Yes,Yes,9,High,No,Kano
+14,Youth (18–25),Female,17,24.93,903,14.1,14,8,Betway,No,No,No,4,Medium,No,Lagos
+15,Old (41–60),Male,5,28.49,830,30.2,17,8,SportyBet,Yes,No,No,10,Medium,Yes,Ibadan
+16,Old (41–60),Male,19,31.32,1312,15.7,6,8,Betway,Yes,Yes,Yes,4,Medium,No,Abuja
+17,Old (41–60),Male,14,41.9,485,6.9,14,3,SportyBet,No,No,No,11,High,No,Port Harcourt
+18,Adult (26–40),Male,11,24.38,470,29,17,3,Betway,Yes,No,Yes,9,Low,No,Abuja
+19,Old (41–60),Female,18,56.31,1374,13.7,5,10,Betway,Yes,Yes,Yes,3,Low,No,Ibadan
+20,Adult (26–40),Female,25,11.66,537,19,14,5,BetKing,Yes,No,Yes,7,Low,No,Abuja
+21,Adult (26–40),Male,22,18.41,1408,28.1,1,9,SportyBet,Yes,Yes,No,11,High,No,Abuja
+22,Youth (18–25),Female,17,28.01,1219,13.2,19,6,SportyBet,Yes,No,Yes,4,Medium,Yes,Enugu
+23,Adult (26–40),Male,8,59.82,423,26.4,4,6,BetKing,No,Yes,Yes,10,Low,No,Abuja
+24,Youth (18–25),Male,12,24.09,1343,19.9,9,6,Bet9ja,Yes,No,Yes,5,Low,No,Ibadan
+25,Adult (26–40),Female,11,15.74,1189,21.7,10,10,Bet9ja,No,No,Yes,11,High,No,Lagos
+26,Youth (18–25),Female,23,23.83,575,23.9,8,7,BetKing,Yes,No,Yes,2,High,No,Kano
+27,Adult (26–40),Female,23,30.06,397,22.6,8,3,Bet9ja,Yes,No,Yes,6,Medium,Yes,Lagos
+28,Adult (26–40),Male,24,20.02,764,25.2,5,10,Bet9ja,No,Yes,Yes,2,Low,Yes,Kano
+29,Youth (18–25),Male,22,13.35,454,29.7,3,6,1xBet,Yes,Yes,Yes,3,Low,No,Abuja
+30,Youth (18–25),Male,8,50.12,1350,11.1,17,8,BetKing,Yes,Yes,Yes,2,Low,Yes,Kano
+31,Adult (26–40),Male,4,36.76,1062,22.9,11,7,Betway,Yes,No,Yes,1,Low,No,Lagos
+32,Youth (18–25),Male,8,11.99,343,18.1,19,9,1xBet,No,No,No,7,Medium,Yes,Abuja
+33,Old (41–60),Male,1,43.71,402,28.2,6,1,NairaBet,Yes,Yes,No,3,Medium,No,Ibadan
+34,Old (41–60),Female,2,24.55,433,33.8,3,10,1xBet,Yes,Yes,No,1,Low,Yes,Abuja
+35,Youth (18–25),Male,20,57,508,28.4,14,8,Bet9ja,No,Yes,No,8,Medium,Yes,Lagos
+36,Old (41–60),Female,14,52.18,937,10.2,3,1,Betway,Yes,Yes,Yes,9,High,No,Enugu
+37,Youth (18–25),Male,8,52.86,842,4.3,16,2,SportyBet,No,Yes,Yes,11,High,Yes,Port Harcourt
+38,Adult (26–40),Female,5,15.67,582,13,16,4,Bet9ja,Yes,Yes,No,5,High,Yes,Port Harcourt
+39,Youth (18–25),Female,10,30.81,1376,33.5,18,1,SportyBet,Yes,No,Yes,1,High,Yes,Abuja
+40,Old (41–60),Female,23,19.99,1047,25.6,8,6,1xBet,No,Yes,Yes,4,High,Yes,Ibadan
+41,Youth (18–25),Female,23,22.66,1455,16.5,17,3,SportyBet,No,Yes,Yes,8,Low,Yes,Enugu
+42,Adult (26–40),Female,24,17.56,1342,12,15,10,Betway,Yes,Yes,Yes,7,Medium,Yes,Port Harcourt
+43,Old (41–60),Female,2,24.77,1478,17.3,14,6,Bet9ja,No,No,No,6,Low,No,Kano
+44,Youth (18–25),Male,8,14.09,655,10.9,9,6,Betway,No,Yes,Yes,12,Medium,No,Ibadan
+45,Youth (18–25),Male,2,21.4,564,10.2,16,10,Bet9ja,No,Yes,Yes,3,High,Yes,Port Harcourt
+46,Adult (26–40),Female,9,58.75,1472,16.8,11,4,1xBet,Yes,Yes,Yes,7,Low,Yes,Ibadan
+47,Old (41–60),Female,19,13.13,844,4.5,20,9,Betway,No,Yes,No,9,Low,Yes,Port Harcourt
+48,Youth (18–25),Male,24,26.11,562,25.4,4,7,SportyBet,No,No,Yes,10,Low,Yes,Enugu
+49,Youth (18–25),Female,9,55.59,846,29.2,16,2,Betway,No,No,Yes,3,Low,Yes,Port Harcourt
+50,Adult (26–40),Male,15,15.73,785,31.7,3,5,NairaBet,Yes,No,No,4,Medium,No,Ibadan
+51,Adult (26–40),Male,14,28.05,897,5.6,5,9,Bet9ja,No,No,No,10,Low,Yes,Abuja
+52,Old (41–60),Female,24,42.38,1480,9.2,14,8,SportyBet,Yes,No,Yes,1,High,Yes,Enugu
+53,Youth (18–25),Male,7,31.64,707,23.8,14,8,BetKing,Yes,Yes,No,7,Low,Yes,Kano
+54,Adult (26–40),Male,18,45.75,1043,3.9,9,3,NairaBet,Yes,Yes,No,4,Low,No,Port Harcourt
+55,Youth (18–25),Male,6,16.66,317,16.2,8,1,Bet9ja,No,Yes,Yes,7,Medium,Yes,Kano
+56,Youth (18–25),Female,10,41.85,921,13.6,9,2,1xBet,Yes,Yes,No,4,Low,Yes,Enugu
+57,Adult (26–40),Male,6,50.63,952,24.5,15,4,Bet9ja,No,Yes,Yes,9,Low,No,Port Harcourt
+58,Old (41–60),Female,9,16.29,1061,26.7,7,8,Bet9ja,No,Yes,Yes,4,Low,Yes,Port Harcourt
+59,Old (41–60),Female,18,59.42,381,9,18,9,Bet9ja,Yes,Yes,No,7,Low,No,Enugu
+60,Adult (26–40),Male,19,51.28,495,24.8,4,10,1xBet,Yes,No,No,11,Low,No,Lagos
+61,Old (41–60),Male,20,35.17,732,10.3,8,9,BetKing,Yes,Yes,No,1,Medium,Yes,Port Harcourt
+62,Adult (26–40),Female,5,21.56,1195,28.1,10,10,SportyBet,Yes,No,No,11,High,Yes,Port Harcourt
+63,Old (41–60),Male,23,59.52,1246,31.6,9,9,Bet9ja,No,Yes,No,1,Low,No,Enugu
+64,Old (41–60),Male,20,36.28,1228,5.3,15,6,1xBet,No,No,No,10,High,Yes,Enugu
+65,Adult (26–40),Female,24,43.91,750,10.7,4,10,Betway,Yes,No,No,1,Medium,No,Ibadan
+66,Adult (26–40),Female,20,49.94,1088,7.4,15,7,Bet9ja,Yes,Yes,No,10,Low,No,Kano
+67,Adult (26–40),Male,23,47.53,1109,11.6,11,1,BetKing,No,Yes,No,8,Medium,No,Kano
+68,Youth (18–25),Male,20,15.3,471,22.4,13,1,NairaBet,Yes,Yes,Yes,12,Low,Yes,Kano
+69,Adult (26–40),Male,19,15.24,1080,7.7,9,3,Bet9ja,Yes,Yes,Yes,1,Low,Yes,Port Harcourt
+70,Youth (18–25),Female,1,22.64,1491,3.7,11,2,1xBet,Yes,Yes,Yes,12,Low,No,Enugu
+71,Old (41–60),Male,22,17.67,1426,9.1,9,10,SportyBet,Yes,No,Yes,5,Low,Yes,Ibadan
+72,Adult (26–40),Male,12,59.48,811,32.1,10,7,NairaBet,Yes,No,No,7,High,No,Ibadan
+73,Old (41–60),Female,1,23.17,470,10.7,11,4,NairaBet,Yes,No,Yes,4,Medium,Yes,Abuja
+74,Adult (26–40),Male,7,33.72,1248,8,13,6,BetKing,Yes,Yes,Yes,8,Low,Yes,Lagos
+75,Youth (18–25),Female,18,41.94,1082,19.8,13,8,Betway,Yes,No,No,1,Medium,No,Ibadan
+76,Youth (18–25),Male,21,28.94,340,12,18,7,1xBet,No,Yes,Yes,6,High,Yes,Ibadan
+77,Adult (26–40),Female,9,18.37,1027,19.1,12,5,1xBet,Yes,Yes,No,6,Medium,Yes,Ibadan
+78,Youth (18–25),Male,23,32.3,1047,27.4,15,10,Betway,No,No,No,12,Low,No,Enugu
+79,Adult (26–40),Male,14,22.93,528,5.3,3,3,Bet9ja,No,No,Yes,7,Low,No,Kano
+80,Adult (26–40),Female,3,13.48,1127,10.8,10,2,1xBet,Yes,No,Yes,5,High,Yes,Abuja
+81,Adult (26–40),Female,8,27.32,1393,25.2,6,10,Bet9ja,Yes,Yes,No,10,Low,Yes,Ibadan
+82,Youth (18–25),Male,21,16.12,1499,12.5,5,2,Bet9ja,Yes,No,Yes,8,High,Yes,Abuja
+83,Adult (26–40),Male,25,50.1,472,9.4,13,7,Betway,Yes,No,Yes,7,High,No,Enugu
+84,Youth (18–25),Female,21,21.2,496,34.1,6,2,Bet9ja,Yes,Yes,No,1,Medium,Yes,Lagos
+85,Old (41–60),Female,21,22.55,1454,13.9,16,4,Betway,Yes,Yes,No,9,Medium,Yes,Lagos
+86,Old (41–60),Female,25,24.47,393,7.8,1,6,BetKing,Yes,Yes,No,2,High,No,Ibadan
+87,Old (41–60),Male,7,28.3,527,20.4,10,2,SportyBet,Yes,Yes,Yes,9,Low,Yes,Abuja
+88,Old (41–60),Female,16,36.98,1426,3.1,7,8,BetKing,No,No,Yes,7,Medium,No,Ibadan
+89,Old (41–60),Male,23,36.23,398,22.7,16,2,Betway,No,No,No,3,High,No,Kano
+90,Old (41–60),Male,7,26.31,895,14.4,16,9,SportyBet,Yes,Yes,No,6,Medium,No,Lagos
+91,Adult (26–40),Male,3,18.24,732,25.6,15,8,NairaBet,No,Yes,No,1,Low,No,Port Harcourt
+92,Adult (26–40),Female,6,41.23,1416,29.2,2,7,Betway,No,Yes,Yes,5,Medium,Yes,Ibadan
+93,Old (41–60),Male,5,49.73,384,7.8,14,9,BetKing,No,Yes,No,3,Low,Yes,Port Harcourt
+94,Adult (26–40),Male,12,27.27,1100,7,3,8,NairaBet,No,Yes,Yes,3,Low,Yes,Kano
+95,Adult (26–40),Male,22,52.86,527,31.8,16,9,NairaBet,Yes,Yes,No,1,Low,No,Ibadan
+96,Youth (18–25),Male,24,18.58,335,10.7,10,5,1xBet,No,No,No,8,High,Yes,Abuja
+97,Youth (18–25),Female,8,22.57,868,15.2,3,4,NairaBet,Yes,No,No,3,Low,Yes,Kano
+98,Old (41–60),Female,16,24.28,534,10.5,3,2,1xBet,No,Yes,No,9,Medium,Yes,Lagos
+99,Adult (26–40),Female,13,27.5,601,13.1,18,9,1xBet,No,Yes,Yes,9,High,No,Lagos
+100,Adult (26–40),Male,4,34.59,399,33.6,6,3,Betway,No,Yes,No,5,Low,No,Abuja
+101,Old (41–60),Female,15,23.71,827,15.3,18,8,Bet9ja,No,Yes,Yes,4,Medium,Yes,Abuja
+102,Old (41–60),Female,3,36.68,606,12.3,6,8,SportyBet,No,No,Yes,11,Medium,No,Port Harcourt
+103,Adult (26–40),Female,24,38.17,616,16.7,6,7,BetKing,Yes,No,No,9,Low,No,Lagos
+104,Old (41–60),Female,1,58.78,1332,32.7,16,8,NairaBet,No,Yes,Yes,9,Low,No,Lagos
+105,Adult (26–40),Female,5,26.8,898,22.6,7,9,BetKing,No,No,No,8,Medium,Yes,Abuja
+106,Adult (26–40),Male,9,48.09,1175,10.1,6,9,NairaBet,No,No,Yes,12,Low,No,Port Harcourt
+107,Old (41–60),Male,7,36.88,1225,31.6,11,1,BetKing,Yes,Yes,No,10,Low,Yes,Kano
+108,Adult (26–40),Female,25,16.79,334,27.5,17,8,Bet9ja,No,No,Yes,5,High,No,Enugu
+109,Adult (26–40),Female,15,33.61,445,24.1,2,9,BetKing,Yes,No,No,4,Medium,No,Enugu
+110,Youth (18–25),Male,4,46.02,791,31.9,11,9,1xBet,Yes,Yes,No,10,High,No,Kano
+111,Youth (18–25),Male,16,40.48,1310,22.1,18,2,NairaBet,No,Yes,Yes,4,High,No,Enugu
+112,Youth (18–25),Female,15,17.73,881,9.9,18,10,1xBet,Yes,No,No,8,High,No,Abuja
+113,Youth (18–25),Female,1,21.4,669,3.6,9,2,1xBet,Yes,No,No,9,High,Yes,Port Harcourt
+114,Adult (26–40),Female,11,28.52,1028,3.1,15,1,Bet9ja,No,Yes,Yes,2,High,No,Kano
+115,Old (41–60),Male,24,25,941,16.8,4,8,Bet9ja,Yes,No,Yes,6,High,Yes,Abuja
+116,Youth (18–25),Male,3,30.18,1341,5.8,16,4,SportyBet,Yes,Yes,No,11,High,No,Lagos
+117,Adult (26–40),Male,5,37.15,784,12,2,2,Betway,Yes,Yes,Yes,4,Medium,No,Enugu
+118,Adult (26–40),Male,25,38.69,1265,16.3,7,8,NairaBet,Yes,Yes,No,3,High,Yes,Enugu
+119,Adult (26–40),Female,11,21,811,20.1,4,6,1xBet,Yes,Yes,Yes,12,Medium,Yes,Port Harcourt
+120,Youth (18–25),Male,20,13.7,750,6.9,8,10,NairaBet,Yes,Yes,Yes,1,Low,No,Ibadan
+121,Youth (18–25),Female,15,12.01,682,28.7,12,1,SportyBet,Yes,Yes,Yes,9,High,No,Kano
+122,Old (41–60),Male,14,58.8,573,23.9,8,1,NairaBet,Yes,No,Yes,5,Medium,Yes,Enugu
+123,Youth (18–25),Female,17,46.86,1316,7.2,8,7,Betway,Yes,No,No,2,Medium,Yes,Kano
+124,Adult (26–40),Male,12,46.92,1279,20.8,1,5,BetKing,Yes,No,Yes,10,Medium,Yes,Abuja
+125,Youth (18–25),Female,15,21.65,1085,35,7,7,SportyBet,Yes,No,No,3,Low,No,Kano
+126,Adult (26–40),Male,23,19.35,519,17.1,18,2,BetKing,Yes,Yes,No,5,Low,No,Lagos
+127,Old (41–60),Male,11,52.82,1262,12.1,17,5,NairaBet,Yes,No,Yes,1,Medium,No,Lagos
+128,Adult (26–40),Female,22,42.07,347,14.8,15,6,Bet9ja,Yes,Yes,No,7,Low,No,Lagos
+129,Old (41–60),Female,20,53.46,616,16.2,19,7,BetKing,Yes,Yes,No,11,Medium,Yes,Abuja
+130,Youth (18–25),Female,17,43.37,1147,26.6,4,6,SportyBet,Yes,Yes,Yes,7,Low,Yes,Lagos
+131,Old (41–60),Female,4,36.53,665,23.3,4,4,SportyBet,No,Yes,No,1,Low,Yes,Port Harcourt
+132,Adult (26–40),Female,22,17.39,315,11.6,8,7,SportyBet,Yes,Yes,No,6,Low,No,Lagos
+133,Adult (26–40),Male,15,52.69,1057,10.5,10,2,Bet9ja,Yes,Yes,No,1,Medium,No,Enugu
+134,Old (41–60),Male,12,44.35,774,5.9,7,6,SportyBet,Yes,No,Yes,10,Low,Yes,Enugu
+135,Youth (18–25),Female,13,47.51,556,11.8,20,8,BetKing,Yes,No,Yes,8,High,Yes,Port Harcourt
+136,Youth (18–25),Male,24,31.69,1267,11.1,6,5,1xBet,No,No,Yes,1,High,Yes,Abuja
+137,Adult (26–40),Female,18,24.48,868,32.6,10,2,BetKing,Yes,Yes,No,1,High,Yes,Abuja
+138,Adult (26–40),Female,19,47.99,926,6.7,14,9,SportyBet,No,No,No,9,Medium,No,Abuja
+139,Old (41–60),Female,6,24.33,819,21.3,2,10,Bet9ja,No,No,No,4,High,No,Enugu
+140,Old (41–60),Female,13,18.65,965,18.7,9,1,1xBet,Yes,No,No,11,Medium,Yes,Enugu
+141,Old (41–60),Female,19,50.77,952,19.5,14,7,BetKing,Yes,Yes,Yes,2,Low,No,Port Harcourt
+142,Old (41–60),Female,22,27.31,308,21.9,14,5,Betway,Yes,Yes,No,2,Medium,Yes,Kano
+143,Youth (18–25),Female,4,25.01,1151,6.2,11,8,Bet9ja,Yes,No,No,9,Low,Yes,Port Harcourt
+144,Adult (26–40),Female,7,42.35,658,17.6,17,5,Betway,Yes,No,No,11,Medium,Yes,Ibadan
+145,Old (41–60),Male,15,58.33,689,7.9,2,10,BetKing,Yes,No,Yes,7,Medium,Yes,Port Harcourt
+146,Old (41–60),Female,21,37.09,872,22.3,13,2,1xBet,No,Yes,No,2,High,Yes,Ibadan
+147,Adult (26–40),Male,25,29.48,811,32.6,12,8,BetKing,No,No,No,7,Low,Yes,Port Harcourt
+148,Adult (26–40),Male,22,34.67,945,17,4,6,Bet9ja,Yes,Yes,Yes,12,High,No,Kano
+149,Adult (26–40),Male,22,42.34,735,21.3,20,5,BetKing,Yes,No,Yes,7,Low,Yes,Ibadan
+150,Adult (26–40),Male,13,53.66,548,25,11,8,BetKing,Yes,No,No,10,Low,No,Lagos
+151,Old (41–60),Female,24,17.89,1330,8.4,3,5,1xBet,No,Yes,Yes,6,Low,Yes,Lagos
+152,Old (41–60),Male,6,29.24,662,29.3,4,1,NairaBet,Yes,No,No,10,Medium,Yes,Ibadan
+153,Old (41–60),Female,13,41.04,1211,29.6,20,10,SportyBet,No,Yes,No,5,High,Yes,Kano
+154,Youth (18–25),Male,15,30.31,1443,14.9,11,4,1xBet,Yes,No,No,12,Low,Yes,Port Harcourt
+155,Old (41–60),Male,6,49.58,1106,3.9,14,9,SportyBet,No,Yes,No,4,Low,Yes,Abuja
+156,Adult (26–40),Female,3,55.64,1306,19.9,17,5,1xBet,Yes,Yes,No,12,High,Yes,Enugu
+157,Youth (18–25),Male,3,49.29,1328,32.1,5,7,SportyBet,Yes,No,Yes,12,High,No,Abuja
+158,Adult (26–40),Female,16,25.59,434,20.2,16,6,BetKing,Yes,Yes,Yes,1,Low,Yes,Port Harcourt
+159,Adult (26–40),Male,22,12.94,532,29.4,14,10,BetKing,No,Yes,Yes,2,High,Yes,Ibadan
+160,Adult (26–40),Male,7,29.55,678,34.5,8,5,Betway,Yes,Yes,No,9,High,Yes,Ibadan
+161,Old (41–60),Male,12,53.36,1338,7.2,9,9,BetKing,No,Yes,Yes,7,Medium,No,Ibadan
+162,Old (41–60),Male,6,29.56,629,6.5,3,2,NairaBet,Yes,Yes,No,2,Low,Yes,Ibadan
+163,Old (41–60),Female,16,38.92,1261,18.7,17,7,BetKing,No,Yes,Yes,2,High,Yes,Enugu
+164,Old (41–60),Female,17,20.31,572,8.1,14,4,BetKing,Yes,Yes,No,6,Low,No,Kano
+165,Youth (18–25),Female,16,46.46,472,20.4,17,5,Betway,Yes,Yes,Yes,5,High,No,Abuja
+166,Youth (18–25),Male,23,29.92,994,11.1,1,2,BetKing,No,Yes,No,9,High,Yes,Ibadan
+167,Adult (26–40),Female,14,59.74,761,27.1,9,1,SportyBet,Yes,Yes,No,2,High,No,Port Harcourt
+168,Old (41–60),Male,17,27.63,1293,13.2,5,10,NairaBet,Yes,No,No,12,Low,No,Lagos
+169,Youth (18–25),Female,16,23.3,419,20.8,19,10,Bet9ja,No,No,No,7,Low,No,Kano
+170,Old (41–60),Male,2,36.66,1107,4.1,9,4,1xBet,Yes,No,No,8,Low,Yes,Kano
+171,Youth (18–25),Female,9,36.02,657,19.4,11,8,1xBet,No,Yes,No,2,Low,No,Kano
+172,Adult (26–40),Male,19,35.22,1441,34.8,6,4,Bet9ja,No,No,No,3,Medium,No,Enugu
+173,Old (41–60),Male,3,38.57,889,10,9,6,Betway,Yes,No,No,1,Medium,Yes,Abuja
+174,Old (41–60),Male,10,36.04,1274,31.7,5,2,NairaBet,No,No,Yes,7,High,Yes,Port Harcourt
+175,Youth (18–25),Male,4,14.06,701,13.5,10,9,Bet9ja,No,No,Yes,4,High,Yes,Lagos
+176,Adult (26–40),Female,6,43.88,668,33.1,15,5,BetKing,No,No,Yes,2,Medium,Yes,Lagos
+177,Adult (26–40),Male,11,58.06,333,7.2,18,2,Betway,Yes,Yes,No,8,Medium,No,Ibadan
+178,Old (41–60),Male,10,32.2,1172,30.4,13,6,NairaBet,Yes,Yes,Yes,2,Low,Yes,Kano
+179,Adult (26–40),Male,14,19.15,1400,32,7,1,Bet9ja,Yes,No,No,9,Low,No,Ibadan
+180,Old (41–60),Female,4,50.58,1137,20.5,12,4,BetKing,Yes,No,Yes,3,High,Yes,Abuja
+181,Youth (18–25),Female,3,43.29,711,12.1,10,7,1xBet,Yes,No,No,4,Medium,No,Port Harcourt
+182,Youth (18–25),Female,16,26.45,302,28.4,19,9,Bet9ja,No,Yes,Yes,5,Medium,No,Ibadan
+183,Youth (18–25),Female,13,52.08,810,22,6,10,BetKing,Yes,Yes,No,5,Medium,Yes,Enugu
+184,Old (41–60),Male,6,37.98,809,15.2,16,4,Bet9ja,No,No,No,10,Medium,No,Enugu
+185,Old (41–60),Female,23,36.93,1208,5.4,4,9,SportyBet,No,No,No,6,Medium,No,Lagos
+186,Youth (18–25),Male,19,20.71,1438,12,10,6,NairaBet,No,No,Yes,3,Low,Yes,Abuja
+187,Youth (18–25),Female,8,54.03,746,30.1,9,2,1xBet,Yes,Yes,No,8,High,Yes,Ibadan
+188,Youth (18–25),Female,9,25.14,1335,15.7,12,6,BetKing,Yes,No,No,5,Low,Yes,Kano
+189,Adult (26–40),Female,18,50.07,1193,10.2,9,2,BetKing,Yes,No,Yes,6,Medium,No,Port Harcourt
+190,Old (41–60),Female,11,39.66,358,12.6,3,3,BetKing,No,Yes,Yes,8,High,No,Kano
+191,Adult (26–40),Male,4,46.73,1479,28.1,3,7,1xBet,No,Yes,Yes,2,High,Yes,Kano
+192,Adult (26–40),Male,9,31.98,625,28.8,16,4,SportyBet,Yes,Yes,Yes,10,High,No,Kano
+193,Old (41–60),Female,17,37.07,1237,10.4,15,3,Betway,No,Yes,Yes,1,Medium,Yes,Port Harcourt
+194,Adult (26–40),Male,12,57.4,1168,13.3,6,2,SportyBet,No,Yes,No,4,Low,Yes,Ibadan
+195,Youth (18–25),Female,24,51.94,1038,15.4,16,4,Betway,Yes,No,Yes,3,Low,No,Port Harcourt
+196,Old (41–60),Female,20,34.89,674,6.6,1,3,NairaBet,Yes,Yes,No,12,Medium,No,Enugu
+197,Old (41–60),Female,3,45.88,929,11.1,11,2,Betway,No,Yes,Yes,9,Medium,No,Abuja
+198,Old (41–60),Female,11,59.38,517,11.8,6,1,Betway,Yes,No,Yes,11,Low,No,Ibadan
+199,Youth (18–25),Female,14,43.08,686,11.5,12,2,SportyBet,Yes,No,Yes,7,Medium,Yes,Enugu
+200,Adult (26–40),Female,24,54.98,670,12.4,4,3,Bet9ja,Yes,Yes,No,1,Medium,No,Kano
+201,Youth (18–25),Female,1,27.93,925,33.5,13,4,SportyBet,No,No,Yes,12,Medium,Yes,Kano
+202,Youth (18–25),Female,24,39.46,1108,24.8,1,8,1xBet,No,No,No,8,Low,Yes,Port Harcourt
+203,Youth (18–25),Male,7,53.07,754,7.2,15,1,1xBet,Yes,Yes,No,8,Low,Yes,Enugu
+204,Old (41–60),Male,7,27.59,1046,4.5,17,3,Bet9ja,Yes,Yes,Yes,1,High,No,Ibadan
+205,Youth (18–25),Male,1,46.97,341,25,7,1,Betway,Yes,Yes,No,9,Low,Yes,Kano
+206,Old (41–60),Female,18,26.38,1065,5.5,6,4,BetKing,No,Yes,No,1,High,No,Lagos
+207,Adult (26–40),Male,11,32.75,976,13.6,12,4,NairaBet,No,No,Yes,5,Low,No,Kano
+208,Old (41–60),Female,19,53.93,977,16.7,18,6,BetKing,No,Yes,Yes,8,High,No,Abuja
+209,Adult (26–40),Female,16,51.87,387,23.6,10,1,BetKing,Yes,No,Yes,7,High,Yes,Port Harcourt
+210,Old (41–60),Male,18,54.57,585,9.9,16,7,SportyBet,Yes,No,Yes,6,Medium,Yes,Enugu
+211,Youth (18–25),Male,15,41.13,1367,28.2,14,10,Bet9ja,No,Yes,No,3,High,Yes,Kano
+212,Old (41–60),Male,18,45.52,319,31.8,4,4,NairaBet,Yes,Yes,No,5,Medium,No,Enugu
+213,Old (41–60),Male,15,40.25,1476,7.7,4,7,Betway,No,No,Yes,11,High,No,Lagos
+214,Adult (26–40),Male,7,44.74,1302,22.7,11,3,1xBet,No,No,No,10,Low,Yes,Abuja
+215,Youth (18–25),Female,12,52.76,1474,8,17,2,Betway,Yes,No,Yes,12,High,Yes,Port Harcourt
+216,Adult (26–40),Female,9,10.61,823,21.9,7,1,1xBet,Yes,Yes,Yes,7,High,No,Kano
+217,Old (41–60),Female,13,51.68,345,11.9,8,6,Betway,No,No,Yes,3,High,Yes,Port Harcourt
+218,Old (41–60),Female,9,51.92,353,34.1,14,3,1xBet,No,No,Yes,9,Low,No,Abuja
+219,Youth (18–25),Female,15,47.04,1130,4.8,17,3,SportyBet,No,Yes,Yes,11,High,No,Enugu
+220,Adult (26–40),Male,21,14.42,631,34.8,19,8,Bet9ja,No,No,No,6,Low,Yes,Kano
+221,Youth (18–25),Female,12,11.2,606,28.5,10,3,SportyBet,Yes,No,Yes,2,High,Yes,Ibadan
+222,Old (41–60),Male,21,25.46,1250,20.8,20,9,1xBet,Yes,Yes,Yes,10,Medium,No,Abuja
+223,Adult (26–40),Female,5,14.47,872,33.3,5,10,1xBet,No,No,Yes,12,Medium,Yes,Enugu
+224,Youth (18–25),Male,24,18.78,992,23.5,1,10,1xBet,Yes,No,No,6,High,No,Enugu
+225,Old (41–60),Male,23,14.6,448,7.2,11,4,BetKing,No,No,No,4,Low,Yes,Kano
+226,Adult (26–40),Female,25,49.96,1463,32.1,19,6,SportyBet,Yes,Yes,No,7,Medium,Yes,Enugu
+227,Adult (26–40),Female,8,59.8,469,6.4,13,9,Bet9ja,No,Yes,No,12,Low,No,Kano
+228,Old (41–60),Female,14,52.19,571,19.6,16,7,NairaBet,Yes,No,No,6,Low,Yes,Port Harcourt
+229,Adult (26–40),Female,7,33.76,1095,27.1,12,5,SportyBet,Yes,No,No,7,Medium,Yes,Kano
+230,Old (41–60),Female,21,59.45,972,7.1,18,8,1xBet,Yes,No,No,10,Medium,No,Port Harcourt
+231,Old (41–60),Male,1,31.91,525,25.6,20,10,Betway,Yes,Yes,No,11,Low,Yes,Lagos
+232,Adult (26–40),Female,11,22,1261,4.1,6,8,Betway,Yes,No,Yes,6,Low,No,Abuja
+233,Old (41–60),Male,17,57,736,22.1,8,4,NairaBet,Yes,No,No,5,Medium,Yes,Port Harcourt
+234,Adult (26–40),Male,10,45.44,436,31.4,12,7,Bet9ja,No,No,Yes,12,Medium,No,Abuja
+235,Old (41–60),Female,22,39.63,418,24.2,8,2,SportyBet,Yes,Yes,No,3,Low,Yes,Lagos
+236,Old (41–60),Female,2,43.35,420,33.5,20,4,BetKing,Yes,No,No,7,Low,No,Abuja
+237,Old (41–60),Female,1,22.2,520,30.4,1,6,1xBet,Yes,Yes,No,10,Low,No,Enugu
+238,Adult (26–40),Male,24,45.72,332,23,20,7,Bet9ja,Yes,No,Yes,3,Low,Yes,Enugu
+239,Youth (18–25),Male,25,27.46,336,6.3,18,4,BetKing,Yes,No,No,5,Low,Yes,Lagos
+240,Youth (18–25),Female,20,26.25,795,15.1,5,9,Betway,Yes,Yes,No,12,High,Yes,Port Harcourt
+241,Youth (18–25),Female,8,50.48,1469,8,6,4,Betway,No,Yes,No,3,Low,No,Kano
+242,Youth (18–25),Female,23,56.81,1245,26.6,10,6,1xBet,No,No,No,10,High,No,Ibadan
+243,Youth (18–25),Male,4,32.97,848,7.8,14,6,Bet9ja,Yes,Yes,Yes,11,Low,Yes,Lagos
+244,Old (41–60),Female,5,44.95,607,13.8,12,4,SportyBet,Yes,Yes,Yes,10,Low,No,Lagos
+245,Adult (26–40),Male,24,55.42,337,9.8,10,2,1xBet,Yes,No,Yes,3,Medium,No,Kano
+246,Old (41–60),Female,19,12.06,759,30.7,6,10,NairaBet,Yes,Yes,No,1,Low,No,Abuja
+247,Old (41–60),Female,18,37.33,589,11.9,7,6,NairaBet,Yes,Yes,Yes,11,Medium,No,Lagos
+248,Old (41–60),Male,2,40.89,1305,25.6,12,2,1xBet,No,Yes,No,11,High,Yes,Enugu
+249,Old (41–60),Female,3,19.06,1215,25.3,6,9,BetKing,No,No,Yes,7,Medium,No,Lagos
+250,Old (41–60),Female,9,57.47,930,25.8,11,8,BetKing,Yes,No,No,1,Low,Yes,Lagos
+251,Youth (18–25),Male,14,40.23,807,19.1,16,1,SportyBet,Yes,No,No,5,Medium,No,Kano
+252,Adult (26–40),Female,8,19.01,450,3.9,11,6,BetKing,No,Yes,Yes,3,High,Yes,Abuja
+253,Old (41–60),Female,23,44.59,493,4.5,20,5,BetKing,Yes,No,No,11,High,Yes,Lagos
+254,Old (41–60),Female,14,11.61,633,21.9,13,3,Betway,Yes,Yes,No,5,High,No,Port Harcourt
+255,Youth (18–25),Female,13,37.43,1228,11.8,17,7,1xBet,No,No,Yes,1,Medium,Yes,Kano
+256,Adult (26–40),Female,10,34.03,759,26.1,17,10,Betway,No,No,No,5,Medium,Yes,Abuja
+257,Adult (26–40),Male,11,24.93,1007,8.8,8,5,Betway,Yes,No,No,7,High,Yes,Ibadan
+258,Adult (26–40),Male,14,45.28,857,22.3,10,1,SportyBet,Yes,No,No,12,Medium,No,Port Harcourt
+259,Youth (18–25),Female,12,28.57,1025,22,14,5,Betway,No,Yes,Yes,6,High,Yes,Enugu
+260,Youth (18–25),Male,4,42.79,1402,15.2,18,10,Betway,Yes,Yes,No,2,Medium,No,Enugu
+261,Adult (26–40),Male,6,21.66,1448,19.8,17,8,Bet9ja,Yes,Yes,Yes,1,Low,Yes,Port Harcourt
+262,Old (41–60),Male,12,27.71,546,26.3,15,5,BetKing,No,No,No,9,High,No,Kano
+263,Old (41–60),Male,2,45.45,968,26.1,20,2,NairaBet,No,No,Yes,12,Low,No,Ibadan
+264,Old (41–60),Female,24,35.17,933,23.3,12,7,Bet9ja,Yes,No,Yes,6,Low,No,Kano
+265,Youth (18–25),Female,20,19.2,1006,20.5,7,10,1xBet,Yes,Yes,Yes,8,Low,Yes,Abuja
+266,Adult (26–40),Male,16,56.14,778,21.1,2,10,NairaBet,Yes,No,No,7,Medium,No,Port Harcourt
+267,Old (41–60),Female,14,58.99,478,33.6,12,10,Bet9ja,No,Yes,Yes,12,High,Yes,Abuja
+268,Old (41–60),Female,2,33.66,629,5.1,10,5,1xBet,Yes,No,Yes,9,High,Yes,Port Harcourt
+269,Old (41–60),Female,20,17.4,1048,29.1,15,1,Betway,Yes,No,No,10,Medium,No,Lagos
+270,Old (41–60),Male,10,45.37,1492,7.8,12,2,1xBet,No,Yes,Yes,10,Low,No,Lagos
+271,Youth (18–25),Female,17,30.68,478,12.4,13,9,SportyBet,Yes,Yes,No,12,Low,No,Port Harcourt
+272,Youth (18–25),Female,19,40.82,1271,8.3,7,3,SportyBet,Yes,Yes,Yes,9,High,No,Kano
+273,Youth (18–25),Female,7,37.98,1025,29.4,4,7,NairaBet,Yes,No,No,9,Low,Yes,Abuja
+274,Adult (26–40),Male,21,55.42,1049,11.2,5,5,NairaBet,Yes,No,No,7,Low,Yes,Port Harcourt
+275,Old (41–60),Male,17,52.43,1279,5.7,15,10,BetKing,No,No,No,2,Low,Yes,Enugu
+276,Old (41–60),Male,8,23.24,824,14.2,18,2,Bet9ja,Yes,Yes,No,8,Low,Yes,Ibadan
+277,Old (41–60),Male,7,12.68,842,3.5,17,6,1xBet,No,No,No,9,High,No,Ibadan
+278,Youth (18–25),Male,19,59.76,884,15.7,9,7,Bet9ja,No,No,No,1,Low,No,Enugu
+279,Old (41–60),Female,23,38.27,1028,33.2,5,4,Bet9ja,Yes,No,No,2,High,No,Kano
+280,Old (41–60),Male,9,18.29,598,25.9,11,1,1xBet,Yes,No,Yes,1,Medium,Yes,Abuja
+281,Adult (26–40),Male,1,37.23,1133,13,5,7,Betway,Yes,Yes,Yes,4,Medium,Yes,Abuja
+282,Old (41–60),Female,19,13.87,1158,6.5,9,8,Bet9ja,No,Yes,No,4,Low,No,Abuja
+283,Old (41–60),Male,12,59.56,1239,26.1,6,2,Betway,No,Yes,No,11,Low,Yes,Port Harcourt
+284,Adult (26–40),Female,12,32.9,1140,31,5,5,NairaBet,Yes,No,No,8,Low,No,Kano
+285,Old (41–60),Male,15,53.37,1197,12.2,13,2,SportyBet,Yes,Yes,No,4,High,No,Ibadan
+286,Old (41–60),Male,24,43.68,1445,14.7,13,3,1xBet,Yes,No,Yes,12,Medium,Yes,Kano
+287,Old (41–60),Male,24,13.95,1359,17.9,20,7,Bet9ja,Yes,Yes,Yes,5,High,Yes,Abuja
+288,Adult (26–40),Male,9,33.05,1382,18.8,4,6,Betway,No,No,Yes,3,Low,Yes,Enugu
+289,Youth (18–25),Male,22,57.29,547,21.2,16,6,SportyBet,No,Yes,Yes,8,Low,Yes,Kano
+290,Youth (18–25),Female,24,25.58,367,25.9,1,4,Betway,Yes,No,Yes,4,Low,Yes,Lagos
+291,Youth (18–25),Female,19,50.05,1410,7.7,7,4,Bet9ja,Yes,No,Yes,8,High,Yes,Lagos
+292,Adult (26–40),Female,9,26.72,396,15,16,9,Betway,Yes,Yes,Yes,2,Low,No,Ibadan
+293,Youth (18–25),Female,18,39.99,862,26.4,18,3,NairaBet,No,No,No,9,Medium,No,Lagos
+294,Adult (26–40),Male,23,17.54,1149,5.8,1,8,NairaBet,Yes,No,No,4,Medium,Yes,Enugu
+295,Youth (18–25),Male,3,37.68,497,34.2,2,5,Betway,No,No,No,6,High,Yes,Ibadan
+296,Youth (18–25),Female,20,20.18,1402,17.9,16,3,Betway,Yes,Yes,Yes,11,High,No,Lagos
+297,Adult (26–40),Male,25,14.34,703,6.9,4,6,1xBet,Yes,No,Yes,7,High,Yes,Lagos
+298,Old (41–60),Female,11,27.75,1129,3.4,14,4,Betway,Yes,No,No,4,High,Yes,Abuja
+299,Adult (26–40),Male,14,56.03,1234,7,5,10,1xBet,Yes,Yes,No,3,Medium,Yes,Lagos
+300,Adult (26–40),Male,23,52.85,1255,11.1,11,6,1xBet,Yes,Yes,Yes,8,Low,No,Abuja
+301,Adult (26–40),Male,16,28.79,1355,8.8,9,4,Bet9ja,Yes,No,Yes,6,Low,No,Abuja
+302,Old (41–60),Female,13,54.82,969,10.4,17,4,Bet9ja,No,No,No,5,High,No,Abuja
+303,Youth (18–25),Male,4,38.21,485,6.4,18,5,BetKing,No,No,No,6,Medium,Yes,Abuja
+304,Adult (26–40),Female,2,55.23,469,4.8,5,3,1xBet,Yes,No,No,8,High,Yes,Port Harcourt
+305,Old (41–60),Male,10,36.84,1135,16.4,11,5,Bet9ja,Yes,Yes,No,2,Low,Yes,Ibadan
+306,Adult (26–40),Male,9,23.93,585,6.6,17,9,SportyBet,Yes,Yes,No,3,High,No,Abuja
+307,Old (41–60),Female,4,53.8,466,31.8,20,5,BetKing,Yes,No,Yes,9,Low,No,Ibadan
+308,Old (41–60),Male,11,30.29,663,3.5,6,1,Bet9ja,Yes,Yes,Yes,10,Medium,No,Lagos
+309,Adult (26–40),Female,25,19.93,1119,20.1,11,2,SportyBet,Yes,Yes,Yes,8,High,No,Kano
+310,Youth (18–25),Female,21,43.13,1321,16.3,11,4,Bet9ja,No,Yes,Yes,11,Low,No,Enugu
+311,Old (41–60),Female,11,53.9,1439,20.1,16,4,SportyBet,No,No,No,4,Low,Yes,Enugu
+312,Youth (18–25),Female,21,44.26,694,10.6,10,3,BetKing,Yes,No,No,4,Low,No,Kano
+313,Old (41–60),Male,15,16.85,729,4.1,1,2,BetKing,Yes,No,No,12,High,No,Kano
+314,Youth (18–25),Female,20,59.86,829,24.7,19,1,Betway,No,Yes,Yes,11,Low,No,Lagos
+315,Youth (18–25),Male,20,32.76,1038,34.9,16,1,NairaBet,No,Yes,No,4,High,Yes,Port Harcourt
+316,Old (41–60),Female,19,33.91,1069,20.8,20,10,SportyBet,Yes,Yes,No,4,High,Yes,Kano
+317,Youth (18–25),Female,24,48.03,759,25.4,15,9,Bet9ja,No,Yes,Yes,2,Medium,No,Enugu
+318,Youth (18–25),Female,25,27.79,1493,15.3,4,4,Bet9ja,Yes,No,No,4,High,Yes,Ibadan
+319,Adult (26–40),Male,21,26.63,1146,22.3,19,4,NairaBet,Yes,Yes,No,5,Low,Yes,Port Harcourt
+320,Youth (18–25),Male,13,32.82,633,19.9,13,9,BetKing,Yes,Yes,No,7,High,No,Abuja
+321,Adult (26–40),Female,19,20.71,1437,33.7,11,7,SportyBet,Yes,Yes,No,3,Medium,Yes,Port Harcourt
+322,Adult (26–40),Male,12,26.51,1187,19.6,7,10,1xBet,No,Yes,Yes,2,High,No,Enugu
+323,Old (41–60),Male,16,55.02,1199,28.7,3,10,Betway,Yes,Yes,No,12,Low,Yes,Enugu
+324,Old (41–60),Male,16,54.34,1449,13.7,9,1,SportyBet,No,Yes,No,4,Medium,Yes,Lagos
+325,Adult (26–40),Female,3,39.3,878,15.7,18,3,BetKing,No,No,No,9,Low,No,Lagos
+326,Adult (26–40),Male,19,52.39,977,31.5,3,7,NairaBet,Yes,No,No,12,Low,Yes,Abuja
+327,Youth (18–25),Female,23,53.66,1027,34.6,13,9,Bet9ja,Yes,No,Yes,5,Low,No,Ibadan
+328,Youth (18–25),Female,7,29.78,321,18.7,11,9,Betway,Yes,No,Yes,1,Low,No,Kano
+329,Adult (26–40),Male,21,46.11,1387,31.6,11,3,SportyBet,Yes,No,Yes,12,Low,Yes,Lagos
+330,Youth (18–25),Female,15,18.41,665,29.8,8,8,Betway,Yes,Yes,No,1,Low,Yes,Enugu
+331,Old (41–60),Female,9,53.02,1075,21.7,4,2,SportyBet,Yes,No,Yes,2,Medium,No,Enugu
+332,Adult (26–40),Male,17,21.21,950,11.2,8,4,SportyBet,Yes,No,No,11,High,No,Ibadan
+333,Adult (26–40),Male,17,25.27,436,30.2,3,1,Betway,No,No,Yes,7,High,Yes,Ibadan
+334,Adult (26–40),Male,14,24.85,307,29,7,1,SportyBet,Yes,Yes,No,9,Medium,No,Ibadan
+335,Adult (26–40),Male,3,57.43,667,21.8,4,8,SportyBet,Yes,Yes,No,7,Low,No,Port Harcourt
+336,Adult (26–40),Male,4,32.57,870,28.7,3,4,SportyBet,Yes,No,Yes,12,High,Yes,Lagos
+337,Adult (26–40),Male,22,27.77,542,3.5,4,8,Bet9ja,Yes,Yes,Yes,3,High,No,Ibadan
+338,Youth (18–25),Male,17,31.47,1019,18,20,5,SportyBet,No,Yes,No,1,High,No,Abuja
+339,Adult (26–40),Female,9,38.39,1491,9.4,11,3,BetKing,Yes,Yes,No,11,Medium,Yes,Abuja
+340,Adult (26–40),Male,12,47.4,1479,15.4,11,6,Betway,Yes,No,No,7,Medium,No,Kano
+341,Adult (26–40),Male,25,56.21,330,9.8,4,8,1xBet,Yes,Yes,No,10,Medium,No,Port Harcourt
+342,Adult (26–40),Female,22,36.8,577,34.6,3,4,Betway,Yes,No,Yes,4,Medium,Yes,Abuja
+343,Adult (26–40),Female,15,15.37,584,6.8,12,3,SportyBet,No,No,Yes,12,Low,Yes,Lagos
+344,Youth (18–25),Female,15,23.26,1286,25.6,8,10,Bet9ja,Yes,Yes,Yes,3,Medium,No,Port Harcourt
+345,Old (41–60),Male,12,19.07,713,15,20,5,1xBet,Yes,No,Yes,2,Medium,No,Enugu
+346,Adult (26–40),Male,9,28.31,1218,7.6,18,1,SportyBet,Yes,Yes,No,11,Medium,Yes,Port Harcourt
+347,Adult (26–40),Male,11,26.78,1306,20.7,15,5,BetKing,No,No,Yes,5,Low,Yes,Port Harcourt
+348,Old (41–60),Male,13,34.54,1368,25.2,15,9,NairaBet,No,No,No,4,High,No,Ibadan
+349,Old (41–60),Female,16,10.67,498,16.9,14,10,BetKing,Yes,Yes,No,8,Medium,Yes,Ibadan
+350,Youth (18–25),Male,12,14.31,414,25.8,16,4,1xBet,No,No,No,7,Low,Yes,Kano
+351,Youth (18–25),Female,7,46.67,721,13.5,5,7,SportyBet,Yes,No,Yes,12,Low,No,Lagos
+352,Adult (26–40),Male,24,50.42,575,5.7,7,5,Betway,Yes,Yes,No,7,High,Yes,Kano
+353,Old (41–60),Male,24,41.04,1077,17.7,4,7,SportyBet,Yes,Yes,No,5,High,Yes,Lagos
+354,Adult (26–40),Male,20,47.67,494,6.4,9,5,Betway,Yes,Yes,Yes,10,Medium,No,Port Harcourt
+355,Youth (18–25),Male,15,28.38,731,7.7,7,8,Betway,No,No,No,1,Low,No,Ibadan
+356,Youth (18–25),Female,7,22.57,1346,30.1,7,3,Bet9ja,No,No,No,1,Medium,Yes,Ibadan
+357,Old (41–60),Male,23,57.62,1190,16.9,17,5,SportyBet,Yes,Yes,No,9,Low,Yes,Ibadan
+358,Youth (18–25),Female,8,21.58,395,17.7,3,9,1xBet,No,Yes,Yes,12,High,Yes,Lagos
+359,Adult (26–40),Male,16,38.29,529,18.3,13,10,Betway,No,No,Yes,2,Low,No,Port Harcourt
+360,Old (41–60),Male,13,12.52,397,17.4,6,2,SportyBet,Yes,Yes,Yes,11,Medium,Yes,Abuja
+361,Old (41–60),Male,25,22.81,640,16.6,14,4,BetKing,Yes,No,No,4,Low,No,Abuja
+362,Adult (26–40),Female,23,28.69,1424,21.8,10,3,BetKing,Yes,No,Yes,11,Medium,Yes,Kano
+363,Youth (18–25),Female,7,10.73,1409,14.2,3,6,BetKing,Yes,No,No,12,Low,Yes,Port Harcourt
+364,Youth (18–25),Male,23,59.95,1017,15.2,9,2,Betway,No,No,No,3,Low,No,Enugu
+365,Old (41–60),Female,12,37.77,1349,17.8,1,5,SportyBet,Yes,No,No,6,High,No,Enugu
+366,Old (41–60),Female,4,59.8,1105,29.8,9,4,SportyBet,No,No,Yes,4,Low,Yes,Lagos
+367,Youth (18–25),Female,13,50.01,1305,24.3,12,8,1xBet,No,Yes,Yes,3,Medium,No,Ibadan
+368,Youth (18–25),Female,14,12.06,1411,25.9,16,9,BetKing,No,Yes,Yes,12,Low,Yes,Kano
+369,Youth (18–25),Female,5,44.33,1295,4.5,16,7,Bet9ja,Yes,No,Yes,12,Medium,No,Port Harcourt
+370,Adult (26–40),Male,17,56.88,826,25.5,19,8,BetKing,No,Yes,Yes,10,Medium,No,Lagos
+371,Adult (26–40),Female,15,36.11,583,19,15,4,Betway,Yes,No,Yes,10,Medium,Yes,Ibadan
+372,Old (41–60),Female,25,26.98,799,33,16,6,NairaBet,Yes,Yes,Yes,12,Low,No,Ibadan
+373,Adult (26–40),Male,16,11.18,971,33.3,17,4,BetKing,Yes,No,No,5,Medium,No,Ibadan
+374,Old (41–60),Male,11,17.22,1032,19,11,3,SportyBet,Yes,Yes,Yes,9,Medium,Yes,Ibadan
+375,Adult (26–40),Male,4,17.56,520,13.7,1,1,1xBet,Yes,No,Yes,10,Low,No,Enugu
+376,Youth (18–25),Female,7,53.8,1220,16.7,6,1,BetKing,No,Yes,Yes,3,Medium,No,Enugu
+377,Old (41–60),Male,7,13.59,829,4.7,14,6,Bet9ja,Yes,No,Yes,10,Low,Yes,Enugu
+378,Adult (26–40),Female,11,19.81,1388,26.8,15,5,BetKing,Yes,No,No,3,High,Yes,Port Harcourt
+379,Adult (26–40),Female,11,50.68,755,11.3,15,3,BetKing,No,No,Yes,1,Low,No,Lagos
+380,Adult (26–40),Male,12,35.82,845,33.1,1,7,SportyBet,Yes,Yes,Yes,6,High,No,Enugu
+381,Adult (26–40),Male,8,20.11,463,23.4,2,1,SportyBet,Yes,Yes,Yes,6,Medium,Yes,Port Harcourt
+382,Youth (18–25),Female,11,21.13,656,4.4,19,10,1xBet,Yes,Yes,No,8,High,No,Kano
+383,Adult (26–40),Female,5,56.77,770,12.8,8,1,Bet9ja,Yes,Yes,No,11,Low,Yes,Port Harcourt
+384,Old (41–60),Male,8,23.85,626,34,18,7,1xBet,No,No,No,9,High,Yes,Kano
+385,Adult (26–40),Male,10,43.65,1429,3.1,14,6,SportyBet,No,Yes,No,12,High,No,Ibadan
+386,Adult (26–40),Female,11,30.69,544,9.3,13,5,NairaBet,No,Yes,Yes,10,Medium,No,Kano
+387,Old (41–60),Female,2,33.45,1153,31.7,15,2,SportyBet,No,No,Yes,7,High,Yes,Ibadan
+388,Old (41–60),Female,21,24.41,703,20,3,9,Betway,Yes,No,No,9,Low,No,Port Harcourt
+389,Old (41–60),Female,4,40.92,315,9,9,2,Betway,No,Yes,Yes,2,Low,Yes,Ibadan
+390,Old (41–60),Male,14,52.04,1318,5.2,6,10,Bet9ja,Yes,Yes,Yes,5,Medium,Yes,Port Harcourt
+391,Old (41–60),Male,9,53.39,898,19.9,10,8,Betway,Yes,No,No,10,Medium,Yes,Port Harcourt
+392,Old (41–60),Female,11,28.52,1370,10.9,20,6,NairaBet,Yes,Yes,Yes,6,High,Yes,Abuja
+393,Old (41–60),Male,3,36.29,775,6.8,15,6,NairaBet,No,Yes,No,6,Low,Yes,Port Harcourt
+394,Youth (18–25),Female,15,59.26,1423,27.9,11,1,NairaBet,No,Yes,No,7,High,Yes,Abuja
+395,Adult (26–40),Female,11,59.07,316,11.6,5,10,Bet9ja,Yes,No,Yes,1,Low,No,Lagos
+396,Youth (18–25),Female,13,17.46,495,27.1,3,9,1xBet,No,Yes,Yes,5,Low,No,Abuja
+397,Adult (26–40),Female,11,24.7,766,9.1,5,2,1xBet,Yes,Yes,Yes,4,High,No,Kano
+398,Old (41–60),Female,23,26.17,1261,15.1,1,3,SportyBet,No,No,No,10,Low,Yes,Kano
+399,Old (41–60),Female,16,32.05,1441,30.7,17,6,Betway,Yes,Yes,Yes,5,Low,No,Lagos
+400,Adult (26–40),Male,3,47.91,810,4,4,7,1xBet,Yes,No,Yes,4,Medium,Yes,Port Harcourt
+401,Old (41–60),Male,12,19.66,310,18.4,1,2,1xBet,Yes,Yes,Yes,12,High,Yes,Abuja
+402,Youth (18–25),Male,18,42.7,501,19.6,12,8,NairaBet,No,Yes,No,8,Medium,Yes,Lagos
+403,Adult (26–40),Male,16,50.31,1222,34.5,18,9,Bet9ja,Yes,No,No,1,Low,Yes,Abuja
+404,Youth (18–25),Female,16,56.2,1015,31.7,13,6,NairaBet,No,Yes,No,3,Medium,Yes,Lagos
+405,Youth (18–25),Female,12,48.1,1415,24.3,10,9,NairaBet,Yes,Yes,No,10,Low,Yes,Ibadan
+406,Old (41–60),Male,21,38.4,420,30.1,3,2,BetKing,Yes,No,Yes,12,Low,No,Kano
+407,Old (41–60),Male,13,46.34,1152,31.3,3,4,Betway,No,Yes,No,10,High,Yes,Abuja
+408,Adult (26–40),Male,25,38.77,858,26.3,8,2,BetKing,Yes,No,No,11,High,No,Enugu
+409,Old (41–60),Female,16,32.62,1431,20.2,8,9,SportyBet,Yes,Yes,Yes,12,High,No,Abuja
+410,Adult (26–40),Female,13,38.34,1489,5.1,17,6,1xBet,Yes,No,Yes,4,Low,No,Enugu
+411,Youth (18–25),Male,5,29.52,510,22,12,6,Betway,No,Yes,Yes,3,High,No,Enugu
+412,Youth (18–25),Female,15,57.89,344,32.3,9,7,1xBet,Yes,Yes,Yes,5,Medium,Yes,Abuja
+413,Adult (26–40),Female,5,47.46,1412,19.5,9,10,Betway,Yes,Yes,No,1,Low,No,Kano
+414,Adult (26–40),Male,1,50.5,1325,28.8,10,8,1xBet,Yes,No,Yes,1,Medium,No,Abuja
+415,Youth (18–25),Male,1,50.55,556,29.8,4,8,SportyBet,Yes,No,No,9,High,Yes,Kano
+416,Adult (26–40),Female,6,37.52,900,24.9,8,1,BetKing,No,Yes,No,11,Low,Yes,Port Harcourt
+417,Old (41–60),Male,22,27.05,1312,21.2,19,7,Bet9ja,Yes,Yes,No,1,Medium,Yes,Lagos
+418,Youth (18–25),Female,13,40.52,1128,8.7,18,4,Betway,Yes,Yes,No,10,Medium,No,Enugu
+419,Adult (26–40),Female,23,27.34,1177,29.7,17,5,NairaBet,Yes,No,Yes,12,High,No,Abuja
+420,Youth (18–25),Female,25,27.62,692,29.8,20,5,1xBet,No,Yes,No,1,High,No,Abuja
+421,Old (41–60),Male,15,56.23,758,11.9,9,2,NairaBet,Yes,Yes,Yes,6,Low,No,Abuja
+422,Youth (18–25),Male,15,39.57,329,20.7,5,5,Bet9ja,Yes,Yes,Yes,10,Low,No,Abuja
+423,Youth (18–25),Female,18,14.57,1362,28.4,10,7,BetKing,No,Yes,No,9,Medium,Yes,Abuja
+424,Old (41–60),Female,3,17.52,1025,27.3,2,9,Betway,No,No,No,3,Low,No,Kano
+425,Youth (18–25),Male,20,19.19,498,27.9,5,3,SportyBet,Yes,Yes,No,7,Medium,Yes,Abuja
+426,Youth (18–25),Male,18,48.46,346,13.4,12,5,BetKing,Yes,Yes,Yes,9,Medium,No,Lagos
+427,Adult (26–40),Male,23,45.08,898,5.8,9,4,NairaBet,Yes,No,Yes,3,Low,Yes,Port Harcourt
+428,Old (41–60),Female,10,44.86,484,11.1,4,8,1xBet,Yes,No,No,1,High,Yes,Ibadan
+429,Adult (26–40),Female,22,56.36,334,22.6,3,8,Betway,Yes,No,No,9,Medium,Yes,Ibadan
+430,Youth (18–25),Female,19,55.5,1279,19,1,10,Betway,Yes,No,No,4,Medium,No,Port Harcourt
+431,Youth (18–25),Male,19,22.98,971,12.4,11,5,SportyBet,No,Yes,No,2,Medium,Yes,Port Harcourt
+432,Adult (26–40),Female,18,11.42,422,31.9,7,8,BetKing,Yes,No,No,1,Low,Yes,Kano
+433,Youth (18–25),Male,10,43.63,897,31,6,8,1xBet,Yes,Yes,Yes,12,Low,Yes,Port Harcourt
+434,Old (41–60),Female,18,15.82,1480,16.6,20,5,Bet9ja,Yes,No,Yes,11,High,Yes,Abuja
+435,Adult (26–40),Female,5,58.32,356,26.7,3,8,1xBet,Yes,Yes,No,10,Medium,No,Abuja
+436,Adult (26–40),Male,8,47.22,337,30.1,18,10,BetKing,No,No,No,10,Low,No,Port Harcourt
+437,Old (41–60),Female,19,37.84,1455,22.5,14,3,1xBet,Yes,No,No,12,Medium,Yes,Enugu
+438,Youth (18–25),Male,16,30.16,989,30.1,7,5,BetKing,Yes,Yes,Yes,6,Low,No,Ibadan
+439,Youth (18–25),Male,4,13.54,317,13,9,9,Betway,No,Yes,No,11,Low,Yes,Abuja
+440,Old (41–60),Female,4,42.46,632,6,11,3,NairaBet,Yes,No,Yes,2,High,Yes,Ibadan
+441,Youth (18–25),Female,8,39.53,1075,28.8,16,2,Bet9ja,Yes,Yes,Yes,4,High,Yes,Lagos
+442,Adult (26–40),Male,1,36.56,1250,33.7,7,6,1xBet,Yes,Yes,No,10,High,Yes,Enugu
+443,Old (41–60),Male,6,12.99,482,23.1,20,7,SportyBet,Yes,No,Yes,9,Low,No,Enugu
+444,Adult (26–40),Female,18,48.59,479,19.6,11,8,Bet9ja,Yes,Yes,No,8,Low,No,Lagos
+445,Youth (18–25),Female,17,35.28,654,34.4,5,7,Bet9ja,No,Yes,No,8,Medium,Yes,Kano
+446,Old (41–60),Female,14,54.24,780,11.4,10,4,1xBet,Yes,Yes,No,4,Low,No,Kano
+447,Adult (26–40),Male,11,52.85,956,28.3,8,4,SportyBet,Yes,No,No,5,Low,No,Ibadan
+448,Old (41–60),Female,23,47.88,751,27.2,15,5,1xBet,No,Yes,Yes,7,High,Yes,Ibadan
+449,Adult (26–40),Female,7,41.22,887,11.5,5,5,1xBet,Yes,No,No,10,Low,No,Lagos
+450,Youth (18–25),Female,3,53.16,698,16.8,14,1,NairaBet,Yes,No,Yes,11,Medium,Yes,Enugu
+451,Old (41–60),Female,5,30.16,850,32.6,3,1,BetKing,No,No,Yes,3,Low,Yes,Port Harcourt
+452,Youth (18–25),Male,16,37.33,1160,8.5,5,5,BetKing,Yes,No,No,2,Low,No,Lagos
+453,Old (41–60),Female,6,39.05,1090,12.9,6,10,Betway,Yes,Yes,Yes,10,Low,Yes,Enugu
+454,Adult (26–40),Female,11,46.19,375,9.4,16,6,BetKing,Yes,No,Yes,9,Low,Yes,Ibadan
+455,Old (41–60),Male,5,40.99,688,3.7,3,7,Betway,Yes,Yes,No,7,High,Yes,Ibadan
+456,Youth (18–25),Female,8,38.74,1308,30.8,14,6,NairaBet,Yes,No,No,4,High,Yes,Lagos
+457,Youth (18–25),Female,8,31.72,749,27,6,7,Betway,No,No,No,10,Medium,No,Abuja
+458,Youth (18–25),Female,5,44.72,874,21.9,10,2,BetKing,No,No,No,1,Low,No,Abuja
+459,Adult (26–40),Female,6,23.81,1094,29.3,6,2,Bet9ja,No,Yes,No,7,Medium,No,Port Harcourt
+460,Old (41–60),Female,9,54.57,1205,6.9,13,2,Betway,Yes,No,Yes,8,Low,No,Ibadan
+461,Old (41–60),Male,25,10.34,931,28.3,17,5,NairaBet,Yes,Yes,Yes,11,Low,Yes,Lagos
+462,Youth (18–25),Male,3,15.48,985,14.6,2,6,Bet9ja,Yes,Yes,No,6,Low,No,Abuja
+463,Old (41–60),Female,5,32.31,625,28.7,3,6,SportyBet,No,No,No,10,Medium,Yes,Lagos
+464,Youth (18–25),Male,8,27.77,454,29.5,9,5,SportyBet,Yes,Yes,Yes,12,Medium,Yes,Lagos
+465,Adult (26–40),Female,16,33.82,378,33.5,5,1,1xBet,No,Yes,Yes,12,Medium,No,Port Harcourt
+466,Youth (18–25),Female,8,13.67,1216,14.4,15,3,NairaBet,Yes,No,Yes,3,Low,Yes,Kano
+467,Youth (18–25),Female,17,47.04,563,19.1,6,5,SportyBet,Yes,No,No,2,Medium,Yes,Ibadan
+468,Youth (18–25),Male,14,24.6,380,11.9,17,2,NairaBet,No,Yes,Yes,5,Medium,Yes,Abuja
+469,Adult (26–40),Male,11,46.44,1233,33.3,6,7,Bet9ja,Yes,No,No,8,High,Yes,Enugu
+470,Youth (18–25),Female,18,50.42,1392,31.9,19,6,Betway,No,Yes,No,11,Medium,No,Kano
+471,Youth (18–25),Female,18,13.29,1295,12.3,2,6,BetKing,Yes,No,Yes,11,Medium,No,Abuja
+472,Youth (18–25),Male,11,16.8,760,31.5,2,3,Bet9ja,Yes,No,Yes,11,Low,No,Port Harcourt
+473,Old (41–60),Female,16,54.98,651,23,13,1,SportyBet,No,No,No,3,Medium,Yes,Ibadan
+474,Youth (18–25),Male,13,27.3,303,11,6,7,1xBet,Yes,No,No,5,Medium,Yes,Ibadan
+475,Old (41–60),Male,1,25.05,446,14.2,4,7,NairaBet,Yes,No,Yes,5,Medium,No,Abuja
+476,Old (41–60),Female,21,38.19,320,33.5,4,5,SportyBet,No,Yes,No,6,High,Yes,Lagos
+477,Youth (18–25),Female,24,10.25,795,29.8,15,6,SportyBet,No,No,Yes,6,Low,Yes,Enugu
+478,Adult (26–40),Female,18,52.16,448,19.5,8,3,Bet9ja,Yes,No,Yes,9,Medium,Yes,Ibadan
+479,Youth (18–25),Female,9,13.49,370,20.6,9,3,BetKing,No,Yes,No,5,High,No,Port Harcourt
+480,Youth (18–25),Male,14,18.72,1229,5.6,20,4,BetKing,Yes,No,No,11,Medium,No,Enugu
+481,Adult (26–40),Female,12,10.33,379,13.3,2,10,SportyBet,Yes,Yes,Yes,9,High,Yes,Enugu
+482,Youth (18–25),Male,23,30.71,863,6.5,19,9,NairaBet,No,Yes,No,8,Low,No,Abuja
+483,Adult (26–40),Female,12,11.04,615,8.5,12,1,Betway,Yes,Yes,No,1,Medium,No,Abuja
+484,Old (41–60),Female,7,42.64,460,24.8,1,3,SportyBet,Yes,No,No,5,Medium,Yes,Lagos
+485,Youth (18–25),Male,24,31.18,1425,8.2,20,8,1xBet,Yes,Yes,No,5,High,No,Ibadan
+486,Adult (26–40),Female,4,52.61,640,26.7,16,5,1xBet,No,No,No,10,High,Yes,Port Harcourt
+487,Adult (26–40),Male,15,34.18,1373,21.6,13,7,BetKing,Yes,Yes,Yes,3,Medium,No,Enugu
+488,Youth (18–25),Female,23,28.12,1160,21.2,18,7,BetKing,No,Yes,Yes,10,High,Yes,Kano
+489,Youth (18–25),Female,24,16.37,1385,34.6,15,5,SportyBet,No,No,No,12,High,No,Ibadan
+490,Old (41–60),Male,17,43.69,1280,26.9,6,9,NairaBet,Yes,Yes,Yes,9,Medium,No,Enugu
+491,Old (41–60),Male,18,24.28,803,30,18,2,Bet9ja,Yes,Yes,No,2,Medium,Yes,Kano
+492,Adult (26–40),Male,21,15.46,956,34.8,4,3,SportyBet,Yes,Yes,Yes,7,Medium,No,Ibadan
+493,Old (41–60),Female,21,14.44,1180,20.5,17,8,Betway,No,No,Yes,12,Low,No,Port Harcourt
+494,Adult (26–40),Female,1,47.82,813,9.7,3,10,NairaBet,Yes,No,Yes,7,Low,Yes,Abuja
+495,Old (41–60),Male,9,16.28,861,32.1,12,1,BetKing,No,Yes,Yes,6,Low,No,Abuja
+496,Adult (26–40),Male,15,50.09,952,19.7,7,2,NairaBet,Yes,No,No,9,Medium,Yes,Enugu
+497,Old (41–60),Female,3,10.37,1403,15.3,12,10,NairaBet,No,No,Yes,12,Low,Yes,Port Harcourt
+498,Youth (18–25),Female,1,24.25,1018,10,13,9,NairaBet,Yes,No,No,12,Medium,No,Lagos
+499,Old (41–60),Female,17,25.33,1466,32.4,15,10,Betway,No,Yes,No,2,Low,No,Lagos
+500,Youth (18–25),Male,24,56.41,782,27.8,10,8,Bet9ja,Yes,Yes,No,1,High,No,Port Harcourt
+501,Old (41–60),Female,19,32.95,356,34,6,9,BetKing,Yes,Yes,No,2,Medium,Yes,Lagos
+502,Old (41–60),Female,5,40.53,636,4.6,2,3,BetKing,Yes,Yes,Yes,3,Low,Yes,Port Harcourt
+503,Old (41–60),Male,19,33.17,802,34.3,1,10,Bet9ja,No,Yes,No,7,Low,No,Abuja
+504,Youth (18–25),Female,24,35.82,482,31.6,7,1,1xBet,Yes,Yes,No,2,High,Yes,Enugu
+505,Adult (26–40),Male,17,45.2,960,9.8,6,2,SportyBet,Yes,Yes,Yes,10,High,Yes,Port Harcourt
+506,Old (41–60),Female,5,46.61,1169,30.2,8,2,NairaBet,Yes,No,No,5,Medium,Yes,Lagos
+507,Old (41–60),Female,12,37.59,302,15.4,18,5,SportyBet,Yes,No,Yes,12,Low,Yes,Enugu
+508,Youth (18–25),Male,18,35.79,1451,7.1,17,6,NairaBet,Yes,No,Yes,10,High,Yes,Lagos
+509,Old (41–60),Female,1,57.74,1145,4.1,10,4,NairaBet,No,No,No,2,Low,Yes,Kano
+510,Old (41–60),Female,21,49.9,730,27.5,4,7,Bet9ja,Yes,No,Yes,11,Medium,No,Enugu
+511,Old (41–60),Female,1,24.83,578,34,14,4,1xBet,No,Yes,No,2,Medium,No,Abuja
+512,Old (41–60),Male,10,42.82,581,28.2,14,7,1xBet,Yes,Yes,No,9,High,No,Ibadan
+513,Youth (18–25),Male,4,51.57,1473,7.9,16,3,SportyBet,Yes,Yes,Yes,8,Low,Yes,Kano
+514,Old (41–60),Female,14,59.14,860,23.5,6,10,Betway,Yes,No,Yes,6,Low,No,Ibadan
+515,Adult (26–40),Male,19,30.79,1028,31.1,3,7,NairaBet,No,No,No,4,High,Yes,Lagos
+516,Youth (18–25),Male,23,13.89,1435,22.5,3,8,BetKing,Yes,Yes,Yes,10,High,Yes,Enugu
+517,Old (41–60),Male,2,13.31,1214,11.6,12,7,SportyBet,No,Yes,Yes,12,Low,Yes,Kano
+518,Old (41–60),Female,22,40.62,1252,4,10,8,1xBet,No,Yes,Yes,7,Low,Yes,Kano
+519,Old (41–60),Female,22,11.31,580,28.8,3,9,1xBet,Yes,Yes,No,9,High,Yes,Kano
+520,Adult (26–40),Female,25,47.89,1346,13.4,9,3,Bet9ja,Yes,Yes,No,3,Low,Yes,Ibadan
+521,Youth (18–25),Male,11,48.13,1236,14,2,7,1xBet,Yes,No,Yes,5,Low,Yes,Lagos
+522,Old (41–60),Male,8,39.93,722,20.8,10,5,Betway,Yes,Yes,No,11,High,Yes,Kano
+523,Youth (18–25),Male,13,52.51,482,21.1,20,6,Betway,No,No,Yes,8,High,No,Kano
+524,Adult (26–40),Female,14,31.89,377,33.4,8,3,Bet9ja,Yes,No,No,2,Low,No,Lagos
+525,Youth (18–25),Male,5,40.39,1121,25.9,10,9,SportyBet,Yes,Yes,No,12,Medium,No,Lagos
+526,Youth (18–25),Female,1,17.21,1324,33.4,11,7,1xBet,Yes,No,No,9,Medium,Yes,Abuja
+527,Old (41–60),Male,17,21.23,1429,3.7,19,3,SportyBet,Yes,Yes,Yes,11,High,Yes,Port Harcourt
+528,Youth (18–25),Female,16,27.67,1477,14.6,20,9,NairaBet,No,Yes,Yes,12,High,Yes,Lagos
+529,Old (41–60),Female,11,59.28,1411,34.9,11,7,Betway,No,No,Yes,1,High,Yes,Kano
+530,Adult (26–40),Male,18,26.34,1363,30.4,14,4,Bet9ja,Yes,Yes,No,9,Medium,Yes,Kano
+531,Old (41–60),Female,4,18.49,772,16.8,3,10,BetKing,Yes,No,No,1,High,No,Kano
+532,Old (41–60),Female,22,42.99,586,6.6,7,2,NairaBet,Yes,Yes,Yes,6,Low,No,Abuja
+533,Youth (18–25),Male,6,59.65,873,30.9,6,5,SportyBet,No,No,Yes,3,Medium,Yes,Kano
+534,Old (41–60),Female,15,12,1040,4.6,7,3,BetKing,Yes,Yes,Yes,2,High,Yes,Ibadan
+535,Youth (18–25),Female,23,50.61,1223,24.4,7,2,Betway,Yes,No,No,7,Low,Yes,Lagos
+536,Old (41–60),Female,12,53.58,429,6.2,10,3,Betway,Yes,Yes,Yes,1,High,Yes,Lagos
+537,Youth (18–25),Female,6,33.82,1301,28.9,10,5,1xBet,No,Yes,Yes,11,High,No,Ibadan
+538,Youth (18–25),Male,24,15.26,334,17.3,15,8,NairaBet,Yes,No,Yes,10,High,Yes,Ibadan
+539,Adult (26–40),Male,10,36.36,1382,6.2,9,5,Bet9ja,Yes,Yes,No,5,High,No,Kano
+540,Youth (18–25),Male,16,49.68,357,13.8,3,5,SportyBet,No,Yes,Yes,3,High,Yes,Kano
+541,Old (41–60),Male,3,36.34,1165,24.9,15,7,Betway,No,No,No,1,Low,No,Port Harcourt
+542,Youth (18–25),Male,20,55.46,1458,14.1,14,1,1xBet,Yes,No,Yes,8,Low,Yes,Port Harcourt
+543,Youth (18–25),Female,2,42.32,618,33.5,17,6,1xBet,No,No,Yes,1,Low,Yes,Ibadan
+544,Youth (18–25),Male,8,47.52,1226,8.4,1,1,Bet9ja,No,No,No,10,Medium,Yes,Lagos
+545,Youth (18–25),Female,3,40.53,358,17.4,19,9,Betway,Yes,Yes,Yes,12,High,No,Lagos
+546,Old (41–60),Male,17,34.65,690,34.2,8,6,Bet9ja,No,Yes,Yes,10,High,No,Enugu
+547,Adult (26–40),Male,21,42.81,1316,25.6,18,5,Bet9ja,No,Yes,Yes,2,High,Yes,Kano
+548,Old (41–60),Female,14,12.48,1054,10.6,15,6,Bet9ja,Yes,Yes,No,7,Medium,No,Lagos
+549,Adult (26–40),Female,14,51.8,396,5.9,14,7,BetKing,Yes,Yes,Yes,11,Low,No,Abuja
+550,Adult (26–40),Male,5,36.02,1025,18.5,14,4,SportyBet,No,No,Yes,12,High,No,Kano
+551,Old (41–60),Female,21,35.83,883,4.4,7,4,BetKing,No,Yes,Yes,5,Low,No,Enugu
+552,Adult (26–40),Male,24,41.7,1054,13.4,19,2,BetKing,Yes,Yes,No,10,High,No,Enugu
+553,Adult (26–40),Female,18,33.84,687,20.3,10,7,Betway,Yes,No,No,1,Low,No,Lagos
+554,Youth (18–25),Female,4,14.36,738,19.3,15,3,BetKing,No,Yes,Yes,6,Low,No,Port Harcourt
+555,Old (41–60),Male,13,30.32,1112,34.6,3,9,Bet9ja,Yes,Yes,Yes,8,Low,Yes,Port Harcourt
+556,Youth (18–25),Male,24,21.88,902,9.4,2,6,SportyBet,Yes,No,Yes,9,High,No,Lagos
+557,Adult (26–40),Female,24,45.74,1340,33.3,10,6,Betway,Yes,No,No,2,Low,No,Kano
+558,Adult (26–40),Female,14,39.02,1164,28.6,18,4,NairaBet,Yes,Yes,No,11,Medium,No,Ibadan
+559,Old (41–60),Female,4,59.97,1124,29.6,3,4,Bet9ja,Yes,No,No,1,Low,No,Lagos
+560,Old (41–60),Male,17,10.74,344,33.2,6,1,Bet9ja,Yes,No,Yes,1,Medium,Yes,Enugu
+561,Old (41–60),Female,19,48.62,1145,34.7,9,2,1xBet,No,No,No,3,Low,Yes,Ibadan
+562,Adult (26–40),Female,7,47.74,405,6.7,10,9,NairaBet,Yes,Yes,Yes,8,Low,Yes,Port Harcourt
+563,Old (41–60),Female,10,32.92,920,5,12,7,1xBet,No,No,Yes,4,Low,No,Port Harcourt
+564,Old (41–60),Male,21,14.44,412,20.1,3,9,NairaBet,No,No,Yes,7,Medium,Yes,Lagos
+565,Youth (18–25),Female,4,56.28,1451,20.4,19,8,SportyBet,No,Yes,Yes,1,Medium,Yes,Kano
+566,Old (41–60),Female,4,38.29,772,26,13,5,NairaBet,Yes,Yes,Yes,8,High,Yes,Kano
+567,Old (41–60),Male,25,13.02,1413,14.2,4,10,Betway,Yes,Yes,No,6,Low,No,Abuja
+568,Adult (26–40),Male,15,35.18,1023,19.8,6,9,NairaBet,No,Yes,No,9,Low,No,Ibadan
+569,Adult (26–40),Female,10,43.48,351,19.7,3,9,BetKing,Yes,No,Yes,10,Low,No,Ibadan
+570,Adult (26–40),Female,6,45.51,786,30.7,5,8,Bet9ja,Yes,No,Yes,3,Medium,No,Enugu
+571,Old (41–60),Female,21,20.76,424,14.2,12,8,BetKing,Yes,Yes,No,10,High,Yes,Abuja
+572,Adult (26–40),Male,15,15.51,1451,11.7,15,2,SportyBet,Yes,Yes,Yes,8,Low,Yes,Ibadan
+573,Adult (26–40),Male,19,22.76,507,6.2,7,1,1xBet,No,Yes,Yes,5,Low,Yes,Kano
+574,Adult (26–40),Male,17,34.64,691,18.8,12,2,Bet9ja,Yes,No,Yes,6,Medium,No,Ibadan
+575,Old (41–60),Female,18,53.56,963,23.4,7,4,Betway,Yes,Yes,Yes,11,Medium,Yes,Enugu
+576,Adult (26–40),Male,3,18.86,935,7.3,14,2,1xBet,No,Yes,No,12,Low,No,Kano
+577,Youth (18–25),Female,21,53.8,699,27.3,15,8,Betway,Yes,Yes,No,7,Medium,Yes,Port Harcourt
+578,Adult (26–40),Female,8,46.42,371,31.1,10,1,Bet9ja,Yes,No,No,1,Low,No,Ibadan
+579,Youth (18–25),Male,3,43.85,1244,24.2,10,9,1xBet,No,No,No,6,Low,No,Ibadan
+580,Old (41–60),Female,19,20.7,1389,23,16,3,1xBet,No,Yes,No,4,Medium,Yes,Ibadan
+581,Youth (18–25),Male,12,31.36,1056,34.9,18,3,SportyBet,Yes,Yes,No,2,Medium,No,Abuja
+582,Old (41–60),Male,12,21.77,1039,26.1,4,5,SportyBet,No,Yes,No,7,Medium,Yes,Port Harcourt
+583,Adult (26–40),Male,9,22.53,357,25.3,17,10,Bet9ja,Yes,Yes,Yes,1,High,Yes,Abuja
+584,Youth (18–25),Female,15,46.05,388,30.2,10,10,1xBet,No,No,Yes,2,High,Yes,Ibadan
+585,Youth (18–25),Male,1,13.61,906,11.9,5,8,Bet9ja,No,Yes,Yes,12,High,No,Abuja
+586,Youth (18–25),Male,24,35,814,19.3,17,10,Bet9ja,Yes,Yes,Yes,2,High,Yes,Enugu
+587,Adult (26–40),Female,14,58.19,856,33.7,9,5,BetKing,No,Yes,Yes,4,High,No,Lagos
+588,Adult (26–40),Male,1,37.08,1192,32,10,8,BetKing,Yes,Yes,No,5,High,Yes,Kano
+589,Adult (26–40),Female,2,57.2,733,13,16,9,Betway,Yes,Yes,No,6,High,Yes,Kano
+590,Adult (26–40),Male,21,53.88,1156,32,5,2,SportyBet,Yes,Yes,Yes,7,Medium,No,Kano
+591,Adult (26–40),Male,4,11.72,765,33.7,16,5,1xBet,Yes,No,Yes,5,Medium,Yes,Abuja
+592,Youth (18–25),Male,3,54.79,887,8.2,20,2,1xBet,Yes,Yes,No,4,Low,No,Port Harcourt
+593,Youth (18–25),Female,14,19.52,1351,6.3,15,6,SportyBet,Yes,Yes,Yes,11,Medium,No,Port Harcourt
+594,Youth (18–25),Male,14,21.19,783,6.3,13,3,Betway,No,No,No,10,Low,No,Ibadan
+595,Old (41–60),Female,4,46.63,989,8.3,15,5,1xBet,Yes,No,No,12,High,No,Port Harcourt
+596,Old (41–60),Female,20,22.91,302,4,17,4,Betway,Yes,Yes,No,1,Medium,Yes,Ibadan
+597,Old (41–60),Male,20,24.59,1118,15.4,10,7,SportyBet,Yes,No,Yes,12,Low,No,Enugu
+598,Old (41–60),Female,1,51.89,372,24.5,18,8,1xBet,No,Yes,Yes,3,Low,No,Enugu
+599,Old (41–60),Male,2,19.37,675,6.9,1,3,BetKing,No,Yes,Yes,6,High,Yes,Ibadan
+600,Old (41–60),Male,16,12.68,1168,4.6,16,7,Betway,Yes,Yes,Yes,4,High,No,Ibadan
+601,Old (41–60),Female,19,10.3,665,21.8,19,7,BetKing,No,Yes,No,5,High,Yes,Kano
+602,Old (41–60),Male,6,43.1,592,12.8,1,6,NairaBet,Yes,No,Yes,9,Low,Yes,Enugu
+603,Youth (18–25),Female,24,21.01,693,13,10,3,NairaBet,No,No,No,8,Medium,Yes,Port Harcourt
+604,Youth (18–25),Male,24,21.14,873,17.3,14,9,Bet9ja,No,No,No,9,Medium,Yes,Kano
+605,Adult (26–40),Female,25,56.9,417,19.1,15,6,NairaBet,No,Yes,Yes,12,High,Yes,Kano
+606,Adult (26–40),Male,22,31.18,649,8.1,17,7,Bet9ja,Yes,Yes,Yes,5,Medium,Yes,Ibadan
+607,Old (41–60),Male,14,34.43,403,34.1,5,2,1xBet,Yes,Yes,Yes,11,High,Yes,Kano
+608,Adult (26–40),Female,10,47.07,448,8.2,8,3,Betway,No,Yes,Yes,1,Low,Yes,Enugu
+609,Youth (18–25),Male,25,11.65,1377,18.7,19,3,BetKing,Yes,No,No,10,High,No,Abuja
+610,Old (41–60),Female,22,54.27,1077,11.2,13,8,SportyBet,Yes,No,No,8,Low,No,Kano
+611,Old (41–60),Male,18,49.24,807,32.3,5,9,Betway,No,Yes,Yes,12,Low,Yes,Ibadan
+612,Old (41–60),Female,7,19.9,1302,21.6,7,1,Bet9ja,Yes,No,No,1,Medium,No,Enugu
+613,Youth (18–25),Male,18,15.14,514,20.4,6,10,Bet9ja,Yes,Yes,Yes,11,Low,Yes,Kano
+614,Adult (26–40),Female,8,44.84,886,15.5,17,5,NairaBet,No,No,Yes,4,Medium,No,Port Harcourt
+615,Adult (26–40),Male,9,27.14,539,5.7,11,6,BetKing,No,No,Yes,6,Low,No,Enugu
+616,Adult (26–40),Female,24,51.26,891,24.4,3,5,Bet9ja,Yes,No,Yes,4,High,No,Port Harcourt
+617,Old (41–60),Male,12,58,795,6,16,10,1xBet,No,No,Yes,10,Medium,Yes,Port Harcourt
+618,Old (41–60),Female,16,23.11,731,27.8,16,7,Betway,No,No,Yes,11,Medium,No,Kano
+619,Adult (26–40),Female,1,49.77,709,18.5,18,6,SportyBet,Yes,No,No,10,Medium,Yes,Lagos
+620,Old (41–60),Male,7,14.61,462,3.4,7,9,BetKing,No,No,No,9,Medium,Yes,Port Harcourt
+621,Adult (26–40),Male,16,53.71,1477,34.2,15,7,1xBet,Yes,Yes,Yes,4,Medium,Yes,Port Harcourt
+622,Youth (18–25),Female,9,58.2,321,13.3,16,8,SportyBet,No,No,Yes,12,Low,No,Enugu
+623,Youth (18–25),Female,7,43.49,1186,33.9,10,1,1xBet,Yes,No,No,10,Medium,No,Enugu
+624,Old (41–60),Female,19,46.78,1270,24.2,15,3,BetKing,Yes,No,No,9,High,Yes,Abuja
+625,Old (41–60),Male,14,15.43,1284,26.6,17,4,Betway,Yes,Yes,Yes,10,High,Yes,Enugu
+626,Old (41–60),Male,12,53.68,1273,15.5,4,7,1xBet,No,No,Yes,2,Low,No,Enugu
+627,Youth (18–25),Male,8,58.8,1384,8.8,4,3,Betway,No,No,No,10,Low,No,Ibadan
+628,Old (41–60),Male,21,45.1,887,4.8,10,4,1xBet,No,No,No,6,Medium,No,Enugu
+629,Adult (26–40),Male,5,46.07,1266,7.2,5,4,SportyBet,Yes,Yes,No,7,High,No,Ibadan
+630,Old (41–60),Male,23,16.06,645,19.9,2,9,Bet9ja,No,No,No,3,Low,Yes,Kano
+631,Youth (18–25),Female,25,58.99,399,5,8,5,Bet9ja,Yes,Yes,No,9,High,Yes,Enugu
+632,Youth (18–25),Male,10,11.73,747,12.7,9,2,Bet9ja,No,No,Yes,3,Low,Yes,Port Harcourt
+633,Youth (18–25),Female,20,31.09,344,25.5,2,2,1xBet,No,Yes,Yes,10,Low,Yes,Kano
+634,Old (41–60),Female,20,32.59,1415,20.3,19,8,SportyBet,Yes,No,Yes,8,High,No,Abuja
+635,Youth (18–25),Female,17,20.27,1023,31.8,5,9,1xBet,Yes,No,Yes,3,Low,Yes,Lagos
+636,Adult (26–40),Male,18,13.33,1182,29.1,5,8,Bet9ja,Yes,Yes,No,12,High,No,Enugu
+637,Youth (18–25),Male,13,57.05,1227,28.1,2,3,BetKing,Yes,No,Yes,7,Medium,No,Enugu
+638,Adult (26–40),Male,25,38.98,497,34.8,7,10,Bet9ja,No,Yes,No,6,Medium,Yes,Ibadan
+639,Adult (26–40),Female,3,13.04,1061,13.1,18,7,SportyBet,Yes,No,No,4,High,No,Lagos
+640,Youth (18–25),Female,24,20.31,1188,5.3,2,7,BetKing,No,No,No,8,High,Yes,Abuja
+641,Old (41–60),Female,24,53.96,874,24.2,4,1,Betway,Yes,Yes,Yes,5,Medium,Yes,Port Harcourt
+642,Adult (26–40),Female,4,57.65,1397,32.2,16,7,Bet9ja,No,No,No,12,Medium,No,Ibadan
+643,Old (41–60),Male,2,54.82,1179,29.4,15,5,NairaBet,Yes,No,No,1,Low,Yes,Lagos
+644,Adult (26–40),Male,23,48.24,1268,23.7,20,6,Bet9ja,No,No,No,12,High,Yes,Enugu
+645,Old (41–60),Male,2,59.86,692,18,16,5,Betway,No,Yes,No,7,High,No,Abuja
+646,Youth (18–25),Male,22,30.41,1416,4,3,2,NairaBet,No,No,Yes,3,Low,Yes,Enugu
+647,Adult (26–40),Male,24,27.37,813,34,8,4,SportyBet,No,Yes,No,8,High,Yes,Abuja
+648,Old (41–60),Male,6,30.06,663,29,2,1,SportyBet,Yes,No,Yes,1,High,Yes,Ibadan
+649,Adult (26–40),Female,21,40.65,781,5,7,8,NairaBet,Yes,No,No,6,Medium,Yes,Port Harcourt
+650,Old (41–60),Male,6,24.89,1399,5.7,12,4,NairaBet,Yes,No,No,5,Medium,No,Port Harcourt
+651,Youth (18–25),Male,8,19.83,1419,16,7,1,Betway,Yes,No,Yes,4,Medium,Yes,Abuja
+652,Adult (26–40),Male,15,53.77,994,30.1,18,8,1xBet,No,No,No,2,High,Yes,Lagos
+653,Youth (18–25),Male,7,20.03,1243,34.1,8,9,Bet9ja,No,No,No,12,Medium,No,Kano
+654,Adult (26–40),Male,10,47.05,885,21,19,5,SportyBet,No,Yes,No,11,Low,No,Kano
+655,Youth (18–25),Female,6,39.83,1436,30.2,16,6,SportyBet,Yes,No,Yes,3,High,Yes,Lagos
+656,Old (41–60),Female,15,28.74,1298,23.4,9,3,Betway,Yes,Yes,Yes,8,High,Yes,Enugu
+657,Adult (26–40),Female,23,40.44,1499,12.1,15,10,Betway,Yes,Yes,No,11,High,No,Ibadan
+658,Old (41–60),Female,1,23.34,1263,25.5,10,1,Bet9ja,Yes,No,No,2,High,No,Abuja
+659,Old (41–60),Male,13,27.1,619,29.2,18,4,Bet9ja,Yes,No,Yes,7,High,Yes,Enugu
+660,Youth (18–25),Male,13,24.22,1311,11.3,7,1,NairaBet,Yes,Yes,No,2,High,No,Abuja
+661,Old (41–60),Female,21,27.51,599,19.8,20,3,1xBet,Yes,Yes,No,12,High,No,Abuja
+662,Adult (26–40),Female,17,55.38,948,20.9,20,2,1xBet,No,No,No,8,Medium,Yes,Abuja
+663,Adult (26–40),Male,18,25.37,1451,26.1,15,7,Bet9ja,No,No,No,7,Medium,No,Abuja
+664,Adult (26–40),Male,10,51.58,668,20.6,6,1,Bet9ja,Yes,Yes,Yes,8,Medium,Yes,Enugu
+665,Old (41–60),Male,13,27.33,531,23.2,14,2,1xBet,No,No,No,5,Medium,Yes,Lagos
+666,Youth (18–25),Female,7,34.99,805,17.7,11,7,1xBet,Yes,No,No,5,High,No,Lagos
+667,Old (41–60),Female,21,24.84,710,32.6,7,7,SportyBet,Yes,Yes,No,2,Low,No,Enugu
+668,Old (41–60),Female,1,39.3,1499,28.2,17,6,Bet9ja,No,Yes,No,1,Low,Yes,Enugu
+669,Old (41–60),Female,2,41.23,840,26.4,9,2,SportyBet,Yes,No,No,11,Low,No,Port Harcourt
+670,Adult (26–40),Female,5,40.58,992,21.9,13,3,1xBet,Yes,No,Yes,11,High,No,Abuja
+671,Youth (18–25),Male,19,57.73,1146,16.7,1,4,NairaBet,No,Yes,Yes,4,Medium,Yes,Ibadan
+672,Adult (26–40),Female,4,23.68,664,4.2,20,6,BetKing,Yes,No,No,6,Medium,Yes,Kano
+673,Adult (26–40),Female,13,51.79,855,9.4,14,1,Bet9ja,No,No,Yes,5,Medium,No,Abuja
+674,Youth (18–25),Male,5,54.52,440,12.9,14,9,SportyBet,Yes,Yes,No,9,Medium,No,Lagos
+675,Adult (26–40),Male,20,48.83,1329,10.9,1,1,NairaBet,Yes,Yes,No,3,High,Yes,Lagos
+676,Youth (18–25),Male,10,10.03,600,10.8,3,5,Betway,Yes,No,Yes,1,Medium,Yes,Ibadan
+677,Adult (26–40),Male,10,36.32,601,28.5,9,1,SportyBet,Yes,Yes,Yes,5,High,No,Enugu
+678,Youth (18–25),Female,22,12.95,1259,12.8,10,2,Betway,No,Yes,Yes,1,Low,No,Port Harcourt
+679,Youth (18–25),Female,12,12.63,383,4.2,3,7,1xBet,Yes,Yes,No,6,Medium,No,Ibadan
+680,Youth (18–25),Male,12,49.23,763,31.5,16,9,SportyBet,Yes,Yes,Yes,10,High,No,Ibadan
+681,Youth (18–25),Female,3,29.9,939,31.2,11,8,Betway,No,No,No,11,High,Yes,Lagos
+682,Youth (18–25),Female,18,37.41,1113,25.7,2,3,BetKing,Yes,Yes,No,4,High,Yes,Enugu
+683,Youth (18–25),Male,5,27.18,1012,8.6,15,8,NairaBet,Yes,No,No,5,Low,Yes,Ibadan
+684,Youth (18–25),Male,25,40.71,404,7.4,12,3,NairaBet,No,Yes,No,9,High,No,Abuja
+685,Old (41–60),Female,25,18.93,662,29.7,17,10,SportyBet,No,Yes,Yes,9,High,No,Enugu
+686,Old (41–60),Male,4,39.99,1012,4.4,10,7,Bet9ja,Yes,Yes,Yes,9,Low,Yes,Ibadan
+687,Old (41–60),Male,16,52.87,875,30.3,18,8,1xBet,Yes,Yes,Yes,10,High,No,Lagos
+688,Youth (18–25),Male,19,16.77,494,21.8,18,10,Bet9ja,Yes,No,No,8,Low,No,Abuja
+689,Youth (18–25),Male,19,10.42,656,4.5,3,10,SportyBet,Yes,Yes,Yes,9,High,Yes,Port Harcourt
+690,Old (41–60),Female,14,14.21,706,7.4,16,5,Betway,Yes,Yes,Yes,9,Medium,Yes,Ibadan
+691,Youth (18–25),Male,21,58.99,554,34.6,6,5,BetKing,No,Yes,No,2,Medium,Yes,Kano
+692,Youth (18–25),Male,20,26.34,692,4.6,6,9,Betway,No,No,Yes,8,Medium,No,Port Harcourt
+693,Adult (26–40),Female,7,47.58,1471,30.9,11,7,SportyBet,No,No,Yes,5,High,No,Ibadan
+694,Old (41–60),Female,17,28.1,380,25.9,1,1,SportyBet,Yes,No,Yes,8,Low,Yes,Ibadan
+695,Old (41–60),Male,22,42.34,983,28.5,17,7,NairaBet,No,No,Yes,7,Medium,Yes,Enugu
+696,Adult (26–40),Male,13,40,1216,31,15,3,1xBet,No,Yes,No,1,Medium,Yes,Kano
+697,Adult (26–40),Male,8,51.71,782,22.2,8,2,Bet9ja,Yes,Yes,Yes,4,Medium,Yes,Lagos
+698,Old (41–60),Female,21,25.39,1374,27.7,5,1,Bet9ja,Yes,Yes,Yes,5,High,Yes,Lagos
+699,Old (41–60),Male,24,51.01,842,24.9,1,1,BetKing,Yes,Yes,No,3,Low,Yes,Kano
+700,Old (41–60),Female,5,32.26,1074,18.1,15,4,Bet9ja,Yes,Yes,No,11,Medium,No,Port Harcourt
+701,Old (41–60),Female,15,37.63,1174,31.1,15,8,NairaBet,No,No,Yes,12,Low,No,Kano
+702,Adult (26–40),Male,19,44.05,1108,27.9,11,9,SportyBet,Yes,No,No,4,Medium,No,Kano
+703,Youth (18–25),Male,6,35.86,1052,20.6,17,3,SportyBet,No,Yes,No,8,High,No,Enugu
+704,Adult (26–40),Female,18,46.07,1087,17.8,3,2,BetKing,No,Yes,No,1,Low,No,Kano
+705,Youth (18–25),Female,10,27.37,1105,3.6,7,7,SportyBet,Yes,No,No,2,High,No,Enugu
+706,Youth (18–25),Male,5,31.63,1320,14,15,1,Bet9ja,No,No,No,2,Medium,No,Enugu
+707,Adult (26–40),Male,10,37.02,979,22.9,4,10,SportyBet,Yes,No,No,7,Medium,Yes,Ibadan
+708,Youth (18–25),Female,8,57.66,849,15.8,12,8,BetKing,Yes,No,No,7,High,Yes,Lagos
+709,Youth (18–25),Female,6,23.04,1292,19.2,9,7,Bet9ja,Yes,Yes,Yes,12,Low,No,Ibadan
+710,Old (41–60),Female,1,10.44,778,21.8,2,6,BetKing,Yes,No,No,1,Medium,No,Abuja
+711,Youth (18–25),Male,14,24.67,1347,21.4,15,9,Betway,No,No,No,11,Medium,No,Kano
+712,Adult (26–40),Female,10,15.56,533,27.4,17,3,SportyBet,Yes,No,No,12,Medium,No,Abuja
+713,Old (41–60),Male,4,27.19,1366,6.4,20,5,SportyBet,No,No,Yes,5,High,No,Enugu
+714,Youth (18–25),Male,2,57.43,733,11.3,5,9,1xBet,Yes,No,Yes,2,High,No,Lagos
+715,Adult (26–40),Female,3,55.96,1202,30.3,7,1,Bet9ja,Yes,No,No,1,Medium,Yes,Abuja
+716,Adult (26–40),Male,14,44.62,1015,20.9,3,1,BetKing,No,No,No,1,Medium,No,Port Harcourt
+717,Adult (26–40),Female,1,48.06,898,33.4,4,3,Bet9ja,Yes,Yes,No,7,Medium,Yes,Ibadan
+718,Adult (26–40),Male,7,30.09,305,19.2,4,2,SportyBet,No,No,Yes,8,Medium,Yes,Ibadan
+719,Old (41–60),Female,7,42.87,1392,25.5,17,1,BetKing,No,No,No,1,High,Yes,Abuja
+720,Adult (26–40),Female,23,39.23,1145,7.3,16,10,SportyBet,Yes,No,Yes,8,Low,Yes,Kano
+721,Old (41–60),Female,20,20.1,836,30.7,13,5,BetKing,Yes,Yes,Yes,2,Low,No,Ibadan
+722,Adult (26–40),Female,9,26.06,738,8.4,19,9,BetKing,No,Yes,Yes,7,High,No,Abuja
+723,Old (41–60),Female,22,22.77,1081,20.8,20,3,SportyBet,No,No,Yes,11,High,No,Abuja
+724,Adult (26–40),Male,7,28.01,383,4.8,17,5,Betway,No,Yes,No,5,Medium,No,Enugu
+725,Old (41–60),Female,10,23.36,1206,7.4,16,9,BetKing,Yes,No,No,10,Low,No,Port Harcourt
+726,Old (41–60),Male,6,45.31,1325,3,3,4,Betway,Yes,No,No,10,High,Yes,Port Harcourt
+727,Old (41–60),Male,2,58.54,892,3.5,18,6,NairaBet,Yes,Yes,Yes,1,Low,No,Ibadan
+728,Old (41–60),Male,1,12.46,1040,9.2,3,5,Betway,Yes,Yes,No,12,Medium,Yes,Ibadan
+729,Adult (26–40),Male,10,26.02,517,18.3,4,1,NairaBet,Yes,Yes,No,8,High,Yes,Kano
+730,Youth (18–25),Male,5,55.81,1443,22.8,15,8,SportyBet,Yes,No,Yes,8,Medium,Yes,Enugu
+731,Youth (18–25),Female,5,15.8,641,19.5,2,1,Betway,Yes,No,Yes,5,Low,No,Enugu
+732,Youth (18–25),Male,17,24.65,557,18.6,18,4,1xBet,Yes,No,Yes,7,Low,No,Lagos
+733,Adult (26–40),Female,22,37.25,1344,3.4,8,6,NairaBet,Yes,No,No,7,Medium,Yes,Abuja
+734,Adult (26–40),Female,17,20.01,1486,3.9,16,3,Bet9ja,No,No,No,2,High,Yes,Ibadan
+735,Adult (26–40),Female,5,18.86,928,33.2,10,8,SportyBet,Yes,Yes,Yes,7,High,Yes,Abuja
+736,Old (41–60),Male,2,32.12,1372,4.9,6,10,Bet9ja,No,No,Yes,9,Low,No,Port Harcourt
+737,Old (41–60),Male,3,58.16,1360,32.1,11,7,BetKing,Yes,Yes,Yes,12,High,Yes,Ibadan
+738,Youth (18–25),Female,7,23.34,914,22.7,9,8,1xBet,Yes,No,Yes,10,Medium,No,Ibadan
+739,Youth (18–25),Female,22,33.54,594,24.4,3,1,SportyBet,Yes,Yes,Yes,2,High,Yes,Enugu
+740,Old (41–60),Male,6,50.12,1132,3.5,16,8,BetKing,No,Yes,No,10,High,Yes,Ibadan
+741,Youth (18–25),Female,12,24.99,647,27.3,13,6,Bet9ja,No,Yes,No,11,High,Yes,Ibadan
+742,Youth (18–25),Male,22,39.79,1206,23.4,18,6,NairaBet,No,No,No,2,Medium,No,Abuja
+743,Youth (18–25),Female,18,14.56,1196,13.7,14,10,NairaBet,No,Yes,No,9,High,Yes,Ibadan
+744,Youth (18–25),Female,13,48.43,1423,22.6,5,8,SportyBet,Yes,No,No,7,Low,No,Kano
+745,Adult (26–40),Male,9,23.55,805,21.3,4,5,SportyBet,No,Yes,Yes,1,High,Yes,Port Harcourt
+746,Youth (18–25),Male,6,22.48,606,27.9,17,3,NairaBet,Yes,No,No,9,Medium,Yes,Lagos
+747,Youth (18–25),Female,7,37.47,1088,11.6,17,3,Betway,Yes,Yes,Yes,11,High,No,Lagos
+748,Adult (26–40),Female,4,39.14,452,22,14,6,Betway,No,No,No,4,Medium,Yes,Ibadan
+749,Old (41–60),Male,8,34.38,829,16.9,12,7,1xBet,Yes,No,No,2,Medium,No,Abuja
+750,Adult (26–40),Male,15,18.8,393,6.1,10,9,NairaBet,Yes,No,Yes,1,Medium,Yes,Ibadan
+751,Youth (18–25),Male,21,55.57,484,14.2,7,3,Bet9ja,No,Yes,Yes,11,Low,No,Lagos
+752,Old (41–60),Male,11,29.35,489,25.2,20,5,NairaBet,Yes,No,Yes,10,Low,No,Lagos
+753,Youth (18–25),Male,13,21.87,415,10.7,20,7,NairaBet,No,Yes,No,1,Medium,Yes,Kano
+754,Old (41–60),Female,9,51.94,780,4.2,1,7,SportyBet,Yes,No,No,3,High,Yes,Lagos
+755,Old (41–60),Male,7,40.05,1363,24,2,9,NairaBet,Yes,Yes,Yes,4,High,No,Enugu
+756,Old (41–60),Male,8,20.14,1428,26.5,14,4,Betway,No,Yes,No,12,High,No,Lagos
+757,Adult (26–40),Male,1,31.98,922,21.2,15,9,NairaBet,Yes,Yes,Yes,3,High,No,Ibadan
+758,Old (41–60),Male,10,19.88,1386,29.8,4,4,NairaBet,Yes,Yes,No,7,Medium,No,Abuja
+759,Youth (18–25),Male,3,44.17,1468,3.8,6,2,SportyBet,No,Yes,No,2,Medium,Yes,Abuja
+760,Adult (26–40),Female,3,13.61,1458,14.1,4,10,SportyBet,Yes,No,No,7,Medium,Yes,Port Harcourt
+761,Old (41–60),Female,4,55.05,365,34.2,12,1,SportyBet,No,No,Yes,11,High,Yes,Kano
+762,Adult (26–40),Male,1,54.43,1488,10.1,11,1,Betway,Yes,Yes,No,12,Low,Yes,Kano
+763,Adult (26–40),Male,12,42.26,1488,4.5,8,5,NairaBet,No,Yes,No,8,High,No,Lagos
+764,Youth (18–25),Female,25,12.01,728,20.4,11,1,Betway,Yes,Yes,No,6,Medium,No,Abuja
+765,Youth (18–25),Female,11,33.13,1335,16.3,14,7,NairaBet,No,No,No,8,Low,Yes,Enugu
+766,Old (41–60),Male,10,51.13,705,22.5,10,3,Bet9ja,Yes,No,Yes,10,High,No,Port Harcourt
+767,Adult (26–40),Male,24,34.19,350,19.8,15,9,BetKing,No,No,No,4,Low,No,Ibadan
+768,Youth (18–25),Female,25,19.24,949,9.5,15,1,NairaBet,No,Yes,No,6,Low,No,Abuja
+769,Old (41–60),Female,5,36.25,1200,31.1,7,3,SportyBet,Yes,No,Yes,8,Low,No,Abuja
+770,Adult (26–40),Female,7,54.83,333,8.8,10,4,Bet9ja,Yes,No,No,3,Medium,Yes,Port Harcourt
+771,Old (41–60),Female,11,34.1,1111,7.2,13,4,BetKing,No,Yes,Yes,7,High,Yes,Lagos
+772,Adult (26–40),Male,6,41.44,1314,30.7,9,2,NairaBet,Yes,Yes,No,2,Medium,Yes,Ibadan
+773,Adult (26–40),Female,11,13.75,823,21.6,9,2,NairaBet,Yes,No,No,7,Medium,No,Kano
+774,Youth (18–25),Female,20,48.37,1450,7.8,19,1,NairaBet,Yes,Yes,No,1,High,No,Kano
+775,Youth (18–25),Female,18,37.08,1336,24.1,10,2,BetKing,Yes,Yes,No,9,Low,No,Port Harcourt
+776,Old (41–60),Male,4,40.94,919,14.5,16,4,SportyBet,Yes,No,Yes,2,High,Yes,Enugu
+777,Adult (26–40),Male,19,49.52,717,17.8,15,8,NairaBet,Yes,No,Yes,3,Medium,No,Ibadan
+778,Adult (26–40),Female,3,53.24,417,12.2,4,9,NairaBet,Yes,Yes,No,9,Low,Yes,Kano
+779,Youth (18–25),Female,11,12.68,572,17.7,4,3,NairaBet,Yes,No,Yes,6,High,Yes,Kano
+780,Old (41–60),Female,12,53.93,956,22.6,17,7,1xBet,No,No,No,12,Low,No,Port Harcourt
+781,Old (41–60),Female,7,47.74,387,33,10,4,NairaBet,No,No,No,8,Medium,Yes,Lagos
+782,Youth (18–25),Female,24,47.14,728,14.3,4,5,SportyBet,Yes,Yes,No,9,High,No,Enugu
+783,Adult (26–40),Male,16,17.05,802,23,19,5,NairaBet,Yes,Yes,Yes,8,High,Yes,Enugu
+784,Youth (18–25),Male,9,53.27,1450,15.2,19,1,NairaBet,Yes,No,Yes,11,High,No,Kano
+785,Youth (18–25),Female,21,13.83,1020,9.6,19,4,1xBet,No,Yes,No,9,High,Yes,Enugu
+786,Adult (26–40),Male,15,40.3,1426,25.5,18,2,SportyBet,Yes,No,Yes,3,High,Yes,Ibadan
+787,Adult (26–40),Female,23,27.85,608,24.7,10,10,BetKing,Yes,No,No,2,Low,Yes,Port Harcourt
+788,Youth (18–25),Male,13,44.93,658,17.8,17,1,Betway,No,Yes,No,11,High,No,Enugu
+789,Youth (18–25),Female,25,28.6,816,8,18,5,BetKing,Yes,Yes,Yes,12,Low,Yes,Enugu
+790,Youth (18–25),Male,24,39.42,1319,28.4,9,6,1xBet,Yes,No,Yes,10,Low,No,Ibadan
+791,Adult (26–40),Female,18,33.67,1261,8.8,4,2,Betway,Yes,Yes,Yes,12,High,No,Port Harcourt
+792,Youth (18–25),Male,16,21.24,901,8.5,8,7,Betway,Yes,Yes,Yes,2,Low,No,Abuja
+793,Youth (18–25),Female,5,27.27,466,24.8,19,2,1xBet,No,No,Yes,7,Medium,No,Enugu
+794,Old (41–60),Female,9,28.04,970,14.2,1,4,Betway,No,No,Yes,8,Medium,Yes,Ibadan
+795,Youth (18–25),Female,22,30.42,1072,12.1,16,7,Betway,Yes,Yes,No,1,Low,Yes,Abuja
+796,Adult (26–40),Female,9,27.48,782,30.2,19,4,1xBet,No,Yes,Yes,9,High,Yes,Abuja
+797,Youth (18–25),Male,17,24.68,1046,22.6,6,9,Bet9ja,Yes,Yes,No,4,Low,No,Enugu
+798,Adult (26–40),Male,24,29.68,463,22.3,7,4,BetKing,No,No,No,6,Medium,No,Enugu
+799,Old (41–60),Male,9,12.69,438,9.8,8,8,Bet9ja,No,No,No,4,Low,Yes,Ibadan
+800,Youth (18–25),Male,20,11.18,1406,7.2,3,3,BetKing,Yes,Yes,Yes,1,Low,Yes,Kano
+801,Old (41–60),Male,13,20.03,818,21.1,17,5,BetKing,Yes,No,Yes,8,High,Yes,Ibadan
+802,Old (41–60),Female,6,12.11,1354,9.1,2,7,Bet9ja,No,Yes,No,12,Medium,No,Kano
+803,Adult (26–40),Male,13,53.29,803,19.6,12,8,SportyBet,Yes,No,No,8,High,No,Enugu
+804,Youth (18–25),Male,17,15.16,528,13.7,16,10,NairaBet,No,No,Yes,5,High,No,Abuja
+805,Old (41–60),Female,19,38.02,1164,3.5,20,7,SportyBet,Yes,Yes,No,10,Low,No,Kano
+806,Old (41–60),Female,16,46.45,470,11.9,17,9,1xBet,Yes,No,No,5,Medium,Yes,Port Harcourt
+807,Youth (18–25),Female,7,28.24,1380,30,18,3,Betway,Yes,Yes,No,8,High,Yes,Enugu
+808,Adult (26–40),Female,2,10.55,1242,10.1,3,4,SportyBet,Yes,Yes,Yes,5,High,No,Enugu
+809,Old (41–60),Male,22,45.37,993,9.2,20,7,SportyBet,Yes,Yes,Yes,3,Low,Yes,Kano
+810,Adult (26–40),Female,24,40.45,957,31.4,4,8,BetKing,Yes,Yes,No,6,Low,Yes,Lagos
+811,Old (41–60),Female,8,24.95,1023,14.5,1,9,1xBet,No,Yes,Yes,1,High,Yes,Abuja
+812,Youth (18–25),Male,22,18.9,840,30.8,13,2,1xBet,Yes,No,No,9,High,No,Port Harcourt
+813,Youth (18–25),Female,21,15.4,1006,33.8,17,1,1xBet,No,Yes,No,5,Medium,No,Kano
+814,Youth (18–25),Female,25,37.04,1251,20.6,1,6,1xBet,No,Yes,No,11,High,No,Enugu
+815,Adult (26–40),Male,12,58.08,809,12,15,4,1xBet,No,Yes,Yes,8,High,No,Ibadan
+816,Adult (26–40),Female,17,18.63,779,3.5,2,1,BetKing,Yes,No,No,9,Low,Yes,Lagos
+817,Youth (18–25),Female,5,33.99,742,26.1,5,4,SportyBet,Yes,Yes,No,6,High,Yes,Ibadan
+818,Old (41–60),Male,21,58.88,1177,24.1,1,1,1xBet,No,Yes,No,11,Low,No,Abuja
+819,Youth (18–25),Female,8,29.97,814,6.5,6,6,1xBet,No,Yes,Yes,7,Medium,Yes,Port Harcourt
+820,Adult (26–40),Female,1,24.1,531,8.7,5,6,SportyBet,No,Yes,Yes,10,Medium,Yes,Lagos
+821,Youth (18–25),Female,2,19.13,1443,19,20,2,1xBet,No,No,No,10,Medium,Yes,Port Harcourt
+822,Youth (18–25),Male,14,29.14,1288,24,10,4,Betway,No,No,Yes,7,High,No,Abuja
+823,Old (41–60),Female,5,20.78,1445,34.9,14,9,SportyBet,No,Yes,Yes,4,Medium,No,Kano
+824,Adult (26–40),Female,20,45.87,709,11.7,16,1,BetKing,Yes,Yes,Yes,12,Low,Yes,Kano
+825,Youth (18–25),Female,23,45.08,554,15.3,2,3,Bet9ja,No,Yes,Yes,5,Low,No,Enugu
+826,Old (41–60),Male,16,59.09,858,32.6,4,5,NairaBet,Yes,Yes,Yes,11,High,No,Kano
+827,Adult (26–40),Male,22,17.86,1319,6.2,14,1,SportyBet,No,No,Yes,1,Medium,Yes,Lagos
+828,Youth (18–25),Female,9,16.63,750,30.8,13,6,NairaBet,No,No,Yes,10,High,Yes,Lagos
+829,Old (41–60),Male,12,57.08,793,30.6,7,3,SportyBet,Yes,No,No,3,Medium,Yes,Abuja
+830,Youth (18–25),Female,8,52.38,569,6.4,7,8,BetKing,Yes,Yes,No,2,Low,Yes,Abuja
+831,Youth (18–25),Female,8,18.06,814,6.1,2,7,BetKing,Yes,Yes,Yes,11,Medium,No,Abuja
+832,Old (41–60),Female,10,37.09,416,4.8,17,6,BetKing,Yes,Yes,No,12,Low,No,Abuja
+833,Adult (26–40),Male,3,34.29,948,29.3,10,2,1xBet,Yes,Yes,Yes,3,Medium,No,Lagos
+834,Adult (26–40),Male,18,39.72,602,4.5,17,8,Betway,Yes,No,Yes,10,Medium,Yes,Lagos
+835,Youth (18–25),Male,20,42.74,451,22.2,8,7,Betway,No,Yes,Yes,4,Medium,No,Enugu
+836,Youth (18–25),Male,24,38.94,452,21,20,8,Betway,Yes,No,Yes,4,Medium,Yes,Enugu
+837,Adult (26–40),Male,3,11.07,1396,25.2,12,6,NairaBet,No,No,Yes,12,Medium,No,Kano
+838,Youth (18–25),Female,17,16.72,1476,6.7,13,8,NairaBet,Yes,Yes,No,12,High,No,Ibadan
+839,Adult (26–40),Female,2,49.74,884,3.1,10,9,BetKing,No,Yes,Yes,12,Low,No,Enugu
+840,Youth (18–25),Male,23,58.17,324,6.3,8,6,BetKing,No,No,Yes,1,Low,No,Abuja
+841,Youth (18–25),Female,1,33.41,1308,12.8,11,6,Betway,Yes,Yes,Yes,8,High,Yes,Port Harcourt
+842,Youth (18–25),Female,22,32.43,1404,19.1,7,6,Bet9ja,No,Yes,No,11,High,No,Kano
+843,Old (41–60),Female,3,40.8,1054,11.9,4,6,Betway,Yes,Yes,No,12,High,No,Ibadan
+844,Youth (18–25),Female,6,44.22,1137,22.2,1,2,SportyBet,Yes,No,No,4,Low,Yes,Enugu
+845,Adult (26–40),Female,15,21.41,842,21.4,8,2,1xBet,No,Yes,No,8,Medium,No,Enugu
+846,Old (41–60),Female,23,36.96,475,19.1,6,10,Betway,Yes,No,Yes,4,Low,Yes,Enugu
+847,Old (41–60),Male,17,49.97,304,19.5,18,3,BetKing,Yes,Yes,Yes,6,Low,Yes,Enugu
+848,Youth (18–25),Female,4,39.9,1410,17,13,4,Bet9ja,Yes,No,Yes,5,High,Yes,Port Harcourt
+849,Old (41–60),Female,15,50.98,506,18.9,2,9,NairaBet,Yes,No,No,9,High,Yes,Lagos
+850,Youth (18–25),Male,8,41.03,734,7.2,8,7,BetKing,Yes,Yes,Yes,8,High,No,Port Harcourt
+851,Old (41–60),Female,7,39.88,1156,9.4,8,7,Bet9ja,Yes,Yes,No,11,Low,Yes,Lagos
+852,Youth (18–25),Female,1,40.74,589,10,17,2,Betway,Yes,No,Yes,8,Medium,No,Port Harcourt
+853,Adult (26–40),Female,10,16.76,1261,22.2,9,3,Betway,No,No,No,3,Low,Yes,Enugu
+854,Adult (26–40),Male,11,37.59,1158,7.4,16,4,1xBet,Yes,Yes,Yes,10,Medium,No,Abuja
+855,Adult (26–40),Male,3,49.06,713,30.3,16,5,NairaBet,Yes,Yes,Yes,8,Medium,Yes,Kano
+856,Adult (26–40),Female,3,30.51,644,29.2,13,4,Betway,No,No,Yes,11,Low,Yes,Ibadan
+857,Youth (18–25),Female,18,39.7,955,31.9,4,8,NairaBet,Yes,Yes,Yes,2,Low,Yes,Ibadan
+858,Youth (18–25),Female,16,59.7,1039,14.3,13,2,1xBet,No,Yes,No,11,Medium,Yes,Lagos
+859,Adult (26–40),Female,2,42.98,575,15.6,2,9,Bet9ja,Yes,Yes,Yes,8,High,No,Port Harcourt
+860,Old (41–60),Male,14,26.44,1499,28.9,8,9,Bet9ja,Yes,Yes,Yes,12,Low,No,Ibadan
+861,Adult (26–40),Female,7,13.6,818,28,17,8,NairaBet,No,Yes,Yes,12,High,No,Enugu
+862,Youth (18–25),Male,24,42.77,717,22.7,8,7,Betway,Yes,Yes,No,9,Medium,No,Kano
+863,Youth (18–25),Male,7,58.61,849,17.7,15,5,BetKing,Yes,No,Yes,4,Low,Yes,Abuja
+864,Adult (26–40),Male,3,15.45,1416,22.4,6,1,Bet9ja,Yes,Yes,No,12,Medium,Yes,Abuja
+865,Old (41–60),Female,13,29.8,1479,23.3,2,6,1xBet,Yes,Yes,No,3,High,Yes,Ibadan
+866,Old (41–60),Female,8,58.23,1484,11.6,18,7,Betway,No,Yes,No,10,Medium,Yes,Ibadan
+867,Adult (26–40),Male,3,16.62,1430,23.8,3,2,SportyBet,Yes,Yes,No,8,High,Yes,Enugu
+868,Youth (18–25),Female,9,44.53,384,24.2,10,8,Bet9ja,No,No,No,4,High,No,Port Harcourt
+869,Youth (18–25),Male,16,20.07,511,21,2,3,Bet9ja,No,Yes,Yes,10,Low,Yes,Enugu
+870,Youth (18–25),Female,23,30.38,1311,8.4,15,8,Betway,Yes,Yes,No,2,Medium,Yes,Ibadan
+871,Old (41–60),Male,20,38.48,802,31.5,3,5,Bet9ja,Yes,Yes,Yes,1,Low,No,Port Harcourt
+872,Youth (18–25),Male,6,12.14,1028,7.9,16,1,NairaBet,No,No,No,7,High,No,Kano
+873,Youth (18–25),Female,20,51.62,362,25,7,5,SportyBet,Yes,Yes,No,2,Low,No,Ibadan
+874,Youth (18–25),Female,11,30.15,1193,11.9,3,6,Bet9ja,Yes,No,Yes,1,Low,Yes,Kano
+875,Youth (18–25),Male,11,51.28,546,23.9,7,1,SportyBet,Yes,Yes,Yes,5,Low,No,Enugu
+876,Adult (26–40),Male,25,48.8,701,29.4,17,9,1xBet,Yes,Yes,No,7,Low,Yes,Lagos
+877,Adult (26–40),Female,1,49.26,492,32.6,4,6,Bet9ja,Yes,No,No,4,Medium,No,Enugu
+878,Adult (26–40),Male,22,52.51,609,18.6,18,2,Bet9ja,Yes,No,No,1,High,Yes,Lagos
+879,Youth (18–25),Male,1,58.8,552,15.2,5,2,1xBet,Yes,Yes,Yes,11,Low,Yes,Enugu
+880,Adult (26–40),Male,19,17.72,861,14.5,18,4,BetKing,No,Yes,No,8,High,No,Port Harcourt
+881,Old (41–60),Male,7,11.98,775,14.2,17,9,1xBet,Yes,Yes,No,10,High,No,Kano
+882,Youth (18–25),Male,4,59.93,1276,17.9,17,1,BetKing,No,No,Yes,7,Medium,No,Ibadan
+883,Old (41–60),Male,18,43.55,984,27.7,15,6,BetKing,No,Yes,No,4,Low,Yes,Port Harcourt
+884,Old (41–60),Male,17,14.43,327,29.1,6,8,SportyBet,No,Yes,No,10,Medium,Yes,Abuja
+885,Old (41–60),Male,1,18.03,813,19.6,7,1,Betway,Yes,No,No,3,Medium,Yes,Port Harcourt
+886,Adult (26–40),Female,6,12.33,890,5.9,16,9,SportyBet,Yes,Yes,No,8,Low,No,Kano
+887,Youth (18–25),Male,20,29,722,25.3,20,6,BetKing,Yes,No,No,4,Low,No,Enugu
+888,Adult (26–40),Male,22,14.01,938,21.9,19,1,1xBet,No,Yes,Yes,1,Low,No,Lagos
+889,Youth (18–25),Female,12,41.83,1080,9.8,4,1,BetKing,No,Yes,No,9,Medium,No,Kano
+890,Adult (26–40),Male,21,53.31,409,22.2,10,4,SportyBet,Yes,No,Yes,1,Low,No,Abuja
+891,Old (41–60),Male,18,32.51,470,6.2,12,2,BetKing,No,No,No,4,High,Yes,Abuja
+892,Youth (18–25),Female,8,56.27,383,21.2,20,7,NairaBet,Yes,Yes,Yes,9,Low,Yes,Enugu
+893,Youth (18–25),Male,5,49.79,955,32.6,7,8,Bet9ja,No,Yes,Yes,6,Low,Yes,Lagos
+894,Adult (26–40),Female,18,16.2,608,27.9,6,6,Bet9ja,Yes,Yes,No,3,Medium,Yes,Kano
+895,Old (41–60),Male,3,52.49,902,26.3,2,2,SportyBet,Yes,No,Yes,7,Low,No,Ibadan
+896,Old (41–60),Male,17,34.05,783,8.5,19,8,Bet9ja,Yes,No,No,5,Low,Yes,Port Harcourt
+897,Old (41–60),Female,16,56.62,600,12.8,2,6,NairaBet,No,Yes,No,1,Medium,Yes,Ibadan
+898,Youth (18–25),Female,10,54.66,1392,14.3,13,4,SportyBet,Yes,Yes,No,5,Low,No,Enugu
+899,Youth (18–25),Female,19,43.93,630,30.1,5,8,BetKing,No,No,No,5,High,Yes,Lagos
+900,Adult (26–40),Female,4,54.96,828,23.5,16,5,Bet9ja,Yes,Yes,No,8,High,No,Abuja
+901,Youth (18–25),Female,8,20.67,998,25.4,7,6,SportyBet,No,No,No,1,High,No,Kano
+902,Adult (26–40),Female,17,24.96,755,25.2,19,9,NairaBet,No,No,No,7,High,Yes,Ibadan
+903,Youth (18–25),Female,16,18.31,520,17.4,19,10,Bet9ja,Yes,Yes,No,5,High,Yes,Kano
+904,Adult (26–40),Male,2,52.02,996,21.7,18,9,NairaBet,No,Yes,Yes,3,Low,No,Port Harcourt
+905,Adult (26–40),Male,9,11.17,418,22.5,7,4,SportyBet,Yes,No,No,5,Medium,No,Port Harcourt
+906,Old (41–60),Male,6,58.23,883,23.5,16,5,SportyBet,Yes,No,No,10,Medium,Yes,Abuja
+907,Old (41–60),Male,11,44.86,856,3.9,11,8,NairaBet,No,No,No,3,Medium,Yes,Ibadan
+908,Youth (18–25),Female,9,48.79,644,31.6,13,5,NairaBet,Yes,No,No,2,High,Yes,Kano
+909,Youth (18–25),Female,2,11.79,1462,17.2,6,7,BetKing,No,No,No,7,High,Yes,Enugu
+910,Old (41–60),Female,19,28.78,1102,8.6,4,8,Bet9ja,Yes,Yes,Yes,5,High,No,Enugu
+911,Youth (18–25),Male,21,56.27,1261,28.7,4,6,Betway,Yes,Yes,No,1,Medium,No,Port Harcourt
+912,Youth (18–25),Female,1,51.9,483,31.3,19,8,1xBet,No,No,Yes,12,Medium,Yes,Lagos
+913,Adult (26–40),Male,12,28.26,1253,13.6,15,10,BetKing,Yes,No,Yes,5,Medium,No,Port Harcourt
+914,Old (41–60),Male,18,22.47,1343,12.1,2,8,Bet9ja,Yes,No,Yes,5,High,No,Port Harcourt
+915,Youth (18–25),Male,9,54.67,848,34.7,7,4,NairaBet,Yes,Yes,No,9,Low,Yes,Abuja
+916,Youth (18–25),Male,10,37.48,510,28.4,16,5,Bet9ja,Yes,Yes,No,7,Medium,No,Abuja
+917,Adult (26–40),Female,23,11.18,1296,27.5,11,6,1xBet,Yes,Yes,Yes,5,High,Yes,Port Harcourt
+918,Youth (18–25),Female,23,11.71,1409,26.6,5,10,NairaBet,Yes,Yes,Yes,5,Medium,No,Abuja
+919,Adult (26–40),Male,2,48.42,694,32.3,5,2,Bet9ja,Yes,Yes,No,10,Medium,No,Kano
+920,Adult (26–40),Male,5,52.81,1305,3.3,1,3,Betway,Yes,No,No,6,Low,Yes,Port Harcourt
+921,Adult (26–40),Female,15,50.57,486,31.1,19,2,1xBet,No,No,Yes,7,Low,Yes,Enugu
+922,Old (41–60),Female,8,36.15,1349,17.8,16,5,1xBet,No,Yes,Yes,2,Low,No,Kano
+923,Adult (26–40),Male,18,53.81,1269,27.6,2,5,Betway,Yes,Yes,Yes,10,Medium,No,Ibadan
+924,Adult (26–40),Male,14,25.19,1112,8.9,6,7,NairaBet,No,Yes,No,4,Medium,Yes,Abuja
+925,Adult (26–40),Female,19,34.3,413,5.9,18,6,BetKing,Yes,Yes,Yes,9,Low,Yes,Kano
+926,Youth (18–25),Male,10,21.8,625,3.9,8,8,BetKing,No,No,Yes,3,Medium,Yes,Abuja
+927,Youth (18–25),Male,19,10.91,768,6.7,17,1,1xBet,No,Yes,No,6,Low,Yes,Lagos
+928,Youth (18–25),Male,13,15.8,544,27,20,4,Bet9ja,Yes,Yes,Yes,8,Low,Yes,Lagos
+929,Youth (18–25),Male,25,39.7,305,13.7,7,6,Bet9ja,Yes,No,Yes,10,High,Yes,Lagos
+930,Youth (18–25),Female,5,49.08,550,10.7,7,5,BetKing,Yes,Yes,Yes,8,Low,No,Port Harcourt
+931,Old (41–60),Female,20,11.95,894,5.8,1,3,1xBet,Yes,Yes,No,1,High,Yes,Ibadan
+932,Adult (26–40),Female,16,56.34,354,22.2,9,7,SportyBet,Yes,Yes,No,7,Low,No,Abuja
+933,Old (41–60),Female,15,47.74,745,11.8,10,1,BetKing,No,No,No,10,Medium,Yes,Kano
+934,Youth (18–25),Female,4,47.65,773,16.5,2,10,1xBet,No,Yes,Yes,10,Low,No,Port Harcourt
+935,Youth (18–25),Female,6,25.06,325,5.6,16,5,SportyBet,No,No,Yes,1,Low,Yes,Lagos
+936,Youth (18–25),Male,25,47.16,893,20.1,1,4,1xBet,Yes,No,Yes,5,Low,Yes,Enugu
+937,Adult (26–40),Male,24,20.85,1364,7.7,12,1,BetKing,No,No,Yes,2,Low,Yes,Kano
+938,Old (41–60),Female,15,29.76,676,7.3,8,8,BetKing,Yes,No,No,7,Medium,No,Abuja
+939,Youth (18–25),Male,8,48.77,853,23.9,3,1,Betway,Yes,Yes,No,9,Low,No,Port Harcourt
+940,Youth (18–25),Male,10,34.04,608,32.6,1,7,BetKing,Yes,Yes,No,9,High,Yes,Abuja
+941,Old (41–60),Male,21,42.55,646,6.4,19,9,1xBet,No,No,Yes,11,Medium,Yes,Ibadan
+942,Adult (26–40),Female,9,46.91,1166,26.7,20,3,Betway,Yes,Yes,Yes,4,Medium,No,Port Harcourt
+943,Youth (18–25),Female,17,51.13,1055,26,7,10,Bet9ja,Yes,Yes,No,4,High,No,Enugu
+944,Old (41–60),Female,18,38.83,443,29.4,3,7,SportyBet,Yes,Yes,No,11,Medium,No,Kano
+945,Youth (18–25),Female,10,33.61,700,18.2,17,2,NairaBet,No,No,Yes,1,Low,No,Abuja
+946,Old (41–60),Female,10,31.55,1466,34.9,2,3,1xBet,Yes,No,No,9,High,No,Ibadan
+947,Adult (26–40),Male,21,39.29,366,21,9,7,NairaBet,Yes,Yes,No,12,Medium,Yes,Kano
+948,Old (41–60),Female,16,39.6,906,24.1,10,2,NairaBet,Yes,No,No,6,Low,No,Lagos
+949,Adult (26–40),Female,11,53.04,1277,3,7,8,BetKing,Yes,No,No,5,Low,No,Kano
+950,Adult (26–40),Male,14,39.59,561,4.1,4,9,1xBet,No,Yes,Yes,5,High,No,Abuja
+951,Old (41–60),Female,7,31.53,1140,32.1,8,5,BetKing,No,No,No,3,Medium,Yes,Port Harcourt
+952,Adult (26–40),Male,24,56.09,979,32.8,13,3,NairaBet,Yes,No,Yes,11,Low,Yes,Abuja
+953,Old (41–60),Female,14,58.13,1077,14.8,8,7,1xBet,Yes,Yes,Yes,3,High,Yes,Enugu
+954,Youth (18–25),Female,25,25.9,1455,21.5,14,5,Betway,Yes,No,Yes,4,Low,No,Ibadan
+955,Old (41–60),Female,20,12.8,444,9.7,16,5,1xBet,Yes,No,No,2,Low,Yes,Lagos
+956,Youth (18–25),Female,12,51.67,305,29.5,18,9,NairaBet,No,No,Yes,12,Medium,Yes,Kano
+957,Old (41–60),Female,19,19.47,647,13.9,1,8,Bet9ja,No,No,Yes,6,High,No,Abuja
+958,Youth (18–25),Male,14,18.7,312,7.5,19,6,1xBet,No,Yes,No,12,Low,Yes,Lagos
+959,Old (41–60),Male,1,50.95,1431,24.9,2,10,Bet9ja,No,Yes,No,5,High,No,Kano
+960,Old (41–60),Male,23,12.01,765,12.3,16,6,SportyBet,Yes,Yes,No,3,Low,No,Kano
+961,Old (41–60),Female,5,16.37,601,4.1,2,3,BetKing,Yes,No,No,5,Medium,Yes,Port Harcourt
+962,Adult (26–40),Male,17,25.14,1278,4,11,9,SportyBet,No,No,Yes,8,High,No,Lagos
+963,Youth (18–25),Female,5,16.43,428,29.5,19,8,NairaBet,Yes,Yes,Yes,4,High,No,Abuja
+964,Youth (18–25),Male,5,25.18,1340,9.8,5,7,1xBet,No,Yes,Yes,12,Medium,Yes,Lagos
+965,Youth (18–25),Female,9,33.34,863,29.9,7,9,SportyBet,No,Yes,No,6,Low,No,Ibadan
+966,Adult (26–40),Female,7,31.56,499,3.5,10,7,Bet9ja,Yes,No,Yes,5,Low,Yes,Enugu
+967,Youth (18–25),Male,15,48.08,684,5,6,1,BetKing,Yes,Yes,Yes,10,Low,No,Ibadan
+968,Adult (26–40),Female,12,55.96,398,33.8,10,10,BetKing,No,Yes,No,4,Medium,Yes,Port Harcourt
+969,Adult (26–40),Female,18,52.74,1163,25,7,5,BetKing,Yes,No,No,9,Low,No,Kano
+970,Old (41–60),Male,17,25.27,897,21.2,7,10,Betway,Yes,No,Yes,5,Medium,Yes,Abuja
+971,Adult (26–40),Male,10,54.14,965,19.6,18,7,BetKing,Yes,No,No,4,Low,Yes,Enugu
+972,Old (41–60),Female,25,58.02,1087,33.4,5,5,Betway,No,Yes,No,12,High,Yes,Ibadan
+973,Old (41–60),Male,12,14.41,473,5.9,5,5,SportyBet,Yes,Yes,Yes,3,High,Yes,Enugu
+974,Youth (18–25),Female,5,14.75,924,18.8,14,9,SportyBet,No,Yes,Yes,9,Medium,No,Kano
+975,Youth (18–25),Female,10,26.73,990,33.7,15,9,NairaBet,Yes,Yes,No,9,Low,No,Abuja
+976,Adult (26–40),Female,15,37.09,453,13.7,19,5,NairaBet,Yes,No,Yes,12,High,No,Enugu
+977,Youth (18–25),Male,12,12.99,316,23,19,9,Bet9ja,No,Yes,Yes,12,Medium,No,Port Harcourt
+978,Youth (18–25),Male,12,15.51,1087,27,12,8,NairaBet,No,Yes,Yes,7,Low,No,Port Harcourt
+979,Old (41–60),Male,25,50.83,462,16.1,9,5,NairaBet,No,No,No,9,Medium,Yes,Kano
+980,Old (41–60),Male,12,22.5,1326,20,5,10,Betway,Yes,Yes,Yes,11,Low,No,Kano
+981,Old (41–60),Female,17,20.42,453,3.5,1,5,Bet9ja,Yes,Yes,No,12,High,Yes,Ibadan
+982,Adult (26–40),Female,22,28.33,1163,26.7,15,8,1xBet,Yes,Yes,Yes,11,Low,No,Ibadan
+983,Youth (18–25),Female,25,51.49,332,7,14,8,Bet9ja,Yes,Yes,No,2,High,Yes,Abuja
+984,Youth (18–25),Male,14,23.77,1095,17.8,2,9,1xBet,Yes,Yes,No,1,High,No,Ibadan
+985,Adult (26–40),Female,15,52.48,947,23.6,19,3,BetKing,Yes,Yes,Yes,10,High,Yes,Port Harcourt
+986,Youth (18–25),Male,17,58.86,1392,22.6,7,6,BetKing,Yes,Yes,Yes,1,High,No,Kano
+987,Old (41–60),Male,3,12.75,1199,8.4,5,1,NairaBet,No,No,No,9,Low,No,Port Harcourt
+988,Old (41–60),Female,10,57.07,1471,7.8,12,9,Bet9ja,Yes,No,Yes,6,High,Yes,Abuja
+989,Old (41–60),Female,11,22.77,959,12.4,4,4,Bet9ja,Yes,Yes,No,6,Medium,No,Port Harcourt
+990,Old (41–60),Female,21,20.44,871,23.7,2,7,1xBet,Yes,No,No,3,Low,Yes,Lagos
+991,Adult (26–40),Male,16,31.49,1032,13.9,16,2,1xBet,No,No,No,8,Low,No,Lagos
+992,Youth (18–25),Male,10,43.45,893,6.7,14,4,Bet9ja,No,No,No,10,High,Yes,Abuja
+993,Youth (18–25),Female,19,40.69,1122,23.4,9,5,1xBet,Yes,No,No,11,Medium,Yes,Enugu
+994,Adult (26–40),Female,13,50.89,757,31.9,14,3,1xBet,Yes,Yes,No,2,Low,Yes,Kano
+995,Old (41–60),Male,9,53.54,952,5,19,9,1xBet,No,Yes,Yes,10,High,No,Kano
+996,Old (41–60),Female,23,15.8,1012,34.7,6,1,Betway,No,No,No,8,Low,No,Enugu
+997,Adult (26–40),Male,17,23.25,1247,29.5,18,9,Betway,No,No,Yes,8,Low,Yes,Enugu
+998,Adult (26–40),Male,22,23.86,555,7.3,18,1,NairaBet,No,No,Yes,12,Low,Yes,Kano
+999,Adult (26–40),Male,21,26.28,705,32.5,5,10,Bet9ja,Yes,No,Yes,11,High,Yes,Enugu
+1000,Old (41–60),Male,14,35.13,605,24.8,15,7,Betway,No,No,No,3,High,Yes,Ibadan
+1001,Old (41–60),Female,2,46.4,1049,34.3,4,8,Bet9ja,No,No,No,2,Medium,No,Ibadan
+1002,Old (41–60),Male,2,28.57,899,15.9,17,8,Bet9ja,No,No,Yes,4,High,No,Port Harcourt
+1003,Adult (26–40),Male,25,48.58,1241,33.3,14,4,BetKing,Yes,Yes,No,6,High,Yes,Abuja
+1004,Youth (18–25),Female,15,47.63,1340,6.8,8,8,BetKing,No,No,Yes,11,Medium,No,Lagos
+1005,Old (41–60),Male,9,17.04,339,33.3,1,3,1xBet,No,No,Yes,8,Medium,Yes,Kano
+1006,Old (41–60),Female,2,31.66,321,9.3,17,8,Bet9ja,Yes,Yes,Yes,1,High,Yes,Kano
+1007,Old (41–60),Male,3,13.67,998,30,3,2,Betway,No,No,Yes,5,Medium,Yes,Abuja
+1008,Old (41–60),Male,8,59.94,667,18,19,10,SportyBet,No,No,No,6,Medium,Yes,Ibadan
+1009,Adult (26–40),Female,3,11.77,398,32,16,1,NairaBet,Yes,No,Yes,6,Low,Yes,Kano
+1010,Youth (18–25),Female,6,55.04,339,27,1,6,SportyBet,No,No,No,12,Low,Yes,Abuja
+1011,Old (41–60),Female,12,51.4,1497,28.5,18,4,Betway,Yes,No,No,7,Medium,Yes,Abuja
+1012,Adult (26–40),Male,20,19.28,515,5.5,18,2,NairaBet,No,Yes,Yes,5,Medium,No,Kano
+1013,Old (41–60),Male,11,54.32,1437,17,2,8,SportyBet,No,Yes,Yes,5,High,Yes,Abuja
+1014,Youth (18–25),Male,2,26.13,731,9.9,2,6,1xBet,Yes,No,Yes,3,High,No,Lagos
+1015,Old (41–60),Male,4,21.16,654,23,6,9,Bet9ja,Yes,Yes,Yes,3,Low,No,Abuja
+1016,Old (41–60),Male,11,30.12,961,14.6,7,10,Betway,Yes,No,No,5,Low,No,Lagos
+1017,Adult (26–40),Female,21,10.95,1195,9,16,8,SportyBet,Yes,No,No,4,High,No,Enugu
+1018,Old (41–60),Male,17,12.81,324,18.6,1,4,Bet9ja,Yes,Yes,Yes,12,Low,Yes,Lagos
+1019,Old (41–60),Female,25,55.46,660,19,6,10,NairaBet,Yes,No,No,7,Medium,Yes,Abuja
+1020,Adult (26–40),Female,15,57.87,1099,23.8,5,4,1xBet,No,Yes,No,4,High,Yes,Ibadan
+1021,Adult (26–40),Male,8,39.38,1081,21.1,6,6,NairaBet,No,No,Yes,9,Low,No,Port Harcourt
+1022,Youth (18–25),Male,5,58.73,1280,13.2,12,8,SportyBet,Yes,Yes,Yes,11,Low,No,Lagos
+1023,Adult (26–40),Female,7,10.55,964,15.8,11,1,BetKing,No,Yes,Yes,4,High,No,Kano
+1024,Adult (26–40),Male,12,46.06,1390,24,10,3,1xBet,Yes,Yes,No,7,Medium,Yes,Abuja
+1025,Youth (18–25),Male,21,13.67,323,23,6,8,1xBet,Yes,Yes,No,5,Low,No,Abuja
+1026,Youth (18–25),Female,24,28.73,1065,24.2,20,9,BetKing,Yes,No,No,2,Low,Yes,Abuja
+1027,Adult (26–40),Male,24,50.87,1191,15.2,14,8,Bet9ja,No,No,Yes,8,Medium,Yes,Lagos
+1028,Youth (18–25),Male,25,47.13,940,5.6,15,8,Betway,Yes,No,No,11,High,Yes,Kano
+1029,Adult (26–40),Male,14,28.43,740,14.9,11,7,1xBet,No,No,No,11,Medium,Yes,Enugu
+1030,Adult (26–40),Female,16,11.9,955,21.1,18,4,1xBet,No,No,No,1,Low,No,Enugu
+1031,Old (41–60),Female,15,55.48,799,18.4,9,7,NairaBet,No,No,Yes,10,High,No,Ibadan
+1032,Adult (26–40),Female,13,48.68,702,28.5,9,7,SportyBet,No,No,Yes,7,Medium,No,Lagos
+1033,Adult (26–40),Male,21,29.73,685,23.5,16,8,1xBet,No,Yes,Yes,12,High,Yes,Ibadan
+1034,Old (41–60),Female,11,10.58,667,14.6,16,3,Betway,No,Yes,No,7,Medium,Yes,Enugu
+1035,Youth (18–25),Male,7,39.12,924,26.7,14,3,BetKing,No,No,Yes,9,High,No,Port Harcourt
+1036,Youth (18–25),Male,24,28.07,426,22.5,18,1,NairaBet,No,Yes,No,1,High,No,Port Harcourt
+1037,Youth (18–25),Male,25,34.46,1286,13.2,1,1,SportyBet,Yes,Yes,No,12,Low,No,Ibadan
+1038,Old (41–60),Female,1,25.96,997,26.5,17,3,1xBet,Yes,Yes,No,10,Low,No,Kano
+1039,Adult (26–40),Female,8,27.09,1469,10.8,11,3,BetKing,Yes,No,Yes,1,Medium,Yes,Abuja
+1040,Adult (26–40),Male,13,14.26,650,6.8,4,10,SportyBet,Yes,No,Yes,2,Low,Yes,Port Harcourt
+1041,Adult (26–40),Male,17,26.41,444,10.8,18,5,SportyBet,Yes,No,Yes,8,Medium,Yes,Ibadan
+1042,Old (41–60),Male,21,21.45,1332,19.1,1,5,SportyBet,No,Yes,No,11,High,No,Port Harcourt
+1043,Youth (18–25),Male,10,10.24,1110,15.8,8,8,Betway,Yes,Yes,No,4,High,Yes,Ibadan
+1044,Youth (18–25),Male,1,24.86,632,26.8,9,4,Bet9ja,No,No,Yes,7,Low,No,Enugu
+1045,Old (41–60),Female,6,37.84,692,8.5,1,7,Bet9ja,Yes,No,Yes,3,High,Yes,Lagos
+1046,Youth (18–25),Female,21,25.04,780,31.6,20,4,NairaBet,No,No,Yes,9,High,Yes,Kano
+1047,Old (41–60),Male,22,36.2,1062,18.8,9,3,SportyBet,No,Yes,No,9,Medium,Yes,Abuja
+1048,Youth (18–25),Female,22,31.72,363,16.1,18,7,BetKing,No,No,Yes,6,Low,Yes,Lagos
+1049,Old (41–60),Female,9,47.23,799,25.1,17,8,NairaBet,Yes,No,Yes,6,Medium,Yes,Kano
+1050,Old (41–60),Male,16,22.79,381,17.3,3,9,NairaBet,No,Yes,Yes,12,Medium,Yes,Ibadan
+1051,Youth (18–25),Male,3,51.26,1162,17.2,4,10,Betway,Yes,No,Yes,2,High,No,Lagos
+1052,Youth (18–25),Female,23,14.64,1285,17.3,7,2,Betway,No,Yes,Yes,2,Medium,Yes,Abuja
+1053,Youth (18–25),Male,9,50.64,1418,16.4,6,10,1xBet,Yes,Yes,No,12,High,Yes,Enugu
+1054,Adult (26–40),Female,23,15.5,960,26.2,19,5,Bet9ja,No,No,Yes,5,Medium,No,Ibadan
+1055,Youth (18–25),Female,22,32.98,1425,32.6,16,7,1xBet,Yes,No,Yes,3,Low,Yes,Kano
+1056,Adult (26–40),Male,13,45.95,1392,26.8,19,4,BetKing,Yes,Yes,No,6,High,No,Abuja
+1057,Youth (18–25),Female,23,13.39,1140,17.3,16,3,BetKing,No,No,No,8,High,No,Lagos
+1058,Adult (26–40),Female,25,15.36,862,12.2,13,10,Bet9ja,No,No,Yes,6,Medium,No,Port Harcourt
+1059,Old (41–60),Male,4,28.14,1360,32,5,8,1xBet,No,No,Yes,3,High,Yes,Enugu
+1060,Youth (18–25),Male,1,27.52,960,11.9,7,4,NairaBet,Yes,No,No,3,Medium,No,Abuja
+1061,Youth (18–25),Female,11,10.58,1249,23.3,18,1,SportyBet,Yes,Yes,Yes,4,High,Yes,Ibadan
+1062,Youth (18–25),Male,17,29.94,625,4.7,14,9,BetKing,No,No,Yes,5,Medium,No,Kano
+1063,Old (41–60),Male,23,55.33,1028,10.7,20,3,BetKing,Yes,No,Yes,1,High,Yes,Kano
+1064,Old (41–60),Female,19,52.52,546,23.3,6,3,Bet9ja,No,No,Yes,1,Medium,No,Lagos
+1065,Adult (26–40),Male,10,14.08,435,14.8,11,3,Bet9ja,Yes,Yes,No,9,Low,Yes,Port Harcourt
+1066,Youth (18–25),Male,24,47.56,932,20.9,13,4,NairaBet,No,No,No,2,High,Yes,Abuja
+1067,Adult (26–40),Male,6,10.95,824,31,20,7,Bet9ja,Yes,No,Yes,1,High,No,Enugu
+1068,Youth (18–25),Female,16,46.22,1053,7.4,11,5,Betway,No,Yes,Yes,4,Low,No,Kano
+1069,Old (41–60),Male,9,18.71,1459,8.6,18,7,Bet9ja,Yes,Yes,No,4,Low,No,Ibadan
+1070,Old (41–60),Male,11,16.25,652,4.2,3,1,1xBet,Yes,Yes,Yes,5,Medium,Yes,Kano
+1071,Adult (26–40),Female,1,36.81,958,5.2,16,10,Betway,Yes,Yes,Yes,8,High,Yes,Lagos
+1072,Youth (18–25),Female,7,56.3,1406,28.7,1,10,Betway,No,Yes,Yes,11,High,Yes,Kano
+1073,Youth (18–25),Female,7,33.18,1032,26.3,7,4,NairaBet,Yes,Yes,Yes,11,Low,Yes,Abuja
+1074,Adult (26–40),Male,25,21.79,699,19.6,6,2,Betway,Yes,No,Yes,8,Low,No,Kano
+1075,Youth (18–25),Female,6,35.57,574,21,12,9,Bet9ja,Yes,No,No,11,Low,No,Kano
+1076,Old (41–60),Female,1,38.39,1102,15,12,3,Betway,Yes,No,No,1,Low,Yes,Port Harcourt
+1077,Youth (18–25),Male,6,42.36,1406,14.8,19,3,BetKing,Yes,Yes,Yes,8,High,Yes,Enugu
+1078,Old (41–60),Female,10,13.85,1241,4.7,17,3,BetKing,Yes,No,No,1,Medium,Yes,Enugu
+1079,Youth (18–25),Male,25,19.56,1479,5.8,7,9,Betway,No,No,Yes,9,High,Yes,Port Harcourt
+1080,Youth (18–25),Female,15,44.02,1059,14.5,4,9,BetKing,Yes,Yes,Yes,9,Medium,Yes,Lagos
+1081,Old (41–60),Female,6,48.95,1109,33.2,4,10,NairaBet,No,No,No,6,Medium,No,Kano
+1082,Adult (26–40),Female,10,10.78,1414,12.6,5,4,SportyBet,No,No,Yes,9,High,Yes,Ibadan
+1083,Youth (18–25),Male,5,51.89,1373,16.1,1,7,Bet9ja,No,No,Yes,7,High,No,Ibadan
+1084,Youth (18–25),Male,8,23.03,472,9.2,9,2,Bet9ja,Yes,Yes,No,8,High,Yes,Port Harcourt
+1085,Youth (18–25),Male,13,31.08,522,28.5,20,9,1xBet,No,Yes,Yes,2,High,Yes,Abuja
+1086,Old (41–60),Male,6,41.9,1158,23.4,3,3,Bet9ja,Yes,Yes,No,12,Medium,No,Enugu
+1087,Old (41–60),Male,22,42.18,755,31.5,13,7,NairaBet,Yes,No,No,7,Medium,Yes,Port Harcourt
+1088,Adult (26–40),Male,23,50.93,769,20.5,5,4,Betway,Yes,No,Yes,7,Medium,No,Lagos
+1089,Old (41–60),Female,7,14.72,1409,19.1,12,8,Bet9ja,No,Yes,No,12,High,Yes,Lagos
+1090,Adult (26–40),Female,14,10.7,644,34.6,9,4,BetKing,No,Yes,Yes,3,Low,Yes,Kano
+1091,Youth (18–25),Female,17,59.42,745,34.6,4,9,Betway,No,No,No,1,Low,No,Ibadan
+1092,Old (41–60),Male,2,37.31,920,23.2,16,4,Bet9ja,Yes,Yes,Yes,1,Low,No,Port Harcourt
+1093,Youth (18–25),Male,16,30.38,930,15.3,11,3,BetKing,Yes,Yes,Yes,9,High,No,Kano
+1094,Youth (18–25),Male,1,28.16,322,12.5,14,2,SportyBet,No,Yes,No,11,Low,No,Port Harcourt
+1095,Youth (18–25),Female,5,35.13,1063,23,15,2,SportyBet,No,No,No,3,High,No,Port Harcourt
+1096,Old (41–60),Female,4,39.04,1151,31.3,11,9,BetKing,Yes,Yes,Yes,3,Medium,No,Port Harcourt
+1097,Old (41–60),Male,5,29.22,659,21.2,4,9,SportyBet,No,Yes,No,9,Medium,Yes,Port Harcourt
+1098,Youth (18–25),Female,4,43.75,956,26.4,6,8,Betway,Yes,No,Yes,10,Low,Yes,Lagos
+1099,Youth (18–25),Female,1,10.51,326,24.3,8,6,SportyBet,Yes,Yes,Yes,2,Low,Yes,Abuja
+1100,Adult (26–40),Female,19,34.54,1283,34.9,9,5,1xBet,Yes,No,No,6,Medium,No,Abuja
+1101,Youth (18–25),Male,1,41.49,774,15.3,2,5,BetKing,No,Yes,No,2,Low,Yes,Abuja
+1102,Old (41–60),Female,21,47.51,311,22.8,3,7,Bet9ja,No,No,No,6,Low,No,Lagos
+1103,Old (41–60),Male,5,27.33,1265,17.8,9,5,Bet9ja,No,Yes,Yes,9,Medium,Yes,Enugu
+1104,Adult (26–40),Female,1,20.8,773,5.6,9,1,Bet9ja,No,Yes,Yes,6,Medium,No,Port Harcourt
+1105,Old (41–60),Male,13,39.92,1264,32.5,10,5,1xBet,No,No,Yes,1,Low,Yes,Abuja
+1106,Adult (26–40),Male,16,20.87,1152,22.1,13,7,1xBet,No,No,No,5,High,Yes,Lagos
+1107,Adult (26–40),Female,21,48.06,1287,19.2,1,2,Bet9ja,Yes,No,No,1,Medium,No,Kano
+1108,Youth (18–25),Female,18,12.61,520,7.3,11,3,SportyBet,No,No,Yes,5,Medium,No,Kano
+1109,Old (41–60),Male,1,13.25,1321,4.3,8,2,Bet9ja,No,Yes,Yes,1,Medium,No,Lagos
+1110,Youth (18–25),Male,21,57.19,635,26.1,9,9,1xBet,Yes,No,Yes,2,High,No,Kano
+1111,Old (41–60),Male,24,49.04,1370,34.1,10,1,Bet9ja,No,Yes,No,7,Low,Yes,Abuja
+1112,Adult (26–40),Female,19,18.83,591,20,5,8,SportyBet,Yes,No,No,9,High,No,Enugu
+1113,Youth (18–25),Female,16,59.43,1419,24.4,10,1,NairaBet,No,No,Yes,3,Medium,Yes,Lagos
+1114,Adult (26–40),Male,13,14.23,821,29.9,19,3,Betway,No,No,No,6,High,No,Kano
+1115,Youth (18–25),Female,24,23.05,627,6.1,10,9,Bet9ja,Yes,No,No,4,Medium,No,Lagos
+1116,Old (41–60),Female,24,58.37,1198,20.9,9,3,Bet9ja,No,No,No,9,Medium,Yes,Port Harcourt
+1117,Adult (26–40),Female,18,38.36,775,17,20,5,SportyBet,No,Yes,No,8,Low,No,Ibadan
+1118,Adult (26–40),Male,10,16.92,538,8.8,11,3,SportyBet,No,No,Yes,10,Low,Yes,Abuja
+1119,Old (41–60),Female,17,54.89,1200,24.2,11,2,NairaBet,Yes,Yes,No,7,Low,No,Port Harcourt
+1120,Adult (26–40),Male,5,29.1,1294,23.9,4,7,BetKing,No,Yes,No,8,High,No,Enugu
+1121,Old (41–60),Male,3,42.73,813,6.4,6,9,BetKing,No,Yes,No,11,High,Yes,Lagos
+1122,Youth (18–25),Female,22,15.67,1114,30.6,16,7,SportyBet,No,Yes,Yes,3,Medium,Yes,Abuja
+1123,Adult (26–40),Male,24,44.14,434,10.7,20,6,1xBet,Yes,No,Yes,9,Low,No,Lagos
+1124,Adult (26–40),Male,4,47.78,421,14.1,16,4,Bet9ja,Yes,Yes,Yes,5,Medium,No,Port Harcourt
+1125,Adult (26–40),Female,6,52.43,831,33.5,16,4,1xBet,No,Yes,Yes,4,Low,No,Enugu
+1126,Old (41–60),Female,12,14.79,1393,24.9,4,6,BetKing,Yes,No,No,7,Medium,No,Abuja
+1127,Youth (18–25),Male,24,47.22,979,16,15,8,Bet9ja,Yes,Yes,No,5,Low,Yes,Lagos
+1128,Adult (26–40),Female,13,35.74,304,25.8,15,8,1xBet,Yes,Yes,No,3,High,No,Enugu
+1129,Youth (18–25),Male,16,54.62,965,23.1,16,5,Betway,Yes,No,Yes,12,Low,No,Lagos
+1130,Youth (18–25),Male,7,38.59,467,14.7,9,7,BetKing,Yes,Yes,No,2,Medium,Yes,Enugu
+1131,Old (41–60),Male,13,56.13,945,29.1,6,6,1xBet,Yes,Yes,Yes,7,High,No,Abuja
+1132,Youth (18–25),Female,3,42.41,1499,17,1,6,Betway,No,Yes,Yes,11,High,Yes,Port Harcourt
+1133,Old (41–60),Male,8,21.18,1206,9.2,10,9,NairaBet,No,Yes,No,9,Medium,Yes,Kano
+1134,Youth (18–25),Male,10,10.54,786,5,8,6,Bet9ja,Yes,Yes,No,6,Medium,No,Port Harcourt
+1135,Old (41–60),Female,7,50.92,999,9.1,9,7,SportyBet,No,No,No,7,Medium,No,Port Harcourt
+1136,Adult (26–40),Female,13,51.56,1226,22.7,13,6,BetKing,No,Yes,Yes,7,High,Yes,Kano
+1137,Old (41–60),Male,12,49.35,617,25.7,1,7,1xBet,No,No,Yes,7,High,Yes,Ibadan
+1138,Old (41–60),Male,21,31.52,1060,13.7,19,6,Betway,No,No,No,2,High,Yes,Ibadan
+1139,Youth (18–25),Male,16,54.62,1190,34.6,8,6,Bet9ja,Yes,No,No,10,Medium,No,Enugu
+1140,Youth (18–25),Female,24,43.69,437,7.2,14,1,BetKing,Yes,No,No,1,Medium,Yes,Enugu
+1141,Old (41–60),Female,10,33.61,795,17.3,17,7,Betway,Yes,Yes,No,8,Medium,No,Lagos
+1142,Old (41–60),Female,13,10.76,1475,34.7,10,6,1xBet,Yes,No,No,3,High,No,Lagos
+1143,Youth (18–25),Female,19,35.93,371,13.2,9,3,BetKing,No,Yes,Yes,4,High,No,Kano
+1144,Adult (26–40),Male,24,18.26,432,34.3,15,8,NairaBet,Yes,No,Yes,10,High,No,Enugu
+1145,Adult (26–40),Male,10,39.46,583,9,7,1,NairaBet,No,Yes,No,4,Medium,No,Lagos
+1146,Youth (18–25),Male,11,33.55,1231,29.1,7,1,NairaBet,Yes,Yes,Yes,8,High,Yes,Abuja
+1147,Old (41–60),Female,13,16.37,1008,22.1,10,3,Betway,Yes,No,Yes,5,Low,Yes,Ibadan
+1148,Youth (18–25),Male,25,13.35,979,30.5,11,1,NairaBet,No,No,Yes,12,Medium,No,Abuja
+1149,Youth (18–25),Male,6,33.66,771,10.2,11,4,Bet9ja,No,No,Yes,6,High,No,Lagos
+1150,Old (41–60),Female,11,36.31,1163,19.8,8,5,NairaBet,Yes,No,Yes,2,Low,Yes,Kano
+1151,Old (41–60),Female,9,11,1050,24.3,10,10,Betway,Yes,Yes,No,4,Low,No,Abuja
+1152,Adult (26–40),Female,3,55.22,655,20.8,5,9,BetKing,No,Yes,No,6,High,No,Lagos
+1153,Adult (26–40),Female,2,37.16,737,33.4,18,8,BetKing,No,No,No,5,Low,No,Ibadan
+1154,Old (41–60),Male,21,23.09,304,6.3,4,1,NairaBet,Yes,No,Yes,6,High,Yes,Port Harcourt
+1155,Old (41–60),Female,15,44.71,378,15.1,9,5,NairaBet,Yes,No,No,8,Medium,Yes,Port Harcourt
+1156,Youth (18–25),Female,10,46.22,373,16.2,20,8,BetKing,Yes,Yes,Yes,4,High,Yes,Enugu
+1157,Old (41–60),Male,7,56.3,333,21.7,18,1,BetKing,Yes,Yes,Yes,1,Medium,Yes,Abuja
+1158,Old (41–60),Male,11,39.89,1338,10.7,12,7,1xBet,Yes,Yes,No,4,Low,Yes,Port Harcourt
+1159,Youth (18–25),Female,3,17.59,852,11.6,2,9,NairaBet,No,No,No,11,Low,Yes,Lagos
+1160,Youth (18–25),Male,18,23.94,1165,5,13,9,1xBet,Yes,No,Yes,2,Medium,No,Enugu
+1161,Old (41–60),Male,4,44.44,716,23,17,3,SportyBet,No,Yes,Yes,11,High,No,Enugu
+1162,Youth (18–25),Female,10,27.84,1398,34.4,20,3,Betway,No,No,Yes,6,High,No,Enugu
+1163,Adult (26–40),Male,13,26.25,559,5.7,6,2,BetKing,No,No,No,9,Low,No,Kano
+1164,Youth (18–25),Male,4,18.66,1454,24.2,5,10,NairaBet,No,Yes,Yes,7,High,Yes,Lagos
+1165,Youth (18–25),Female,22,26.33,706,26.7,15,9,NairaBet,Yes,Yes,Yes,11,Medium,No,Ibadan
+1166,Youth (18–25),Female,2,11.14,785,16.8,17,8,BetKing,No,Yes,No,6,Medium,No,Kano
+1167,Old (41–60),Female,1,23.87,436,22.2,17,2,NairaBet,No,No,No,7,Low,Yes,Kano
+1168,Youth (18–25),Male,16,32.02,487,18.3,15,8,BetKing,No,No,Yes,1,High,No,Enugu
+1169,Youth (18–25),Male,24,14.43,1405,23.8,7,5,Bet9ja,Yes,No,Yes,9,High,Yes,Enugu
+1170,Adult (26–40),Female,25,20.51,501,23.2,9,3,Bet9ja,Yes,No,No,4,Low,Yes,Port Harcourt
+1171,Youth (18–25),Male,25,27.84,442,14.4,15,7,1xBet,Yes,No,Yes,3,Low,Yes,Kano
+1172,Youth (18–25),Male,13,16.88,414,11.7,15,10,1xBet,Yes,Yes,No,9,Low,No,Kano
+1173,Youth (18–25),Female,15,23,538,34.4,6,6,Bet9ja,Yes,No,Yes,5,High,Yes,Ibadan
+1174,Old (41–60),Male,10,23.44,336,4.1,9,9,Bet9ja,Yes,Yes,Yes,1,High,No,Port Harcourt
+1175,Adult (26–40),Male,17,55.87,663,17.6,16,7,BetKing,No,No,Yes,1,Medium,No,Lagos
+1176,Youth (18–25),Female,17,26.08,819,16,13,2,SportyBet,No,No,No,2,Low,Yes,Kano
+1177,Old (41–60),Female,15,56.45,1233,31.3,19,9,1xBet,Yes,No,Yes,3,Low,Yes,Kano
+1178,Adult (26–40),Female,21,43.79,1009,20.6,11,2,BetKing,Yes,No,No,12,Medium,No,Ibadan
+1179,Adult (26–40),Female,23,56.86,814,31.2,1,7,BetKing,Yes,No,No,6,High,No,Port Harcourt
+1180,Adult (26–40),Female,22,38.6,946,28.2,19,1,SportyBet,No,Yes,Yes,3,High,Yes,Port Harcourt
+1181,Old (41–60),Female,11,29.09,1278,18.6,11,1,SportyBet,Yes,Yes,Yes,4,Low,Yes,Abuja
+1182,Old (41–60),Female,6,33.95,965,35,19,4,BetKing,No,No,No,8,High,Yes,Kano
+1183,Youth (18–25),Female,5,37.51,439,31.3,3,8,Betway,No,Yes,No,11,Medium,Yes,Kano
+1184,Youth (18–25),Female,12,49.4,1255,16.2,2,5,SportyBet,No,Yes,Yes,5,Low,Yes,Enugu
+1185,Old (41–60),Female,14,33.73,432,34.1,17,6,1xBet,No,No,Yes,8,High,Yes,Lagos
+1186,Youth (18–25),Female,22,46.25,877,9.8,13,5,SportyBet,Yes,Yes,Yes,10,Medium,No,Ibadan
+1187,Adult (26–40),Female,8,19.86,946,25.4,7,10,Bet9ja,Yes,No,Yes,2,Low,No,Lagos
+1188,Youth (18–25),Male,1,32.55,1256,21.8,5,3,SportyBet,Yes,No,No,6,Low,Yes,Enugu
+1189,Youth (18–25),Female,20,40.89,1204,23.1,10,6,BetKing,Yes,Yes,No,11,Low,No,Port Harcourt
+1190,Youth (18–25),Male,17,39.78,850,5.1,17,4,1xBet,No,No,No,6,Medium,Yes,Kano
+1191,Adult (26–40),Female,16,21.47,379,6.6,11,1,SportyBet,Yes,Yes,Yes,2,Medium,No,Enugu
+1192,Old (41–60),Female,21,44.03,928,16,10,2,NairaBet,Yes,Yes,No,3,High,Yes,Kano
+1193,Youth (18–25),Female,12,27.97,1243,31,15,10,Betway,Yes,No,Yes,5,High,No,Abuja
+1194,Adult (26–40),Male,9,37.43,319,27.3,18,4,NairaBet,No,Yes,Yes,11,Low,Yes,Ibadan
+1195,Adult (26–40),Male,17,50.77,921,23.5,4,8,Betway,Yes,No,Yes,5,High,Yes,Enugu
+1196,Adult (26–40),Male,22,41.55,333,33,1,7,1xBet,No,No,No,6,High,Yes,Enugu
+1197,Old (41–60),Female,13,11.2,307,12.5,12,6,Bet9ja,No,Yes,Yes,11,Low,Yes,Abuja
+1198,Youth (18–25),Male,17,31.49,1130,10.2,19,6,SportyBet,Yes,No,No,4,Low,No,Port Harcourt
+1199,Youth (18–25),Female,1,23.02,1258,10.3,5,9,1xBet,No,Yes,No,11,High,No,Enugu
+1200,Youth (18–25),Male,9,50.37,880,14.8,4,6,1xBet,Yes,No,No,10,Medium,Yes,Abuja
+1201,Old (41–60),Male,12,25.37,367,27.5,2,7,SportyBet,Yes,No,No,10,Low,Yes,Ibadan
+1202,Old (41–60),Male,4,14.25,1327,32.9,18,5,Bet9ja,Yes,No,No,10,Medium,No,Enugu
+1203,Old (41–60),Male,2,15.29,661,5.1,10,4,NairaBet,Yes,Yes,No,2,Low,No,Kano
+1204,Adult (26–40),Female,17,42.56,1286,30.8,15,2,Bet9ja,No,Yes,No,4,Medium,Yes,Port Harcourt
+1205,Old (41–60),Male,21,22.97,1347,10.8,16,10,Betway,Yes,Yes,Yes,9,High,Yes,Abuja
+1206,Youth (18–25),Male,16,28.56,422,18.4,9,2,Bet9ja,No,No,No,12,Low,No,Kano
+1207,Old (41–60),Female,25,18.59,735,18.3,2,10,1xBet,No,Yes,Yes,5,High,No,Lagos
+1208,Old (41–60),Female,2,59.57,424,19.9,11,4,Betway,No,No,Yes,1,High,Yes,Enugu
+1209,Old (41–60),Male,23,45.02,764,6.5,1,2,NairaBet,Yes,No,Yes,5,Medium,No,Lagos
+1210,Adult (26–40),Male,10,19.79,530,21.9,17,8,SportyBet,Yes,Yes,No,7,High,No,Abuja
+1211,Adult (26–40),Male,19,48.56,1062,23.5,1,4,BetKing,Yes,No,Yes,5,Medium,No,Port Harcourt
+1212,Old (41–60),Male,25,30.18,1015,15.1,18,8,Bet9ja,Yes,Yes,Yes,1,Medium,Yes,Lagos
+1213,Adult (26–40),Female,9,12.08,1177,30.3,1,5,Betway,Yes,Yes,Yes,8,High,No,Lagos
+1214,Youth (18–25),Male,22,26.95,313,34.7,7,5,Bet9ja,Yes,No,No,10,High,No,Abuja
+1215,Adult (26–40),Male,1,37.05,648,31.9,6,8,SportyBet,No,No,No,5,Low,No,Kano
+1216,Old (41–60),Female,23,56.05,1334,17,4,3,1xBet,Yes,No,No,5,Low,No,Port Harcourt
+1217,Youth (18–25),Male,23,53.31,1361,31.6,19,3,1xBet,Yes,No,Yes,8,High,Yes,Kano
+1218,Adult (26–40),Male,6,28.04,1412,15.9,13,7,Bet9ja,Yes,No,Yes,1,Low,No,Lagos
+1219,Adult (26–40),Female,13,25.5,511,15.5,3,1,Bet9ja,Yes,Yes,No,8,High,No,Ibadan
+1220,Old (41–60),Female,21,14.18,1446,16.2,7,8,NairaBet,Yes,No,No,11,Low,Yes,Kano
+1221,Old (41–60),Male,21,15.58,1445,19.4,5,9,BetKing,Yes,No,No,12,Low,Yes,Ibadan
+1222,Old (41–60),Male,11,49.17,545,20.8,4,5,BetKing,Yes,Yes,Yes,11,High,No,Kano
+1223,Adult (26–40),Male,17,39.73,466,14.7,13,3,Bet9ja,Yes,No,Yes,8,Medium,No,Enugu
+1224,Old (41–60),Female,11,31.13,502,28.9,7,10,BetKing,No,Yes,No,1,Low,No,Kano
+1225,Adult (26–40),Female,18,49.52,1136,30.5,7,5,Bet9ja,Yes,Yes,No,3,Medium,Yes,Enugu
+1226,Old (41–60),Female,23,49.92,1032,4.5,18,10,SportyBet,No,Yes,No,3,High,Yes,Ibadan
+1227,Adult (26–40),Male,1,40.77,1226,7.7,15,1,SportyBet,Yes,Yes,Yes,5,High,No,Port Harcourt
+1228,Old (41–60),Female,24,45.96,1039,29.8,13,5,SportyBet,Yes,No,No,1,Medium,Yes,Lagos
+1229,Youth (18–25),Male,18,25.75,628,8,13,2,Bet9ja,Yes,No,No,4,High,Yes,Kano
+1230,Old (41–60),Female,21,12.04,1297,29.3,5,4,1xBet,No,No,Yes,3,Medium,No,Lagos
+1231,Old (41–60),Male,22,19.75,1327,7.7,4,4,Bet9ja,No,Yes,No,1,Low,Yes,Abuja
+1232,Old (41–60),Male,17,26.88,830,28.7,20,10,Bet9ja,Yes,No,No,9,High,No,Ibadan
+1233,Old (41–60),Female,19,56.31,1109,25.2,11,1,Betway,Yes,No,Yes,12,Low,Yes,Kano
+1234,Adult (26–40),Male,7,22.92,953,31.6,2,4,SportyBet,Yes,No,No,6,High,No,Abuja
+1235,Adult (26–40),Male,13,24.79,1199,12.6,8,9,Bet9ja,Yes,No,No,5,Low,Yes,Lagos
+1236,Youth (18–25),Female,3,37.27,827,28.3,3,10,BetKing,No,Yes,Yes,4,Low,No,Port Harcourt
+1237,Youth (18–25),Male,2,59.44,1392,9.3,9,10,Bet9ja,No,Yes,Yes,1,High,No,Port Harcourt
+1238,Youth (18–25),Female,9,18.2,1335,12.2,7,2,Bet9ja,Yes,No,Yes,9,Low,Yes,Port Harcourt
+1239,Youth (18–25),Male,13,58.74,1002,16.8,6,3,SportyBet,No,Yes,Yes,5,Medium,No,Enugu
+1240,Old (41–60),Male,12,19.98,1321,11.6,6,6,BetKing,Yes,No,Yes,8,Low,Yes,Port Harcourt
+1241,Adult (26–40),Male,4,41.51,852,32.9,5,5,SportyBet,Yes,No,Yes,6,Low,Yes,Enugu
+1242,Old (41–60),Male,23,22.93,762,31.7,2,7,NairaBet,Yes,Yes,No,4,Medium,Yes,Enugu
+1243,Youth (18–25),Male,2,55.79,330,34.6,9,9,Betway,Yes,Yes,No,7,Low,No,Kano
+1244,Adult (26–40),Male,11,43.75,960,33.5,9,4,NairaBet,Yes,Yes,Yes,11,High,No,Lagos
+1245,Old (41–60),Female,8,42.75,1300,6.9,3,4,NairaBet,No,No,No,12,Low,No,Ibadan
+1246,Youth (18–25),Male,20,13.52,485,6,6,9,Betway,Yes,Yes,Yes,3,High,Yes,Ibadan
+1247,Youth (18–25),Male,6,41.75,1313,10.3,12,8,Bet9ja,No,No,Yes,11,Medium,No,Kano
+1248,Old (41–60),Male,2,37.61,362,28.6,11,6,BetKing,No,Yes,No,8,Low,No,Port Harcourt
+1249,Adult (26–40),Male,17,37.8,1123,21.4,15,3,Bet9ja,No,No,Yes,4,Low,No,Abuja
+1250,Old (41–60),Male,24,42.07,1054,9.9,7,10,SportyBet,Yes,No,No,7,Medium,No,Abuja
+1251,Youth (18–25),Female,13,37.83,490,3.7,2,7,Betway,Yes,No,Yes,10,High,No,Lagos
+1252,Adult (26–40),Male,4,44.41,381,3.5,14,5,1xBet,Yes,No,No,3,High,No,Enugu
+1253,Adult (26–40),Female,15,54.92,435,9.6,3,8,SportyBet,No,Yes,No,9,Low,No,Enugu
+1254,Youth (18–25),Male,17,21.56,380,25.1,3,3,1xBet,No,No,Yes,6,Medium,Yes,Kano
+1255,Old (41–60),Female,8,55.43,418,13.1,6,8,Betway,No,Yes,No,8,High,Yes,Abuja
+1256,Adult (26–40),Male,11,16.62,661,22.4,3,5,NairaBet,Yes,Yes,No,5,High,Yes,Ibadan
+1257,Adult (26–40),Male,6,26.38,937,30,16,10,1xBet,No,No,No,6,High,Yes,Lagos
+1258,Youth (18–25),Male,16,19.65,564,25.2,8,3,Bet9ja,Yes,No,Yes,7,Medium,No,Ibadan
+1259,Old (41–60),Female,16,46.79,531,7.5,18,2,SportyBet,Yes,Yes,Yes,8,High,Yes,Abuja
+1260,Youth (18–25),Female,11,36.47,1232,23.8,11,4,Bet9ja,Yes,No,Yes,9,Medium,Yes,Enugu
+1261,Old (41–60),Female,9,40.82,487,11,20,5,BetKing,No,Yes,Yes,12,Low,Yes,Port Harcourt
+1262,Adult (26–40),Male,14,48.99,952,23.7,16,3,Bet9ja,No,No,No,12,Low,No,Port Harcourt
+1263,Adult (26–40),Female,16,21.4,1024,6.2,16,8,NairaBet,Yes,No,Yes,8,Medium,Yes,Port Harcourt
+1264,Youth (18–25),Male,25,43.32,882,4.2,2,4,Betway,Yes,No,No,3,Low,No,Ibadan
+1265,Adult (26–40),Male,1,13.4,340,33.4,19,7,1xBet,No,No,No,2,Low,Yes,Kano
+1266,Youth (18–25),Male,11,51.39,780,27.8,14,8,Betway,No,Yes,No,7,Medium,Yes,Abuja
+1267,Adult (26–40),Male,1,53.53,356,13.1,3,10,Betway,Yes,Yes,No,2,High,Yes,Abuja
+1268,Adult (26–40),Male,20,27.34,1094,19.5,16,9,SportyBet,Yes,No,No,5,Low,Yes,Lagos
+1269,Adult (26–40),Male,9,58.38,557,23.7,12,10,Betway,Yes,No,No,9,Low,Yes,Abuja
+1270,Old (41–60),Male,11,11.18,627,20,3,9,1xBet,Yes,No,No,3,Medium,No,Abuja
+1271,Old (41–60),Male,4,20.93,1405,20,11,10,1xBet,Yes,Yes,Yes,11,Low,No,Ibadan
+1272,Adult (26–40),Female,25,58.53,920,9,7,5,NairaBet,Yes,No,No,12,Medium,Yes,Lagos
+1273,Adult (26–40),Male,21,13.69,1256,19.5,4,9,NairaBet,No,Yes,Yes,5,High,Yes,Port Harcourt
+1274,Adult (26–40),Male,2,12.41,310,13.4,15,10,Bet9ja,Yes,Yes,Yes,3,Low,No,Abuja
+1275,Old (41–60),Male,25,33.28,451,29.3,9,2,Betway,Yes,Yes,Yes,8,High,Yes,Enugu
+1276,Youth (18–25),Female,5,35.2,333,11.7,15,6,Bet9ja,Yes,No,No,12,High,No,Abuja
+1277,Old (41–60),Female,13,37.17,727,9.2,18,9,NairaBet,Yes,No,Yes,5,Low,No,Kano
+1278,Youth (18–25),Male,24,54.17,506,25,10,7,NairaBet,Yes,Yes,Yes,6,Medium,No,Lagos
+1279,Youth (18–25),Female,13,21.92,771,25.6,16,3,NairaBet,Yes,No,No,11,Low,No,Lagos
+1280,Adult (26–40),Male,17,24.11,1328,18.2,10,2,1xBet,Yes,Yes,No,7,Low,Yes,Abuja
+1281,Old (41–60),Female,5,57.08,713,10.3,4,10,Betway,No,No,No,7,High,Yes,Port Harcourt
+1282,Old (41–60),Female,5,52.69,389,10.2,16,9,BetKing,No,Yes,Yes,5,Low,Yes,Ibadan
+1283,Adult (26–40),Male,13,44.14,1477,29.8,7,7,1xBet,Yes,Yes,Yes,3,Medium,Yes,Kano
+1284,Adult (26–40),Female,21,53.71,1476,13.9,7,5,SportyBet,Yes,Yes,No,9,High,Yes,Lagos
+1285,Adult (26–40),Female,8,47.81,456,26.6,2,9,BetKing,No,Yes,No,8,High,Yes,Lagos
+1286,Old (41–60),Female,15,45.87,1268,24.3,9,2,1xBet,Yes,No,No,1,High,No,Port Harcourt
+1287,Old (41–60),Male,5,29.27,1421,5.6,13,4,BetKing,No,No,No,9,High,Yes,Port Harcourt
+1288,Youth (18–25),Male,25,23.34,700,13,13,8,Bet9ja,Yes,No,No,5,Low,No,Port Harcourt
+1289,Youth (18–25),Female,11,34.49,1250,34.2,20,4,Betway,Yes,Yes,Yes,10,High,Yes,Enugu
+1290,Youth (18–25),Male,2,35.35,1224,18.8,16,3,Bet9ja,No,Yes,No,2,Low,No,Abuja
+1291,Adult (26–40),Female,14,15,818,19.3,12,4,Betway,Yes,Yes,No,4,High,Yes,Port Harcourt
+1292,Youth (18–25),Male,11,58.48,322,22.1,7,9,Bet9ja,Yes,No,Yes,8,Medium,Yes,Port Harcourt
+1293,Adult (26–40),Male,24,19.3,1463,17.8,17,9,BetKing,No,Yes,Yes,9,Low,No,Ibadan
+1294,Old (41–60),Female,6,27.04,697,19.5,5,5,NairaBet,Yes,Yes,Yes,7,Medium,Yes,Lagos
+1295,Youth (18–25),Male,8,40.61,424,24.1,4,8,BetKing,No,Yes,Yes,12,Low,No,Ibadan
+1296,Adult (26–40),Female,8,43.21,830,22.8,14,9,Betway,No,Yes,No,12,Medium,No,Port Harcourt
+1297,Adult (26–40),Female,3,10.82,365,33.9,14,7,BetKing,No,Yes,No,4,High,No,Ibadan
+1298,Old (41–60),Female,10,37.74,1296,24.1,1,10,Bet9ja,Yes,No,Yes,3,High,No,Enugu
+1299,Youth (18–25),Male,23,18.31,988,5.9,16,7,1xBet,No,Yes,Yes,12,Low,No,Lagos
+1300,Adult (26–40),Male,7,38.25,1335,15.9,6,5,NairaBet,No,No,No,7,Medium,Yes,Lagos
+1301,Old (41–60),Male,25,57.12,1089,24.4,6,1,SportyBet,Yes,Yes,Yes,5,High,No,Port Harcourt
+1302,Old (41–60),Female,4,55.69,413,21.3,17,6,NairaBet,Yes,No,Yes,9,Low,Yes,Ibadan
+1303,Adult (26–40),Female,7,16.55,805,25.4,5,9,Betway,Yes,No,No,8,Medium,Yes,Lagos
+1304,Old (41–60),Male,9,24.58,922,11.4,13,8,BetKing,Yes,Yes,No,8,Low,Yes,Enugu
+1305,Youth (18–25),Male,12,46.21,1290,34.2,18,4,SportyBet,No,Yes,No,10,High,No,Port Harcourt
+1306,Adult (26–40),Male,11,57.61,1165,17.4,8,6,NairaBet,Yes,Yes,Yes,1,Low,Yes,Port Harcourt
+1307,Youth (18–25),Female,13,46.14,1419,7.1,2,4,BetKing,Yes,No,No,4,Medium,No,Lagos
+1308,Youth (18–25),Female,24,36.9,723,33.1,18,4,Betway,No,No,Yes,1,High,No,Kano
+1309,Old (41–60),Male,20,56.28,1067,33.9,13,10,Bet9ja,Yes,No,Yes,1,Low,Yes,Kano
+1310,Youth (18–25),Female,12,13.15,1161,6.3,20,3,SportyBet,No,Yes,No,11,Low,Yes,Abuja
+1311,Adult (26–40),Male,21,16.54,754,14.3,8,9,NairaBet,Yes,No,Yes,9,Low,No,Port Harcourt
+1312,Youth (18–25),Male,17,40.21,530,10.2,19,3,Bet9ja,Yes,Yes,No,11,Low,Yes,Ibadan
+1313,Old (41–60),Female,3,25.36,837,15.4,7,1,NairaBet,No,No,Yes,2,Medium,Yes,Port Harcourt
+1314,Adult (26–40),Female,8,57.97,665,16.1,1,5,BetKing,Yes,No,Yes,11,High,Yes,Lagos
+1315,Youth (18–25),Female,21,20.73,1437,6.2,15,5,Betway,Yes,Yes,No,5,Medium,Yes,Port Harcourt
+1316,Youth (18–25),Male,14,58.15,1044,15,5,3,NairaBet,Yes,No,No,7,Low,Yes,Ibadan
+1317,Adult (26–40),Male,23,18.04,399,11.2,10,4,Bet9ja,Yes,Yes,Yes,11,Low,No,Port Harcourt
+1318,Adult (26–40),Male,11,44.17,430,25.5,8,1,1xBet,No,Yes,No,6,High,Yes,Abuja
+1319,Old (41–60),Female,18,11.74,597,4.6,15,2,Bet9ja,No,No,Yes,5,Low,No,Lagos
+1320,Adult (26–40),Female,7,33.19,591,33.6,9,7,Betway,No,No,No,12,Medium,No,Port Harcourt
+1321,Adult (26–40),Female,6,51.12,696,18.6,4,5,SportyBet,No,Yes,No,3,Medium,Yes,Ibadan
+1322,Youth (18–25),Female,5,46.28,1355,8.2,17,4,SportyBet,Yes,No,Yes,1,Low,No,Port Harcourt
+1323,Old (41–60),Female,5,28.14,1433,16,18,9,1xBet,No,Yes,No,3,Low,Yes,Lagos
+1324,Old (41–60),Male,17,30.71,870,4.9,8,7,SportyBet,Yes,No,No,8,High,Yes,Port Harcourt
+1325,Youth (18–25),Male,16,20.26,623,34.1,6,4,1xBet,No,No,Yes,10,Low,Yes,Abuja
+1326,Adult (26–40),Female,2,40.4,1202,16.9,6,8,1xBet,Yes,No,Yes,2,Medium,Yes,Lagos
+1327,Adult (26–40),Male,21,10.52,716,34.1,7,9,BetKing,Yes,No,No,1,High,Yes,Ibadan
+1328,Old (41–60),Female,9,49.34,908,3.3,1,1,BetKing,Yes,Yes,No,9,Medium,Yes,Kano
+1329,Old (41–60),Female,9,48.48,1316,5.2,8,2,Betway,No,Yes,Yes,12,High,No,Abuja
+1330,Old (41–60),Female,24,29.6,690,34.6,17,6,Betway,Yes,Yes,No,9,Medium,No,Ibadan
+1331,Adult (26–40),Female,14,50.88,1295,33.6,9,3,SportyBet,No,Yes,No,3,High,No,Ibadan
+1332,Old (41–60),Male,17,25.93,1160,9.4,18,1,SportyBet,Yes,Yes,No,8,High,Yes,Abuja
+1333,Youth (18–25),Male,20,11.32,519,12.1,20,7,SportyBet,Yes,No,No,1,High,Yes,Abuja
+1334,Adult (26–40),Male,11,19.67,407,20.9,10,2,BetKing,No,Yes,No,6,High,No,Lagos
+1335,Old (41–60),Male,7,13,748,9.8,16,9,SportyBet,Yes,Yes,Yes,9,Medium,Yes,Ibadan
+1336,Old (41–60),Male,11,39.3,739,7.2,16,6,NairaBet,No,Yes,No,9,High,Yes,Lagos
+1337,Old (41–60),Female,24,54.54,396,22.7,12,3,SportyBet,Yes,Yes,No,1,Medium,No,Port Harcourt
+1338,Old (41–60),Female,12,48.21,948,28.4,12,6,SportyBet,Yes,Yes,No,11,Medium,No,Kano
+1339,Old (41–60),Male,18,40.52,1438,26.7,1,10,Bet9ja,Yes,Yes,No,11,High,No,Port Harcourt
+1340,Youth (18–25),Female,1,20.12,707,26.9,18,4,Bet9ja,No,No,No,9,High,Yes,Abuja
+1341,Adult (26–40),Female,1,47.76,919,16.1,7,8,Betway,No,No,Yes,6,Medium,No,Ibadan
+1342,Adult (26–40),Male,9,59.33,621,32.5,20,6,1xBet,Yes,Yes,Yes,6,Low,No,Lagos
+1343,Old (41–60),Male,22,55.28,1476,17.7,10,2,1xBet,Yes,Yes,No,3,Medium,Yes,Ibadan
+1344,Adult (26–40),Female,9,41.36,814,29.2,2,7,Bet9ja,Yes,Yes,Yes,11,Medium,Yes,Ibadan
+1345,Old (41–60),Male,18,52.09,1354,23.6,4,9,1xBet,Yes,Yes,No,10,Low,Yes,Port Harcourt
+1346,Old (41–60),Male,1,30.54,1083,20.9,2,6,Bet9ja,Yes,No,No,9,Medium,Yes,Ibadan
+1347,Old (41–60),Female,23,36.81,712,32.4,5,2,Bet9ja,No,Yes,No,7,Medium,Yes,Enugu
+1348,Old (41–60),Female,17,48.46,814,32.4,11,4,1xBet,No,Yes,Yes,12,High,No,Kano
+1349,Old (41–60),Male,24,21.21,1290,13.6,5,9,NairaBet,Yes,Yes,No,12,Low,No,Kano
+1350,Youth (18–25),Female,21,17.07,784,10.1,4,2,NairaBet,Yes,Yes,Yes,1,Medium,Yes,Abuja
+1351,Adult (26–40),Female,11,38.36,516,4.2,20,9,1xBet,Yes,Yes,Yes,9,Low,Yes,Kano
+1352,Adult (26–40),Male,3,27.24,806,5.7,18,3,Bet9ja,No,Yes,Yes,6,Low,Yes,Abuja
+1353,Old (41–60),Male,14,40.25,1198,15.5,18,3,NairaBet,Yes,No,Yes,2,Medium,No,Ibadan
+1354,Old (41–60),Female,1,42.63,321,15.7,5,10,Betway,Yes,Yes,Yes,11,Medium,Yes,Enugu
+1355,Youth (18–25),Male,14,30.33,633,21.9,5,7,Betway,Yes,No,Yes,9,High,No,Lagos
+1356,Youth (18–25),Male,3,17.5,851,11.5,18,4,BetKing,Yes,Yes,Yes,6,Medium,Yes,Ibadan
+1357,Adult (26–40),Male,5,16.09,674,11.9,16,4,BetKing,Yes,No,No,2,Low,Yes,Abuja
+1358,Adult (26–40),Male,14,15.77,594,15,6,8,Bet9ja,Yes,No,No,9,Low,Yes,Lagos
+1359,Youth (18–25),Female,11,25.04,1271,25.2,13,6,NairaBet,No,No,No,2,High,Yes,Abuja
+1360,Old (41–60),Male,9,40.5,909,14.8,15,10,SportyBet,Yes,No,Yes,8,Low,No,Kano
+1361,Adult (26–40),Male,4,38.24,949,12.1,20,8,Betway,Yes,Yes,No,5,Medium,Yes,Lagos
+1362,Old (41–60),Male,20,49.14,1492,33.9,3,3,BetKing,No,Yes,No,5,Medium,Yes,Ibadan
+1363,Adult (26–40),Female,13,29.19,355,26.2,15,2,1xBet,Yes,Yes,No,9,Low,No,Abuja
+1364,Youth (18–25),Female,7,32.14,1200,20.4,14,2,BetKing,Yes,Yes,No,1,Low,No,Lagos
+1365,Old (41–60),Male,21,30.24,721,26.6,20,3,SportyBet,No,No,Yes,3,High,No,Abuja
+1366,Old (41–60),Female,7,21.89,1006,26.9,1,2,Bet9ja,No,No,Yes,5,Medium,Yes,Abuja
+1367,Adult (26–40),Female,2,13.87,319,5.2,7,8,NairaBet,Yes,Yes,Yes,3,Low,No,Abuja
+1368,Adult (26–40),Male,5,43.09,1002,6.8,4,4,NairaBet,No,Yes,No,3,Low,Yes,Ibadan
+1369,Youth (18–25),Female,11,25.92,747,14.2,15,5,Bet9ja,No,Yes,No,4,High,No,Port Harcourt
+1370,Adult (26–40),Male,20,35.8,955,9.8,19,3,SportyBet,No,No,Yes,8,Low,No,Lagos
+1371,Adult (26–40),Female,11,28.12,428,11.9,20,4,1xBet,No,Yes,Yes,4,Medium,Yes,Abuja
+1372,Youth (18–25),Female,12,39.33,893,4.3,18,7,NairaBet,No,No,No,3,Medium,No,Port Harcourt
+1373,Adult (26–40),Male,4,47.92,1077,33.6,6,2,Betway,No,Yes,No,9,Low,Yes,Port Harcourt
+1374,Old (41–60),Male,13,31.29,1411,20.7,10,8,SportyBet,No,No,No,4,High,No,Enugu
+1375,Old (41–60),Female,12,44.31,741,15.6,8,9,Bet9ja,Yes,No,Yes,11,High,No,Port Harcourt
+1376,Youth (18–25),Male,10,16.76,397,3.9,6,8,SportyBet,Yes,Yes,No,4,High,No,Kano
+1377,Old (41–60),Male,24,33.15,1140,31,2,1,1xBet,No,No,Yes,10,Medium,Yes,Enugu
+1378,Adult (26–40),Male,25,34.77,471,5.8,13,7,Betway,Yes,No,No,3,Medium,No,Kano
+1379,Old (41–60),Male,3,17.71,1327,20.5,4,8,SportyBet,Yes,Yes,Yes,9,Medium,No,Abuja
+1380,Youth (18–25),Female,21,17.57,1445,30.6,10,7,1xBet,No,No,No,2,Medium,Yes,Abuja
+1381,Youth (18–25),Male,17,23.87,436,22.8,14,5,SportyBet,Yes,No,No,1,Low,Yes,Ibadan
+1382,Adult (26–40),Female,18,20.9,496,12.3,10,2,NairaBet,No,Yes,Yes,5,High,Yes,Enugu
+1383,Old (41–60),Female,17,44.28,1154,25.3,11,6,SportyBet,No,Yes,Yes,8,Low,Yes,Abuja
+1384,Old (41–60),Male,10,44.94,1393,10.1,1,2,1xBet,No,Yes,Yes,1,Low,Yes,Enugu
+1385,Adult (26–40),Male,8,12.69,385,15.5,17,9,Betway,No,No,Yes,4,High,No,Enugu
+1386,Adult (26–40),Male,2,49.67,901,22.8,2,4,Betway,Yes,Yes,No,4,Medium,No,Abuja
+1387,Youth (18–25),Female,12,33.61,1349,32.2,11,10,Betway,No,No,Yes,9,High,Yes,Ibadan
+1388,Youth (18–25),Female,4,27.29,1372,30.5,4,8,SportyBet,No,No,No,8,Medium,Yes,Kano
+1389,Old (41–60),Female,12,26.13,1468,8.5,17,8,Betway,No,Yes,No,6,High,Yes,Port Harcourt
+1390,Youth (18–25),Male,11,12.5,594,7.4,18,8,1xBet,Yes,Yes,Yes,7,High,No,Enugu
+1391,Old (41–60),Female,8,39.09,1328,32.7,3,10,1xBet,Yes,No,No,1,Medium,No,Ibadan
+1392,Youth (18–25),Female,7,55.39,378,24.9,9,4,NairaBet,Yes,No,No,10,Medium,No,Kano
+1393,Adult (26–40),Male,3,42.26,1050,13.1,3,4,Bet9ja,Yes,Yes,Yes,10,Low,No,Kano
+1394,Youth (18–25),Female,6,30.5,556,29.1,15,6,BetKing,Yes,No,No,1,High,Yes,Kano
+1395,Adult (26–40),Male,10,29.57,961,5.6,8,9,Betway,Yes,No,No,3,High,Yes,Port Harcourt
+1396,Youth (18–25),Male,2,19.77,447,31.8,2,9,SportyBet,No,Yes,No,6,Low,No,Ibadan
+1397,Adult (26–40),Male,14,56.05,1353,21.9,9,10,1xBet,Yes,Yes,No,4,Low,Yes,Kano
+1398,Old (41–60),Male,19,30.93,446,19.6,8,10,Betway,Yes,Yes,No,1,Low,Yes,Port Harcourt
+1399,Adult (26–40),Male,6,21.61,1339,19.3,9,7,Betway,No,No,Yes,9,Low,No,Kano
+1400,Adult (26–40),Male,2,34.31,949,4.1,2,10,SportyBet,Yes,Yes,Yes,11,Medium,No,Kano
+1401,Adult (26–40),Male,6,34.97,1043,33.6,17,2,BetKing,Yes,Yes,Yes,7,High,Yes,Ibadan
+1402,Adult (26–40),Female,21,26.24,1233,8.2,7,7,BetKing,Yes,Yes,Yes,1,Medium,No,Kano
+1403,Adult (26–40),Male,21,45.43,1024,6.6,16,7,Bet9ja,No,No,Yes,8,Low,No,Ibadan
+1404,Youth (18–25),Female,21,46.12,1455,12.6,19,3,Betway,No,Yes,Yes,5,Low,No,Lagos
+1405,Old (41–60),Female,20,25.74,522,5.6,16,8,SportyBet,No,Yes,No,10,Medium,Yes,Port Harcourt
+1406,Old (41–60),Female,13,58.79,472,14.2,11,7,BetKing,No,No,No,3,Medium,No,Abuja
+1407,Adult (26–40),Female,3,22.07,1109,22.2,16,4,Betway,Yes,Yes,Yes,11,High,Yes,Kano
+1408,Old (41–60),Male,8,49.8,506,9.4,12,7,Bet9ja,Yes,No,Yes,12,High,No,Abuja
+1409,Old (41–60),Male,10,37.42,305,20.4,19,4,SportyBet,No,No,Yes,9,High,Yes,Kano
+1410,Youth (18–25),Female,13,34.38,1207,32.9,20,7,Bet9ja,Yes,No,No,4,Low,No,Ibadan
+1411,Old (41–60),Male,18,15.06,1127,22.5,14,10,1xBet,Yes,No,Yes,3,High,Yes,Enugu
+1412,Youth (18–25),Male,15,13.66,1080,16.4,3,5,BetKing,Yes,No,Yes,9,Medium,Yes,Kano
+1413,Youth (18–25),Female,20,23.7,398,6.1,10,9,SportyBet,Yes,Yes,Yes,11,Medium,No,Kano
+1414,Youth (18–25),Male,12,30.44,701,26.9,14,1,SportyBet,No,Yes,No,9,Medium,Yes,Ibadan
+1415,Youth (18–25),Male,15,55.79,740,30.8,3,10,1xBet,Yes,Yes,Yes,11,Low,Yes,Lagos
+1416,Adult (26–40),Female,1,13.28,1345,21.3,14,3,Bet9ja,Yes,No,No,8,Low,Yes,Lagos
+1417,Adult (26–40),Male,9,14.47,576,18.5,3,5,SportyBet,No,No,No,6,Low,Yes,Port Harcourt
+1418,Youth (18–25),Female,3,56.85,315,6.6,17,6,Betway,Yes,No,Yes,5,Medium,Yes,Abuja
+1419,Adult (26–40),Female,7,52.48,1182,15.2,9,8,Bet9ja,Yes,Yes,No,4,High,Yes,Enugu
+1420,Adult (26–40),Male,15,20.5,1321,22.3,7,3,SportyBet,No,No,No,2,High,No,Abuja
+1421,Youth (18–25),Male,24,18.83,845,33.7,2,4,1xBet,No,Yes,Yes,1,Medium,No,Kano
+1422,Adult (26–40),Male,16,26.04,1477,13,8,8,NairaBet,No,No,No,1,Medium,No,Abuja
+1423,Adult (26–40),Female,1,51.33,1184,5.2,20,8,NairaBet,No,No,No,8,High,Yes,Port Harcourt
+1424,Youth (18–25),Male,23,55.71,1316,9.5,3,9,BetKing,Yes,Yes,No,7,Medium,No,Ibadan
+1425,Youth (18–25),Male,22,53.09,1181,5.6,8,9,Bet9ja,Yes,Yes,No,1,Medium,No,Enugu
+1426,Old (41–60),Male,10,50.03,980,4.9,3,3,1xBet,Yes,Yes,No,2,Medium,No,Abuja
+1427,Adult (26–40),Female,14,56.22,995,27,2,2,BetKing,No,Yes,No,6,High,No,Kano
+1428,Adult (26–40),Male,7,53.07,945,32.8,3,8,Betway,No,Yes,Yes,4,High,No,Kano
+1429,Old (41–60),Female,2,32.31,1198,21.4,8,4,BetKing,Yes,Yes,Yes,11,Medium,Yes,Enugu
+1430,Old (41–60),Female,24,36.3,415,15.7,2,6,NairaBet,No,Yes,No,2,High,Yes,Abuja
+1431,Old (41–60),Female,3,27.82,1361,32.1,19,5,BetKing,No,No,No,10,High,Yes,Lagos
+1432,Adult (26–40),Male,18,30.52,1077,10.7,2,10,Betway,Yes,No,Yes,12,Low,No,Kano
+1433,Adult (26–40),Female,21,58.31,1451,23.4,7,1,SportyBet,Yes,Yes,No,11,Low,No,Kano
+1434,Old (41–60),Female,10,41.44,519,33,16,1,Betway,Yes,Yes,Yes,2,Low,Yes,Abuja
+1435,Adult (26–40),Female,9,15.67,781,20.3,19,9,Betway,No,No,No,11,High,Yes,Abuja
+1436,Adult (26–40),Female,19,27.56,655,26.7,12,5,NairaBet,No,Yes,Yes,9,Low,No,Port Harcourt
+1437,Old (41–60),Female,16,47.71,325,24.5,10,10,Betway,No,No,No,8,High,Yes,Lagos
+1438,Youth (18–25),Male,15,22.02,387,27.6,19,4,1xBet,Yes,No,No,1,Medium,No,Kano
+1439,Youth (18–25),Female,19,48.37,954,5,3,5,NairaBet,Yes,No,No,10,Low,No,Ibadan
+1440,Adult (26–40),Male,8,18.21,1105,30.4,5,1,Betway,Yes,No,No,4,Low,Yes,Port Harcourt
+1441,Adult (26–40),Female,2,14.15,307,8.8,10,2,BetKing,No,Yes,Yes,1,High,No,Enugu
+1442,Old (41–60),Female,12,41.93,993,16.2,15,8,Betway,No,Yes,Yes,6,Medium,Yes,Enugu
+1443,Youth (18–25),Female,25,27.65,1458,23.7,14,5,BetKing,Yes,No,No,3,Medium,No,Port Harcourt
+1444,Old (41–60),Male,25,47.14,1458,11.7,5,4,BetKing,Yes,Yes,No,9,High,No,Lagos
+1445,Adult (26–40),Male,19,45.52,990,18.1,4,3,SportyBet,Yes,No,Yes,1,High,No,Enugu
+1446,Adult (26–40),Male,19,27.1,1335,25.9,9,1,NairaBet,Yes,No,Yes,3,Medium,Yes,Ibadan
+1447,Youth (18–25),Female,20,15.14,562,34.8,5,1,BetKing,Yes,No,Yes,7,Medium,No,Kano
+1448,Old (41–60),Female,5,51.74,873,7.2,11,5,Bet9ja,Yes,Yes,Yes,9,Low,No,Port Harcourt
+1449,Old (41–60),Female,6,25.33,1495,18.2,1,2,1xBet,Yes,Yes,Yes,3,Medium,Yes,Kano
+1450,Youth (18–25),Male,15,26.5,323,12.5,12,10,BetKing,No,Yes,Yes,11,Low,Yes,Enugu
+1451,Old (41–60),Female,3,55.71,1283,7.7,20,5,Betway,No,Yes,No,7,High,No,Port Harcourt
+1452,Adult (26–40),Female,14,48.31,1267,34.4,4,3,SportyBet,Yes,Yes,Yes,4,High,Yes,Lagos
+1453,Old (41–60),Female,12,16.07,1494,6.3,5,7,NairaBet,Yes,No,No,4,Low,No,Abuja
+1454,Youth (18–25),Male,9,33.95,410,3.8,3,4,Bet9ja,No,No,No,12,Medium,Yes,Enugu
+1455,Youth (18–25),Female,9,24.79,626,28.5,14,1,SportyBet,No,Yes,Yes,6,Low,No,Lagos
+1456,Adult (26–40),Male,17,36.21,1189,20.6,11,10,SportyBet,Yes,Yes,Yes,12,Low,Yes,Lagos
+1457,Youth (18–25),Male,24,32.67,1459,5.7,1,1,BetKing,Yes,Yes,Yes,9,High,No,Lagos
+1458,Youth (18–25),Female,13,38.63,1236,31,2,10,1xBet,No,Yes,No,8,Low,Yes,Kano
+1459,Adult (26–40),Male,16,18.58,571,5,9,1,Betway,Yes,No,Yes,8,High,Yes,Enugu
+1460,Old (41–60),Female,9,30.35,1257,13.2,11,2,Betway,No,Yes,No,8,Medium,No,Kano
+1461,Adult (26–40),Female,22,12.08,1271,9.2,6,3,Bet9ja,Yes,No,Yes,10,Medium,No,Ibadan
+1462,Adult (26–40),Female,25,17.63,1000,30.5,10,5,SportyBet,Yes,Yes,No,3,Medium,Yes,Lagos
+1463,Adult (26–40),Female,13,38.25,492,14,4,5,1xBet,Yes,Yes,No,9,Medium,Yes,Port Harcourt
+1464,Youth (18–25),Female,14,35.21,309,13.8,17,5,Betway,No,Yes,Yes,2,Medium,Yes,Lagos
+1465,Youth (18–25),Male,1,52.09,1313,11.5,20,10,Betway,No,No,No,12,Medium,Yes,Abuja
+1466,Youth (18–25),Male,2,22.41,510,29.9,16,4,SportyBet,Yes,Yes,Yes,7,Medium,Yes,Port Harcourt
+1467,Old (41–60),Male,2,37.6,335,34.9,5,10,Bet9ja,No,No,Yes,12,Low,Yes,Port Harcourt
+1468,Old (41–60),Female,10,12.27,439,14.8,1,1,Bet9ja,Yes,No,Yes,9,Medium,Yes,Abuja
+1469,Youth (18–25),Female,15,26.68,468,30,4,9,BetKing,Yes,No,Yes,7,High,Yes,Abuja
+1470,Youth (18–25),Female,10,58.16,1046,19.4,3,4,1xBet,No,Yes,Yes,6,Low,Yes,Ibadan
+1471,Adult (26–40),Female,1,17,1254,15.3,1,5,Betway,No,No,No,9,High,No,Enugu
+1472,Adult (26–40),Female,2,39.67,458,4.8,14,9,NairaBet,No,Yes,No,3,Medium,No,Port Harcourt
+1473,Youth (18–25),Female,14,22.61,1289,15.7,9,2,1xBet,Yes,Yes,Yes,1,Low,No,Kano
+1474,Adult (26–40),Female,3,31.1,509,10.9,12,8,SportyBet,Yes,Yes,Yes,10,High,Yes,Enugu
+1475,Youth (18–25),Male,2,21.63,1027,17.6,8,3,Betway,Yes,Yes,Yes,6,High,No,Port Harcourt
+1476,Adult (26–40),Male,21,29.94,807,32.9,6,6,Bet9ja,Yes,No,No,8,High,Yes,Ibadan
+1477,Youth (18–25),Male,2,35.55,437,12.6,18,3,BetKing,Yes,Yes,No,4,Low,Yes,Abuja
+1478,Old (41–60),Male,19,33.31,1488,22.3,12,8,NairaBet,No,No,Yes,3,Medium,No,Ibadan
+1479,Old (41–60),Male,24,47.26,1496,15.3,16,8,NairaBet,No,No,No,12,High,No,Abuja
+1480,Old (41–60),Female,19,34.6,489,27.6,20,4,NairaBet,Yes,Yes,No,2,Medium,Yes,Lagos
+1481,Youth (18–25),Female,9,47.69,406,5.2,3,1,NairaBet,No,No,Yes,10,High,No,Kano
+1482,Youth (18–25),Male,15,34.37,1251,30.8,13,7,SportyBet,Yes,No,Yes,12,Low,No,Kano
+1483,Adult (26–40),Female,13,48.01,482,34.6,20,9,NairaBet,Yes,Yes,Yes,6,Medium,No,Ibadan
+1484,Youth (18–25),Female,19,50.26,1116,16.4,18,9,BetKing,No,No,Yes,5,Low,No,Port Harcourt
+1485,Adult (26–40),Female,24,38.67,549,29.5,12,10,NairaBet,Yes,No,No,6,Low,No,Ibadan
+1486,Adult (26–40),Male,1,44.95,438,3.7,1,7,BetKing,No,Yes,Yes,2,Medium,Yes,Abuja
+1487,Adult (26–40),Female,21,30.99,324,19.7,16,2,1xBet,Yes,No,No,12,Low,No,Ibadan
+1488,Old (41–60),Male,7,45.44,735,24.6,6,6,1xBet,No,No,Yes,12,Low,Yes,Kano
+1489,Youth (18–25),Male,8,53.44,1406,31.3,18,7,Bet9ja,No,No,Yes,10,Medium,Yes,Ibadan
+1490,Youth (18–25),Female,22,22.13,563,10,10,10,Betway,No,No,No,2,Medium,No,Lagos
+1491,Adult (26–40),Female,7,47.86,1058,4.4,19,8,Betway,Yes,Yes,No,5,Medium,No,Abuja
+1492,Youth (18–25),Female,13,50.3,324,13,2,5,BetKing,Yes,Yes,No,4,High,Yes,Kano
+1493,Old (41–60),Female,4,41.4,595,19.9,20,2,NairaBet,Yes,Yes,No,10,Low,No,Ibadan
+1494,Old (41–60),Female,7,49.2,578,13.1,10,4,SportyBet,Yes,No,Yes,5,Low,Yes,Abuja
+1495,Old (41–60),Female,19,58.55,480,9.3,6,8,SportyBet,No,No,Yes,12,High,Yes,Port Harcourt
+1496,Adult (26–40),Female,4,59.96,1044,7.1,17,6,BetKing,No,Yes,No,5,Medium,No,Ibadan
+1497,Old (41–60),Male,13,54.59,554,24.2,20,5,Betway,Yes,No,No,9,Medium,Yes,Lagos
+1498,Adult (26–40),Male,9,38.73,314,27.8,15,5,1xBet,Yes,Yes,Yes,2,Medium,No,Enugu
+1499,Old (41–60),Female,17,53.64,991,18.8,7,6,Bet9ja,No,Yes,No,1,Medium,Yes,Abuja
+1500,Youth (18–25),Female,9,14.28,580,22.3,1,7,Bet9ja,No,Yes,No,6,High,No,Enugu
+1501,Youth (18–25),Male,13,57.01,747,29.5,4,4,1xBet,Yes,Yes,Yes,6,Medium,No,Enugu
+1502,Adult (26–40),Female,22,55.04,1133,6.1,8,9,1xBet,No,Yes,Yes,4,Low,Yes,Abuja
+1503,Adult (26–40),Female,13,38.64,596,15.6,10,1,Bet9ja,Yes,No,No,1,Medium,No,Enugu
+1504,Old (41–60),Male,19,46.29,738,14.6,20,1,Bet9ja,Yes,Yes,Yes,7,High,No,Ibadan
+1505,Youth (18–25),Female,10,49.73,727,13.6,15,6,SportyBet,No,Yes,No,10,High,Yes,Port Harcourt
+1506,Youth (18–25),Male,16,36.67,1245,30,4,7,SportyBet,Yes,No,No,2,Low,Yes,Ibadan
+1507,Adult (26–40),Female,22,46.65,752,9.8,10,4,Bet9ja,No,No,No,2,Medium,Yes,Kano
+1508,Adult (26–40),Male,19,50.61,1242,14.6,7,5,SportyBet,Yes,No,No,7,High,Yes,Lagos
+1509,Youth (18–25),Female,23,23.03,1360,30.2,3,10,Bet9ja,Yes,No,Yes,7,High,Yes,Abuja
+1510,Adult (26–40),Female,19,40.04,1064,32.9,18,8,Betway,No,Yes,No,8,High,Yes,Port Harcourt
+1511,Adult (26–40),Male,5,55.7,697,28.4,8,8,Betway,Yes,Yes,Yes,2,High,No,Ibadan
+1512,Adult (26–40),Female,4,20.71,587,12.4,14,4,Betway,Yes,Yes,Yes,12,Medium,Yes,Kano
+1513,Old (41–60),Female,6,42.45,1159,13.6,4,10,Betway,Yes,Yes,Yes,12,Low,No,Enugu
+1514,Youth (18–25),Female,15,43,1347,15,8,5,1xBet,No,Yes,No,8,Medium,Yes,Enugu
+1515,Old (41–60),Male,8,21.99,354,30.1,13,9,SportyBet,No,Yes,No,2,High,Yes,Abuja
+1516,Old (41–60),Male,16,21.3,1096,24.1,10,1,Bet9ja,Yes,Yes,No,2,Low,Yes,Lagos
+1517,Old (41–60),Female,8,38.38,982,15.5,19,8,Bet9ja,Yes,Yes,No,7,Medium,Yes,Ibadan
+1518,Youth (18–25),Female,21,48.05,906,29.9,18,1,SportyBet,Yes,No,Yes,2,Low,No,Ibadan
+1519,Youth (18–25),Male,16,22.47,403,8.4,14,6,BetKing,Yes,No,Yes,1,Medium,No,Port Harcourt
+1520,Old (41–60),Male,23,46.11,1080,31.7,15,5,SportyBet,Yes,No,Yes,11,Medium,Yes,Ibadan
+1521,Old (41–60),Male,13,36.91,772,22.6,20,8,1xBet,Yes,Yes,No,6,Low,Yes,Lagos
+1522,Adult (26–40),Female,11,21.82,1153,7.4,16,9,NairaBet,Yes,Yes,No,10,High,No,Port Harcourt
+1523,Youth (18–25),Male,5,41.38,1344,7.8,20,4,Betway,No,No,No,5,Medium,Yes,Kano
+1524,Adult (26–40),Female,2,10.38,417,19,9,1,NairaBet,Yes,No,Yes,9,Medium,Yes,Ibadan
+1525,Adult (26–40),Male,14,47.23,691,16.3,16,3,NairaBet,Yes,Yes,Yes,3,Low,No,Kano
+1526,Old (41–60),Female,19,39.73,550,32.8,5,6,Bet9ja,Yes,No,Yes,10,Medium,Yes,Kano
+1527,Old (41–60),Female,16,50.54,1481,8.8,2,7,Bet9ja,Yes,No,Yes,10,Medium,No,Kano
+1528,Adult (26–40),Female,20,57.67,388,21.4,15,1,Betway,No,No,Yes,9,Low,Yes,Port Harcourt
+1529,Old (41–60),Male,2,49.28,463,19,17,5,BetKing,Yes,No,Yes,12,Medium,Yes,Abuja
+1530,Adult (26–40),Female,18,17.97,525,34,4,7,1xBet,Yes,No,No,10,Medium,Yes,Lagos
+1531,Youth (18–25),Male,13,56.13,453,5.3,4,7,NairaBet,No,No,No,9,High,No,Kano
+1532,Old (41–60),Female,16,53.02,476,21.6,7,3,SportyBet,Yes,No,No,12,Medium,No,Enugu
+1533,Old (41–60),Female,22,24.14,797,20.7,9,8,Betway,Yes,No,No,9,Medium,Yes,Abuja
+1534,Youth (18–25),Male,7,21.98,1286,34.1,12,6,Betway,No,No,Yes,7,Medium,Yes,Lagos
+1535,Old (41–60),Female,6,44.79,1180,28.6,9,9,BetKing,No,No,No,11,Low,No,Kano
+1536,Old (41–60),Female,12,41.81,566,9.1,3,5,1xBet,No,Yes,No,1,High,Yes,Kano
+1537,Old (41–60),Female,20,23.88,1232,29.7,7,1,SportyBet,Yes,No,No,12,Medium,No,Port Harcourt
+1538,Old (41–60),Female,10,24.79,402,11.1,12,9,Bet9ja,No,No,No,11,High,Yes,Ibadan
+1539,Adult (26–40),Male,23,48.45,747,19.3,4,2,1xBet,Yes,No,No,10,High,No,Abuja
+1540,Adult (26–40),Male,24,19.91,965,27.5,15,4,NairaBet,Yes,Yes,Yes,4,High,Yes,Ibadan
+1541,Old (41–60),Male,14,55.07,1138,3.5,14,7,BetKing,Yes,No,Yes,7,High,Yes,Kano
+1542,Youth (18–25),Male,24,30.32,1181,22,1,1,1xBet,Yes,No,No,6,High,No,Kano
+1543,Old (41–60),Female,12,21.37,847,16,18,1,Bet9ja,Yes,Yes,No,9,Medium,No,Ibadan
+1544,Adult (26–40),Male,1,47.01,1380,22.8,16,8,Betway,No,No,No,6,Low,Yes,Ibadan
+1545,Old (41–60),Male,20,57.5,332,11.4,1,6,SportyBet,Yes,No,Yes,3,Low,No,Lagos
+1546,Youth (18–25),Male,17,31.19,1407,19.9,11,3,SportyBet,No,No,Yes,11,Low,Yes,Abuja
+1547,Old (41–60),Female,20,45.24,1390,8.7,9,3,Betway,No,Yes,No,3,Medium,No,Abuja
+1548,Old (41–60),Female,23,47.58,1438,29.2,12,8,NairaBet,Yes,Yes,No,7,Medium,No,Lagos
+1549,Youth (18–25),Male,10,40.44,1095,24,1,9,Betway,No,No,No,7,Medium,Yes,Enugu
+1550,Youth (18–25),Female,25,21.5,902,25.6,9,8,NairaBet,No,Yes,No,4,Low,Yes,Ibadan
+1551,Youth (18–25),Male,20,30.6,1198,6.8,16,10,NairaBet,Yes,No,Yes,5,Medium,No,Abuja
+1552,Old (41–60),Female,14,54.34,1035,7.7,12,6,NairaBet,No,No,No,2,Medium,Yes,Enugu
+1553,Adult (26–40),Male,11,47.46,1244,17.9,8,2,Bet9ja,No,No,No,8,High,Yes,Enugu
+1554,Youth (18–25),Male,11,11.96,338,28.5,15,10,1xBet,Yes,Yes,Yes,1,Medium,No,Ibadan
+1555,Old (41–60),Male,17,56.98,393,30.5,6,3,Bet9ja,Yes,Yes,Yes,7,Low,Yes,Abuja
+1556,Old (41–60),Female,18,26.54,979,15.6,3,9,1xBet,Yes,No,No,11,High,No,Ibadan
+1557,Youth (18–25),Male,15,59.88,1369,30.7,18,4,BetKing,Yes,No,No,6,Low,No,Kano
+1558,Youth (18–25),Female,25,48.92,1099,3.5,15,7,Betway,No,No,No,8,High,Yes,Enugu
+1559,Youth (18–25),Female,15,26.66,647,30.2,17,7,NairaBet,Yes,Yes,No,7,Medium,Yes,Enugu
+1560,Old (41–60),Male,5,23.7,512,35,7,1,BetKing,Yes,No,Yes,11,Low,Yes,Enugu
+1561,Old (41–60),Female,12,55.01,889,24.6,18,4,BetKing,Yes,Yes,No,5,Low,No,Port Harcourt
+1562,Adult (26–40),Male,13,54.19,1168,3.2,18,10,NairaBet,Yes,Yes,Yes,4,High,No,Port Harcourt
+1563,Old (41–60),Female,20,40.3,1338,31.6,19,10,1xBet,Yes,Yes,No,9,Low,No,Ibadan
+1564,Adult (26–40),Female,12,21.45,556,19,20,5,SportyBet,No,No,Yes,6,Low,No,Kano
+1565,Old (41–60),Male,5,17.22,1372,23.2,17,4,1xBet,Yes,No,Yes,11,High,No,Port Harcourt
+1566,Adult (26–40),Female,22,48.53,1191,15.8,20,3,Bet9ja,Yes,Yes,Yes,11,Low,Yes,Lagos
+1567,Adult (26–40),Female,23,50.38,1479,21.1,11,1,Betway,No,No,No,12,Medium,Yes,Ibadan
+1568,Youth (18–25),Female,20,43,520,22,15,10,Bet9ja,Yes,No,Yes,11,Medium,Yes,Enugu
+1569,Old (41–60),Male,13,56.7,1407,9.2,11,8,SportyBet,Yes,Yes,No,2,High,No,Enugu
+1570,Old (41–60),Female,1,48.92,1337,34,3,4,SportyBet,Yes,Yes,Yes,2,Low,No,Enugu
+1571,Adult (26–40),Male,21,48.54,319,10.2,17,7,Betway,Yes,No,No,2,High,No,Enugu
+1572,Old (41–60),Female,12,23.79,1396,30.1,3,5,1xBet,Yes,Yes,No,12,High,Yes,Port Harcourt
+1573,Youth (18–25),Male,7,51.44,1290,19.9,1,5,SportyBet,Yes,Yes,No,6,Low,Yes,Lagos
+1574,Youth (18–25),Female,19,29.37,584,25,20,4,Betway,Yes,Yes,No,1,Low,No,Enugu
+1575,Adult (26–40),Female,8,44.75,1204,17.1,5,10,BetKing,No,Yes,Yes,5,Low,Yes,Enugu
+1576,Youth (18–25),Male,14,45.67,466,9.5,8,10,SportyBet,Yes,No,No,8,Medium,No,Port Harcourt
+1577,Youth (18–25),Male,3,37.39,1302,33.9,16,4,SportyBet,No,No,No,12,High,No,Enugu
+1578,Old (41–60),Male,6,41.56,1439,5.9,3,3,SportyBet,Yes,Yes,Yes,12,High,Yes,Lagos
+1579,Adult (26–40),Male,12,57.99,450,19.3,19,8,BetKing,Yes,No,Yes,5,Low,Yes,Lagos
+1580,Old (41–60),Female,15,16.89,657,17,3,5,NairaBet,No,No,Yes,10,Low,Yes,Kano
+1581,Adult (26–40),Male,20,29.75,1163,27.9,13,5,1xBet,Yes,Yes,Yes,8,Low,Yes,Port Harcourt
+1582,Youth (18–25),Male,5,45.49,546,29.7,17,3,1xBet,Yes,No,Yes,11,High,Yes,Abuja
+1583,Youth (18–25),Female,24,14.33,1015,16.2,8,8,Betway,No,Yes,No,7,Medium,Yes,Ibadan
+1584,Youth (18–25),Male,18,42.36,752,30.1,1,8,NairaBet,Yes,No,Yes,12,High,No,Port Harcourt
+1585,Youth (18–25),Female,16,48.14,1410,29.9,4,8,1xBet,Yes,Yes,No,2,High,No,Lagos
+1586,Adult (26–40),Male,22,32.24,1030,8.6,17,1,NairaBet,Yes,No,Yes,1,Medium,Yes,Enugu
+1587,Old (41–60),Male,10,34.56,702,26.9,20,6,1xBet,Yes,Yes,No,8,High,Yes,Port Harcourt
+1588,Youth (18–25),Male,13,35.84,1474,11.2,15,10,1xBet,Yes,No,No,8,Low,No,Port Harcourt
+1589,Old (41–60),Female,4,52.12,1058,11.2,17,7,BetKing,Yes,No,No,5,Low,No,Lagos
+1590,Youth (18–25),Female,9,58.6,1064,12.9,3,1,SportyBet,Yes,Yes,No,10,Medium,Yes,Ibadan
+1591,Youth (18–25),Female,23,58.95,656,17.9,11,5,BetKing,No,Yes,No,10,High,No,Kano
+1592,Youth (18–25),Female,6,20.01,590,22.2,17,3,1xBet,No,No,No,8,Low,Yes,Lagos
+1593,Youth (18–25),Male,18,31.55,588,31.9,16,10,1xBet,No,No,No,4,Low,Yes,Port Harcourt
+1594,Youth (18–25),Male,5,10.53,631,29.4,12,4,NairaBet,Yes,No,Yes,9,High,Yes,Kano
+1595,Adult (26–40),Male,10,10.14,1371,21,5,8,BetKing,Yes,Yes,Yes,11,Low,No,Lagos
+1596,Old (41–60),Male,7,20.8,325,4.2,13,10,SportyBet,No,Yes,No,1,Low,No,Ibadan
+1597,Old (41–60),Female,7,44.87,922,15.9,16,4,1xBet,No,No,No,8,Low,No,Port Harcourt
+1598,Youth (18–25),Female,22,40.96,581,26.1,16,10,1xBet,Yes,Yes,No,7,Low,No,Port Harcourt
+1599,Youth (18–25),Male,10,35.91,833,4.7,3,6,1xBet,Yes,Yes,Yes,7,Medium,Yes,Kano
+1600,Old (41–60),Male,13,10.99,548,26.4,20,9,Bet9ja,Yes,No,No,6,High,Yes,Port Harcourt
+1601,Old (41–60),Female,11,36.85,611,21.7,10,3,1xBet,Yes,Yes,No,3,High,No,Kano
+1602,Adult (26–40),Male,20,57.33,488,10.4,5,4,Betway,Yes,Yes,No,10,Medium,Yes,Lagos
+1603,Youth (18–25),Male,13,51.01,701,17.4,20,4,Bet9ja,Yes,Yes,No,6,Low,Yes,Abuja
+1604,Youth (18–25),Male,15,53.97,675,27.9,8,9,SportyBet,Yes,Yes,No,3,High,Yes,Lagos
+1605,Old (41–60),Female,21,15.47,522,12.6,14,10,BetKing,Yes,No,No,4,Medium,Yes,Ibadan
+1606,Old (41–60),Male,25,38.71,848,14.2,16,3,Bet9ja,Yes,Yes,Yes,6,Medium,No,Enugu
+1607,Adult (26–40),Male,11,32.9,556,16.9,12,3,Bet9ja,No,Yes,No,12,Medium,Yes,Lagos
+1608,Youth (18–25),Male,12,58.3,1382,30.2,11,3,1xBet,No,Yes,No,12,Low,No,Enugu
+1609,Adult (26–40),Female,2,38.69,755,12.1,9,2,NairaBet,Yes,No,Yes,1,Low,Yes,Abuja
+1610,Adult (26–40),Male,6,50.81,1348,6.2,13,4,Bet9ja,Yes,No,No,8,Medium,Yes,Port Harcourt
+1611,Youth (18–25),Male,3,32.39,430,6.8,19,1,NairaBet,No,No,Yes,7,Low,Yes,Abuja
+1612,Old (41–60),Female,2,31.45,1456,25.8,7,5,Betway,Yes,Yes,No,10,Low,No,Abuja
+1613,Adult (26–40),Male,23,59.37,1192,23.6,8,7,1xBet,Yes,Yes,Yes,11,Low,No,Lagos
+1614,Old (41–60),Male,25,35.17,814,8.6,3,4,SportyBet,Yes,No,No,3,Low,Yes,Enugu
+1615,Adult (26–40),Female,16,21.52,1207,21.6,16,7,SportyBet,Yes,No,No,2,High,No,Enugu
+1616,Youth (18–25),Male,19,50.83,863,10.6,3,10,Bet9ja,Yes,No,Yes,1,High,Yes,Abuja
+1617,Adult (26–40),Male,16,46.21,661,10.6,16,3,NairaBet,Yes,Yes,No,4,Low,No,Kano
+1618,Old (41–60),Male,11,22.4,1115,17.9,18,4,SportyBet,Yes,Yes,No,4,High,No,Kano
+1619,Youth (18–25),Female,16,23.24,1465,12.1,4,10,1xBet,No,Yes,Yes,5,Medium,Yes,Enugu
+1620,Old (41–60),Female,15,10.18,1287,29.2,12,3,SportyBet,Yes,Yes,No,1,Low,No,Lagos
+1621,Old (41–60),Male,23,44.66,1345,25,4,1,Betway,No,Yes,No,1,High,No,Ibadan
+1622,Old (41–60),Male,12,12.18,760,34.1,3,8,BetKing,Yes,Yes,No,1,High,No,Port Harcourt
+1623,Old (41–60),Male,1,10.58,511,7.8,2,7,Betway,Yes,Yes,Yes,3,Low,Yes,Lagos
+1624,Old (41–60),Female,21,36.28,472,12,3,2,NairaBet,Yes,No,Yes,3,Medium,Yes,Ibadan
+1625,Old (41–60),Female,16,25.77,694,16.6,9,7,NairaBet,No,Yes,Yes,9,High,No,Kano
+1626,Youth (18–25),Male,15,32.16,608,12.1,9,1,SportyBet,Yes,No,Yes,11,Medium,No,Port Harcourt
+1627,Youth (18–25),Male,17,52.24,1261,19.6,14,10,BetKing,No,No,No,8,Low,No,Lagos
+1628,Adult (26–40),Male,3,14.03,1317,18.8,18,3,Betway,Yes,Yes,Yes,8,Low,Yes,Enugu
+1629,Adult (26–40),Female,11,13.98,547,32.1,9,2,BetKing,Yes,No,No,5,Low,No,Kano
+1630,Old (41–60),Female,5,17.7,670,18.5,20,7,SportyBet,Yes,Yes,No,9,Medium,No,Abuja
+1631,Youth (18–25),Male,8,42.27,675,4.5,2,1,Betway,Yes,Yes,No,12,High,No,Enugu
+1632,Youth (18–25),Male,2,38.24,724,24.4,9,2,NairaBet,Yes,Yes,Yes,8,Medium,No,Kano
+1633,Old (41–60),Female,18,30.39,1435,27.7,5,10,1xBet,Yes,Yes,Yes,7,Low,Yes,Kano
+1634,Youth (18–25),Female,15,25.93,414,18.6,12,10,1xBet,Yes,Yes,No,1,Medium,Yes,Enugu
+1635,Youth (18–25),Female,14,38.41,1370,14,3,9,NairaBet,Yes,Yes,Yes,11,Low,Yes,Lagos
+1636,Old (41–60),Female,14,43.83,956,27.9,11,7,BetKing,Yes,Yes,Yes,1,Medium,No,Kano
+1637,Adult (26–40),Female,10,39.08,1353,22.3,11,2,1xBet,No,No,Yes,1,Medium,No,Abuja
+1638,Adult (26–40),Female,17,31.35,496,4.9,5,2,NairaBet,Yes,No,Yes,5,High,Yes,Lagos
+1639,Old (41–60),Male,1,22.47,1322,23.2,3,1,1xBet,No,Yes,No,9,Low,No,Enugu
+1640,Adult (26–40),Male,2,35.11,326,29.5,17,1,BetKing,Yes,No,Yes,9,Low,Yes,Lagos
+1641,Youth (18–25),Male,8,33.35,1311,6.9,5,2,Betway,Yes,No,No,6,Low,No,Lagos
+1642,Youth (18–25),Male,3,12.61,1441,29,5,1,NairaBet,Yes,Yes,Yes,6,Low,No,Abuja
+1643,Youth (18–25),Male,14,13.4,599,33.2,16,7,Bet9ja,Yes,Yes,No,2,High,No,Kano
+1644,Adult (26–40),Male,10,29.4,1209,9.9,10,3,Betway,Yes,No,Yes,12,Low,No,Ibadan
+1645,Adult (26–40),Male,17,44.79,426,10,14,1,SportyBet,Yes,No,No,6,Low,Yes,Port Harcourt
+1646,Adult (26–40),Female,19,54.55,1317,27.3,11,2,BetKing,No,Yes,Yes,5,Low,No,Lagos
+1647,Youth (18–25),Male,15,50.09,1427,27.5,12,4,NairaBet,Yes,No,Yes,1,Low,Yes,Port Harcourt
+1648,Adult (26–40),Female,7,35.12,655,34.4,18,7,BetKing,No,Yes,No,11,Medium,Yes,Enugu
+1649,Youth (18–25),Female,3,36.63,1071,18.1,7,2,NairaBet,Yes,Yes,Yes,10,High,Yes,Lagos
+1650,Adult (26–40),Male,5,56.64,1100,32.9,13,4,NairaBet,No,No,No,4,High,Yes,Enugu
+1651,Adult (26–40),Female,9,52.29,983,18.9,6,1,1xBet,Yes,Yes,No,11,High,Yes,Kano
+1652,Youth (18–25),Female,19,43.13,368,28.6,15,9,BetKing,No,Yes,Yes,10,Medium,Yes,Abuja
+1653,Youth (18–25),Male,11,58.2,1346,26.2,4,2,Bet9ja,Yes,No,No,6,Low,Yes,Port Harcourt
+1654,Adult (26–40),Male,14,46.6,623,6,1,9,NairaBet,Yes,Yes,Yes,6,High,Yes,Lagos
+1655,Old (41–60),Female,18,32.34,1089,10.7,11,3,Betway,No,No,Yes,8,High,No,Enugu
+1656,Youth (18–25),Male,13,14.75,485,4.9,8,9,Bet9ja,Yes,Yes,No,1,Low,No,Lagos
+1657,Youth (18–25),Male,21,19.68,1347,19.8,7,6,SportyBet,Yes,Yes,No,12,Medium,No,Enugu
+1658,Youth (18–25),Female,21,44.65,740,27.7,13,10,Bet9ja,Yes,No,Yes,6,Medium,No,Kano
+1659,Adult (26–40),Female,25,52.4,681,7.8,1,6,NairaBet,No,No,Yes,12,Low,Yes,Lagos
+1660,Youth (18–25),Male,9,15.69,1242,4.2,10,7,SportyBet,No,Yes,Yes,6,High,Yes,Kano
+1661,Old (41–60),Female,19,19.45,530,32.5,20,2,1xBet,No,No,No,5,High,No,Enugu
+1662,Old (41–60),Female,24,12.75,1128,17.7,15,9,BetKing,Yes,No,No,10,Low,Yes,Port Harcourt
+1663,Youth (18–25),Male,20,11.41,657,23.1,13,3,Betway,No,No,Yes,6,Medium,Yes,Kano
+1664,Old (41–60),Female,22,46.62,537,13,2,2,NairaBet,Yes,Yes,No,11,Medium,Yes,Lagos
+1665,Youth (18–25),Male,6,22.5,879,29.8,16,1,BetKing,No,Yes,Yes,9,High,No,Lagos
+1666,Youth (18–25),Female,5,49.6,642,6.4,19,10,NairaBet,No,No,Yes,10,Low,No,Enugu
+1667,Old (41–60),Male,24,19.02,658,25.3,10,8,BetKing,Yes,Yes,No,9,Low,No,Ibadan
+1668,Old (41–60),Male,11,32.1,336,22,14,5,Bet9ja,No,No,Yes,12,Low,Yes,Ibadan
+1669,Adult (26–40),Female,3,44.97,623,15.9,13,8,SportyBet,No,Yes,No,6,High,Yes,Port Harcourt
+1670,Old (41–60),Male,15,31.7,943,32.3,12,1,Betway,Yes,No,No,6,Medium,Yes,Ibadan
+1671,Old (41–60),Female,3,42.43,790,27.4,14,8,SportyBet,Yes,No,Yes,6,Low,No,Lagos
+1672,Old (41–60),Male,7,21.58,331,31.5,11,1,NairaBet,Yes,Yes,No,11,Medium,Yes,Kano
+1673,Old (41–60),Male,10,44.07,451,15.5,20,6,BetKing,No,No,Yes,9,High,Yes,Port Harcourt
+1674,Youth (18–25),Male,5,14.15,329,7.2,18,8,Betway,Yes,Yes,No,4,Medium,Yes,Abuja
+1675,Old (41–60),Male,19,19.48,948,9.6,11,9,SportyBet,No,No,No,11,Medium,Yes,Lagos
+1676,Old (41–60),Male,11,38.06,334,4.4,6,1,SportyBet,Yes,Yes,No,12,High,Yes,Abuja
+1677,Youth (18–25),Male,10,48.35,596,9.4,5,3,BetKing,Yes,Yes,No,10,High,Yes,Abuja
+1678,Youth (18–25),Female,7,17,1142,18.5,8,6,NairaBet,No,Yes,No,5,Medium,No,Abuja
+1679,Old (41–60),Female,17,58.3,1099,8.7,17,4,Betway,Yes,No,No,5,Low,Yes,Enugu
+1680,Youth (18–25),Male,14,46.8,896,4.9,2,3,Bet9ja,Yes,Yes,Yes,4,High,Yes,Kano
+1681,Youth (18–25),Female,7,27.12,1428,4.4,18,3,1xBet,No,Yes,Yes,10,High,No,Ibadan
+1682,Youth (18–25),Male,25,30.27,1368,11.8,2,9,Bet9ja,Yes,Yes,No,12,Low,Yes,Enugu
+1683,Old (41–60),Female,12,23.87,895,8.4,4,1,Betway,Yes,Yes,Yes,1,Low,No,Kano
+1684,Adult (26–40),Male,10,34.6,1246,31.7,2,7,1xBet,No,No,Yes,3,Low,No,Enugu
+1685,Old (41–60),Male,14,41.96,414,18.5,5,6,Bet9ja,No,No,No,4,Low,No,Abuja
+1686,Old (41–60),Male,11,14.58,582,21.2,11,9,SportyBet,Yes,No,Yes,1,Medium,Yes,Port Harcourt
+1687,Old (41–60),Male,1,21.73,439,21.9,8,1,1xBet,Yes,No,Yes,7,Medium,No,Ibadan
+1688,Youth (18–25),Female,10,17.98,1050,23.7,2,9,Bet9ja,Yes,Yes,Yes,5,Medium,No,Port Harcourt
+1689,Youth (18–25),Male,8,55.85,1091,5.1,3,8,1xBet,No,No,Yes,12,Medium,No,Port Harcourt
+1690,Adult (26–40),Female,23,19.09,790,6,2,10,Betway,Yes,Yes,Yes,1,High,Yes,Kano
+1691,Adult (26–40),Female,24,53.79,851,5.6,10,8,BetKing,Yes,Yes,No,3,High,Yes,Abuja
+1692,Youth (18–25),Male,13,44.14,1280,3.5,16,10,Bet9ja,No,Yes,Yes,2,Low,Yes,Port Harcourt
+1693,Youth (18–25),Male,13,57.7,1211,31,9,7,BetKing,No,No,No,4,High,Yes,Abuja
+1694,Youth (18–25),Female,9,59.18,692,21.4,4,3,1xBet,Yes,No,Yes,4,Medium,No,Port Harcourt
+1695,Old (41–60),Male,24,21.01,699,34,4,4,Betway,Yes,Yes,Yes,6,High,Yes,Kano
+1696,Adult (26–40),Male,9,55.93,836,15.4,18,1,Betway,No,Yes,No,1,Low,Yes,Ibadan
+1697,Youth (18–25),Male,25,22.47,1149,27.2,15,2,SportyBet,No,No,Yes,5,Medium,Yes,Abuja
+1698,Adult (26–40),Female,5,19.2,630,32.9,20,5,Betway,No,Yes,Yes,4,High,No,Ibadan
+1699,Old (41–60),Male,22,58.59,894,24.5,16,8,Bet9ja,Yes,No,Yes,11,Medium,No,Port Harcourt
+1700,Old (41–60),Male,14,43.91,379,25.1,16,5,SportyBet,Yes,Yes,No,12,High,No,Kano
+1701,Adult (26–40),Female,13,13.14,806,28.5,1,9,BetKing,Yes,Yes,Yes,5,Medium,Yes,Port Harcourt
+1702,Youth (18–25),Female,4,10.72,1003,7.6,17,3,Betway,Yes,Yes,No,6,High,Yes,Abuja
+1703,Old (41–60),Female,19,37.82,1025,14.2,16,2,Bet9ja,No,No,Yes,1,Medium,No,Enugu
+1704,Youth (18–25),Female,11,34.79,815,16.4,7,2,1xBet,Yes,No,No,8,High,No,Abuja
+1705,Adult (26–40),Female,7,50.67,1336,16.4,6,6,BetKing,No,No,Yes,4,Low,Yes,Enugu
+1706,Adult (26–40),Female,2,47.59,1357,4.9,3,8,Bet9ja,Yes,Yes,No,1,Low,No,Lagos
+1707,Adult (26–40),Female,24,10.33,1358,24.8,11,9,SportyBet,Yes,Yes,Yes,9,Medium,No,Kano
+1708,Old (41–60),Male,5,13.53,1095,23.7,3,7,SportyBet,Yes,Yes,Yes,9,Medium,Yes,Abuja
+1709,Youth (18–25),Male,6,52.83,1432,7.3,7,1,1xBet,Yes,No,No,9,Medium,No,Lagos
+1710,Youth (18–25),Male,7,24.3,517,30.9,7,10,SportyBet,No,Yes,Yes,8,High,No,Ibadan
+1711,Old (41–60),Male,6,53.52,1366,9.1,4,5,BetKing,No,Yes,No,4,Medium,Yes,Abuja
+1712,Youth (18–25),Female,17,41.35,468,32,5,2,Betway,Yes,No,No,6,Medium,No,Enugu
+1713,Old (41–60),Male,24,29.56,1492,26.5,7,10,Betway,No,Yes,Yes,4,Low,No,Abuja
+1714,Youth (18–25),Female,5,32.28,851,4.8,7,2,1xBet,No,Yes,Yes,2,Medium,Yes,Abuja
+1715,Adult (26–40),Male,23,28.69,520,29.7,2,4,1xBet,Yes,Yes,No,11,Low,No,Ibadan
+1716,Youth (18–25),Female,18,14.52,758,16.1,9,5,NairaBet,Yes,Yes,Yes,6,Medium,Yes,Kano
+1717,Adult (26–40),Female,5,51.5,492,6.9,7,5,1xBet,Yes,No,Yes,7,Medium,No,Ibadan
+1718,Old (41–60),Male,11,37.09,1222,25.3,11,9,1xBet,No,No,Yes,12,Low,No,Abuja
+1719,Youth (18–25),Female,16,20.06,465,31.4,8,8,Betway,No,Yes,No,9,High,Yes,Abuja
+1720,Adult (26–40),Female,24,16.52,699,8.4,15,10,SportyBet,Yes,No,No,6,Medium,Yes,Kano
+1721,Adult (26–40),Male,15,38.03,900,16.5,2,4,SportyBet,Yes,Yes,Yes,7,High,Yes,Lagos
+1722,Adult (26–40),Female,2,58.95,1017,26.9,6,8,Betway,Yes,No,No,2,Low,No,Enugu
+1723,Old (41–60),Male,24,20.69,1141,29.2,2,1,1xBet,Yes,No,Yes,10,High,No,Kano
+1724,Adult (26–40),Male,16,50.67,342,15,6,4,BetKing,No,No,Yes,11,Medium,No,Enugu
+1725,Old (41–60),Female,11,14.93,495,8.4,16,8,SportyBet,Yes,No,No,4,Low,Yes,Kano
+1726,Youth (18–25),Female,24,15.37,1153,29.6,10,8,BetKing,Yes,Yes,Yes,2,Medium,No,Lagos
+1727,Old (41–60),Male,19,19.73,1490,20.2,11,10,Betway,No,No,No,1,Medium,Yes,Abuja
+1728,Old (41–60),Female,2,13.23,745,3.2,12,4,BetKing,Yes,No,Yes,12,Low,Yes,Abuja
+1729,Youth (18–25),Female,19,36.49,960,14.5,9,8,Betway,No,Yes,No,7,High,No,Abuja
+1730,Adult (26–40),Female,3,16.52,472,31.7,17,7,1xBet,No,No,No,10,Low,No,Ibadan
+1731,Old (41–60),Male,5,10.3,807,6.7,13,9,Betway,No,Yes,Yes,10,Low,Yes,Port Harcourt
+1732,Youth (18–25),Female,19,34.45,811,6.5,7,5,NairaBet,Yes,No,No,12,Low,No,Abuja
+1733,Old (41–60),Female,25,11.36,680,22,5,6,Bet9ja,No,No,No,5,High,Yes,Lagos
+1734,Youth (18–25),Female,11,28.11,1118,19.1,17,2,Bet9ja,Yes,Yes,Yes,1,Medium,Yes,Abuja
+1735,Old (41–60),Female,7,15.36,307,10.7,8,3,Betway,Yes,Yes,Yes,2,Medium,Yes,Abuja
+1736,Old (41–60),Male,19,12.72,439,14.5,2,10,BetKing,No,No,No,7,Low,No,Ibadan
+1737,Youth (18–25),Male,3,51.75,1042,25,16,3,NairaBet,Yes,No,No,8,Medium,No,Lagos
+1738,Youth (18–25),Male,25,53.38,868,7,13,7,Betway,Yes,Yes,Yes,4,Medium,Yes,Ibadan
+1739,Youth (18–25),Male,19,34.75,884,13.1,4,4,1xBet,No,Yes,No,11,Medium,No,Abuja
+1740,Old (41–60),Male,6,17.86,1032,26.5,19,6,Bet9ja,Yes,No,Yes,10,Low,No,Lagos
+1741,Adult (26–40),Male,19,46.86,627,6.9,19,8,Bet9ja,No,No,Yes,3,Low,No,Lagos
+1742,Old (41–60),Male,6,29,1190,26.4,20,8,NairaBet,Yes,No,Yes,5,Medium,Yes,Ibadan
+1743,Old (41–60),Female,13,46.63,1379,28.9,1,7,BetKing,No,No,Yes,11,High,No,Port Harcourt
+1744,Youth (18–25),Male,3,52.57,536,7.7,6,7,Betway,Yes,No,Yes,1,Low,No,Lagos
+1745,Old (41–60),Female,7,36.33,410,10.1,20,2,BetKing,No,Yes,No,5,Low,Yes,Lagos
+1746,Old (41–60),Female,12,54.07,1498,32.2,6,4,Bet9ja,No,No,No,3,High,No,Abuja
+1747,Youth (18–25),Female,20,14.2,1397,21.9,2,9,SportyBet,Yes,No,No,10,Low,No,Abuja
+1748,Youth (18–25),Male,15,59.57,536,7.7,18,4,1xBet,Yes,No,Yes,6,Medium,No,Abuja
+1749,Old (41–60),Male,18,39.75,658,16.4,14,4,Bet9ja,No,Yes,No,3,High,Yes,Abuja
+1750,Youth (18–25),Male,21,57.64,958,19.5,18,6,BetKing,No,No,No,10,High,Yes,Abuja
+1751,Old (41–60),Female,1,13.48,638,24.3,2,8,1xBet,Yes,Yes,No,2,Low,Yes,Ibadan
+1752,Youth (18–25),Female,7,46.08,526,19.8,10,7,SportyBet,Yes,Yes,Yes,10,Medium,No,Enugu
+1753,Adult (26–40),Male,21,58.24,1165,6.3,20,6,Bet9ja,Yes,Yes,Yes,1,Low,Yes,Abuja
+1754,Youth (18–25),Male,2,48.55,658,18.7,12,1,Betway,No,Yes,Yes,12,Medium,No,Port Harcourt
+1755,Old (41–60),Female,2,55.83,737,12.6,9,10,BetKing,Yes,Yes,No,1,High,No,Ibadan
+1756,Adult (26–40),Male,4,23.22,611,29.4,20,6,NairaBet,Yes,Yes,Yes,3,Medium,No,Port Harcourt
+1757,Youth (18–25),Female,12,59.58,742,18.7,15,6,Betway,No,Yes,Yes,1,Medium,Yes,Port Harcourt
+1758,Youth (18–25),Female,1,28.89,704,8.5,1,7,SportyBet,No,No,No,1,Medium,Yes,Ibadan
+1759,Youth (18–25),Female,4,49.02,983,9.3,14,1,Bet9ja,No,Yes,No,2,Medium,No,Ibadan
+1760,Youth (18–25),Female,14,59,893,9.4,5,1,1xBet,Yes,Yes,Yes,5,Low,No,Port Harcourt
+1761,Youth (18–25),Female,9,25.03,1121,27.8,3,8,1xBet,Yes,Yes,No,6,Medium,Yes,Abuja
+1762,Adult (26–40),Female,24,51.38,1162,11.1,8,6,NairaBet,No,Yes,Yes,6,Medium,Yes,Kano
+1763,Old (41–60),Female,9,50.46,696,30.2,7,9,SportyBet,Yes,No,No,8,Medium,No,Enugu
+1764,Old (41–60),Female,12,17.48,595,21.1,3,10,Betway,Yes,Yes,Yes,1,Low,No,Port Harcourt
+1765,Adult (26–40),Male,8,45.41,1381,29.5,5,5,NairaBet,Yes,Yes,Yes,12,Medium,Yes,Enugu
+1766,Adult (26–40),Male,15,44.37,1186,31.8,3,1,Bet9ja,Yes,Yes,Yes,1,Low,Yes,Port Harcourt
+1767,Youth (18–25),Male,13,48.34,799,32.3,8,1,BetKing,Yes,Yes,Yes,6,Medium,No,Kano
+1768,Adult (26–40),Male,22,48.38,989,24.3,14,6,1xBet,Yes,No,Yes,9,Low,No,Enugu
+1769,Adult (26–40),Male,19,48.91,931,12.2,4,1,Bet9ja,No,No,No,11,Low,Yes,Ibadan
+1770,Adult (26–40),Female,20,57.46,1067,8.5,14,4,1xBet,Yes,No,Yes,7,High,No,Lagos
+1771,Adult (26–40),Male,20,11.81,1376,4.3,12,3,Betway,Yes,Yes,Yes,8,Medium,No,Kano
+1772,Adult (26–40),Female,6,57.81,822,33.1,2,3,BetKing,No,No,No,6,Low,Yes,Abuja
+1773,Youth (18–25),Female,3,57.74,1483,33.2,7,6,Bet9ja,Yes,No,No,4,Low,No,Port Harcourt
+1774,Youth (18–25),Male,6,51.78,948,16,5,7,Bet9ja,Yes,Yes,Yes,2,Low,Yes,Ibadan
+1775,Youth (18–25),Female,4,16.85,653,14.7,12,5,BetKing,Yes,No,No,12,High,Yes,Port Harcourt
+1776,Old (41–60),Female,23,17.65,526,9.5,11,3,NairaBet,No,No,Yes,3,High,No,Lagos
+1777,Old (41–60),Male,14,41.11,1256,22.2,14,3,1xBet,No,Yes,No,9,High,No,Enugu
+1778,Adult (26–40),Male,22,28.03,1087,5.2,16,2,1xBet,Yes,Yes,Yes,11,Medium,No,Port Harcourt
+1779,Adult (26–40),Female,6,26.37,668,11.6,5,5,BetKing,No,Yes,Yes,5,Low,No,Enugu
+1780,Youth (18–25),Female,22,11.38,499,6,20,10,Bet9ja,No,Yes,No,5,High,Yes,Kano
+1781,Adult (26–40),Female,9,25.32,438,26.1,10,6,BetKing,No,Yes,No,6,Medium,Yes,Enugu
+1782,Old (41–60),Male,9,52.73,1013,21.7,11,6,Bet9ja,Yes,Yes,No,3,Medium,Yes,Port Harcourt
+1783,Adult (26–40),Male,17,55.08,1151,24.1,4,9,Bet9ja,Yes,Yes,Yes,10,Medium,No,Port Harcourt
+1784,Old (41–60),Male,19,50.04,917,16.4,8,5,Bet9ja,No,Yes,Yes,4,Low,Yes,Kano
+1785,Adult (26–40),Female,23,38.49,1427,9.9,11,1,Bet9ja,Yes,Yes,No,5,High,No,Lagos
+1786,Adult (26–40),Female,25,13.34,411,18.9,7,7,SportyBet,No,Yes,No,7,High,No,Ibadan
+1787,Youth (18–25),Male,15,51.89,1302,3.5,12,2,Bet9ja,No,Yes,No,1,High,No,Enugu
+1788,Adult (26–40),Female,15,43.67,424,11.3,4,8,NairaBet,Yes,Yes,No,3,Low,Yes,Ibadan
+1789,Old (41–60),Female,2,36.52,826,18.6,7,8,BetKing,No,No,No,11,High,No,Lagos
+1790,Youth (18–25),Female,12,40.45,358,4.9,1,9,BetKing,Yes,Yes,Yes,2,Low,No,Ibadan
+1791,Adult (26–40),Female,4,40.45,417,31.7,7,3,BetKing,No,No,Yes,7,Low,Yes,Kano
+1792,Adult (26–40),Female,24,39.09,488,13.9,5,5,Bet9ja,Yes,Yes,No,9,High,No,Lagos
+1793,Old (41–60),Male,1,22.91,946,23.5,9,1,SportyBet,Yes,Yes,Yes,8,Medium,Yes,Ibadan
+1794,Old (41–60),Male,12,36.74,502,7.6,10,10,Betway,No,No,Yes,12,High,No,Kano
+1795,Youth (18–25),Female,25,24.01,1253,14.9,20,8,Bet9ja,Yes,No,Yes,5,High,Yes,Enugu
+1796,Youth (18–25),Male,16,29.63,954,11.7,17,8,NairaBet,No,No,Yes,9,High,No,Port Harcourt
+1797,Adult (26–40),Male,2,10.04,839,10.3,5,9,Betway,No,Yes,Yes,10,Low,No,Ibadan
+1798,Adult (26–40),Male,8,26.54,924,29.6,5,1,SportyBet,Yes,Yes,Yes,3,High,No,Port Harcourt
+1799,Old (41–60),Male,22,26.73,842,34.9,20,3,SportyBet,No,Yes,Yes,4,Medium,No,Abuja
+1800,Adult (26–40),Male,2,10.8,353,22.4,1,10,NairaBet,Yes,Yes,No,4,Medium,No,Kano
+1801,Youth (18–25),Female,23,31.17,1393,20.2,18,2,BetKing,Yes,Yes,Yes,10,Low,No,Abuja
+1802,Adult (26–40),Female,4,29.83,962,11.3,4,4,Bet9ja,Yes,No,No,7,Low,No,Ibadan
+1803,Old (41–60),Female,12,51.98,1050,8.1,17,8,BetKing,No,No,No,1,Low,No,Lagos
+1804,Adult (26–40),Female,20,12.31,451,7,6,1,BetKing,No,Yes,Yes,5,High,No,Abuja
+1805,Adult (26–40),Male,22,54.97,1392,20.3,14,1,BetKing,Yes,Yes,No,4,Medium,Yes,Lagos
+1806,Old (41–60),Female,17,53.31,1395,19.1,9,1,SportyBet,Yes,Yes,Yes,1,Low,Yes,Enugu
+1807,Adult (26–40),Female,7,30.86,1441,12.2,10,9,1xBet,No,Yes,Yes,6,Low,Yes,Kano
+1808,Old (41–60),Male,20,48.11,751,11.5,14,9,NairaBet,Yes,No,No,7,Medium,Yes,Abuja
+1809,Youth (18–25),Male,2,59.22,371,6.1,13,5,SportyBet,No,Yes,Yes,12,Low,Yes,Abuja
+1810,Youth (18–25),Female,6,56.11,1333,23.7,4,1,SportyBet,No,Yes,Yes,2,Medium,No,Ibadan
+1811,Adult (26–40),Female,4,58.16,627,6.3,16,6,Bet9ja,Yes,Yes,Yes,10,High,Yes,Enugu
+1812,Youth (18–25),Female,3,45.34,755,4.7,19,7,BetKing,No,No,Yes,11,Medium,Yes,Abuja
+1813,Youth (18–25),Female,17,18.98,779,16.1,1,1,NairaBet,Yes,Yes,No,9,High,No,Port Harcourt
+1814,Youth (18–25),Female,19,39.42,852,13.7,15,5,Bet9ja,No,No,Yes,9,High,Yes,Abuja
+1815,Old (41–60),Male,1,55.65,797,10.5,1,7,NairaBet,Yes,Yes,No,2,Medium,Yes,Kano
+1816,Old (41–60),Male,23,20.73,652,8.5,13,3,NairaBet,No,No,No,4,High,Yes,Lagos
+1817,Youth (18–25),Male,4,16.76,314,25.4,13,1,Betway,Yes,No,Yes,8,Low,No,Ibadan
+1818,Old (41–60),Male,12,39.46,308,33.5,8,7,NairaBet,Yes,Yes,No,7,Low,No,Abuja
+1819,Youth (18–25),Female,2,47.13,1089,29.4,9,5,SportyBet,Yes,Yes,No,2,High,Yes,Abuja
+1820,Youth (18–25),Female,16,10.4,840,10.5,6,9,1xBet,Yes,Yes,Yes,10,Low,Yes,Lagos
+1821,Adult (26–40),Female,19,40.89,1125,24.9,7,5,NairaBet,No,Yes,Yes,5,High,Yes,Port Harcourt
+1822,Adult (26–40),Female,8,34.64,1375,11.9,7,1,1xBet,No,No,Yes,1,Low,No,Lagos
+1823,Old (41–60),Female,4,10.35,513,34.6,14,9,BetKing,Yes,No,No,11,Medium,No,Lagos
+1824,Old (41–60),Male,14,51.29,499,18.6,20,6,1xBet,Yes,Yes,Yes,1,Low,No,Port Harcourt
+1825,Youth (18–25),Female,7,33.45,359,24.4,13,5,SportyBet,Yes,No,Yes,8,High,No,Abuja
+1826,Youth (18–25),Female,9,54.86,860,6.4,19,3,Betway,No,Yes,No,6,Low,Yes,Enugu
+1827,Old (41–60),Male,5,26.15,1320,25.8,10,8,BetKing,Yes,No,No,10,Low,Yes,Port Harcourt
+1828,Adult (26–40),Male,1,17.54,746,10.3,12,4,NairaBet,Yes,No,No,4,Medium,Yes,Port Harcourt
+1829,Adult (26–40),Female,6,33.19,1115,23.7,8,10,NairaBet,Yes,Yes,No,12,Medium,Yes,Port Harcourt
+1830,Old (41–60),Male,4,33.3,673,32.6,9,6,Bet9ja,Yes,No,No,1,Medium,No,Kano
+1831,Youth (18–25),Female,18,33.34,1214,8,1,4,1xBet,Yes,Yes,No,12,Low,No,Abuja
+1832,Youth (18–25),Female,8,11.81,770,17.1,19,7,NairaBet,No,No,No,6,Low,Yes,Kano
+1833,Adult (26–40),Male,24,41.94,962,11.8,5,1,1xBet,No,No,Yes,5,Medium,No,Ibadan
+1834,Old (41–60),Male,18,27.95,1168,15.9,11,6,NairaBet,Yes,No,No,5,High,No,Enugu
+1835,Youth (18–25),Male,7,58.55,838,13.8,17,8,NairaBet,Yes,Yes,Yes,10,Low,No,Kano
+1836,Old (41–60),Female,6,14.08,464,20.7,4,4,NairaBet,Yes,No,No,7,Low,Yes,Port Harcourt
+1837,Youth (18–25),Female,11,48.9,516,4.6,7,7,BetKing,No,Yes,Yes,8,Medium,Yes,Kano
+1838,Adult (26–40),Female,5,45.91,683,23.5,12,9,SportyBet,Yes,No,No,11,Low,No,Enugu
+1839,Old (41–60),Male,4,53.95,1252,5.4,15,5,BetKing,No,No,Yes,8,Medium,Yes,Abuja
+1840,Adult (26–40),Female,10,50.17,1389,30.7,14,10,NairaBet,No,Yes,No,3,Medium,Yes,Abuja
+1841,Adult (26–40),Male,17,49.03,1132,7.5,12,3,1xBet,No,No,Yes,11,High,Yes,Enugu
+1842,Adult (26–40),Female,8,43.39,1170,27.5,11,8,Bet9ja,Yes,No,Yes,8,High,Yes,Lagos
+1843,Old (41–60),Female,12,17.21,310,7.9,3,7,1xBet,Yes,Yes,Yes,10,Medium,No,Lagos
+1844,Old (41–60),Male,10,21.38,646,25.4,11,7,BetKing,No,No,No,1,Medium,No,Abuja
+1845,Youth (18–25),Male,18,47.69,1108,10.7,9,6,NairaBet,Yes,No,Yes,12,High,No,Abuja
+1846,Old (41–60),Male,11,50.6,727,13.8,11,8,Bet9ja,Yes,Yes,No,12,High,No,Lagos
+1847,Old (41–60),Female,11,21.28,902,11.2,5,9,SportyBet,No,Yes,No,12,Medium,No,Kano
+1848,Old (41–60),Female,19,11.84,1067,29.6,20,9,Bet9ja,No,Yes,Yes,6,Low,Yes,Ibadan
+1849,Adult (26–40),Male,20,24.54,1107,21.7,14,2,Bet9ja,Yes,Yes,No,1,High,No,Kano
+1850,Adult (26–40),Female,9,57.48,1485,7.3,13,4,NairaBet,No,Yes,Yes,6,High,No,Abuja
+1851,Adult (26–40),Female,22,13.02,1498,24.8,6,9,NairaBet,Yes,No,No,10,High,Yes,Port Harcourt
+1852,Old (41–60),Male,21,54.43,1377,32,4,5,SportyBet,No,No,No,8,Low,No,Enugu
+1853,Old (41–60),Female,8,34.5,608,33.8,17,8,Betway,Yes,No,Yes,5,Low,Yes,Abuja
+1854,Old (41–60),Male,15,52.4,1021,22,7,9,1xBet,Yes,Yes,Yes,8,High,No,Port Harcourt
+1855,Youth (18–25),Male,24,11.27,1077,7.5,13,5,NairaBet,Yes,No,Yes,11,High,Yes,Abuja
+1856,Old (41–60),Male,18,57.38,1329,33.2,10,5,NairaBet,Yes,No,No,4,Medium,No,Port Harcourt
+1857,Old (41–60),Male,15,49.68,734,24.7,19,3,BetKing,Yes,Yes,Yes,3,High,No,Kano
+1858,Old (41–60),Male,19,51.12,671,27,1,6,SportyBet,Yes,No,Yes,4,High,No,Abuja
+1859,Youth (18–25),Female,24,29.24,1362,31.3,18,1,BetKing,Yes,No,No,3,High,No,Ibadan
+1860,Youth (18–25),Female,16,35.99,669,3.3,19,9,NairaBet,Yes,No,No,11,Medium,No,Lagos
+1861,Adult (26–40),Female,25,37.17,1290,22.5,1,8,Bet9ja,No,Yes,Yes,5,High,Yes,Abuja
+1862,Adult (26–40),Female,8,41.32,1404,19.2,8,3,BetKing,Yes,No,Yes,8,Medium,Yes,Abuja
+1863,Adult (26–40),Male,2,31.95,589,25.2,18,6,NairaBet,No,No,Yes,5,Medium,Yes,Abuja
+1864,Youth (18–25),Male,22,45.67,1146,20.5,3,7,BetKing,No,Yes,Yes,4,High,Yes,Abuja
+1865,Old (41–60),Male,10,18.23,551,26.7,7,6,1xBet,No,Yes,No,8,Medium,No,Abuja
+1866,Adult (26–40),Female,12,26.33,857,22,6,8,Bet9ja,Yes,No,No,11,Medium,No,Lagos
+1867,Youth (18–25),Male,6,33.96,632,7.9,9,5,SportyBet,Yes,No,Yes,3,Medium,No,Enugu
+1868,Old (41–60),Female,22,59.82,590,21.1,12,7,BetKing,Yes,Yes,No,8,Low,No,Abuja
+1869,Old (41–60),Male,9,29.47,1450,9.3,2,7,NairaBet,No,No,No,9,High,Yes,Ibadan
+1870,Old (41–60),Female,19,14.42,646,5.7,20,9,1xBet,Yes,Yes,Yes,2,Medium,No,Enugu
+1871,Old (41–60),Male,4,48.56,357,7.6,13,2,SportyBet,Yes,Yes,No,12,Low,Yes,Port Harcourt
+1872,Youth (18–25),Male,24,48.23,1070,11.7,9,5,NairaBet,No,No,Yes,9,Medium,No,Port Harcourt
+1873,Adult (26–40),Female,22,56.88,423,28.6,20,4,Bet9ja,No,Yes,Yes,6,High,No,Abuja
+1874,Youth (18–25),Female,22,20.32,998,7.7,14,1,1xBet,Yes,Yes,No,6,High,No,Kano
+1875,Adult (26–40),Female,15,38.87,420,32.8,14,7,1xBet,Yes,Yes,Yes,5,High,Yes,Enugu
+1876,Youth (18–25),Male,17,25.29,970,26.4,9,9,1xBet,No,Yes,No,7,Low,Yes,Ibadan
+1877,Old (41–60),Male,1,24.31,680,33.6,3,8,BetKing,Yes,No,Yes,2,Low,No,Ibadan
+1878,Old (41–60),Female,21,20.25,913,18.3,9,6,NairaBet,Yes,Yes,No,4,High,Yes,Port Harcourt
+1879,Old (41–60),Male,3,32.09,1450,8.2,13,10,NairaBet,Yes,Yes,No,11,High,No,Abuja
+1880,Old (41–60),Male,19,58.95,394,5.5,18,4,SportyBet,No,No,Yes,12,Medium,Yes,Ibadan
+1881,Youth (18–25),Male,6,14.81,864,21.6,17,6,1xBet,No,Yes,No,11,High,No,Ibadan
+1882,Youth (18–25),Female,25,30.96,1063,11.8,11,1,Bet9ja,Yes,No,No,4,High,No,Enugu
+1883,Old (41–60),Male,2,22.47,544,21.3,8,9,BetKing,No,No,Yes,10,Low,No,Kano
+1884,Old (41–60),Female,13,25.68,1476,13.4,16,1,1xBet,No,Yes,Yes,9,Low,Yes,Enugu
+1885,Old (41–60),Female,23,43.5,1031,24.8,12,8,Bet9ja,Yes,No,No,11,High,No,Abuja
+1886,Youth (18–25),Female,5,54.03,424,23.6,10,3,NairaBet,No,No,No,8,High,Yes,Kano
+1887,Youth (18–25),Female,6,57.52,646,15.8,15,5,Bet9ja,Yes,Yes,Yes,10,High,Yes,Lagos
+1888,Old (41–60),Female,3,53.14,1162,12.5,19,7,1xBet,Yes,Yes,Yes,9,Low,Yes,Enugu
+1889,Old (41–60),Male,15,56.79,1255,34.7,20,10,Bet9ja,Yes,No,No,8,Low,No,Ibadan
+1890,Adult (26–40),Male,3,24.7,529,9.3,19,1,NairaBet,Yes,No,Yes,3,High,No,Lagos
+1891,Youth (18–25),Male,23,46.07,357,17.3,19,2,BetKing,No,Yes,Yes,3,High,No,Lagos
+1892,Adult (26–40),Female,1,45.24,401,7.3,6,5,Bet9ja,No,Yes,Yes,11,Low,Yes,Abuja
+1893,Old (41–60),Female,7,19.73,1069,24.5,7,6,NairaBet,Yes,No,Yes,9,High,No,Kano
+1894,Old (41–60),Female,19,54.95,1002,20.4,19,9,BetKing,Yes,No,Yes,4,Medium,No,Kano
+1895,Old (41–60),Female,11,17.51,594,23.4,20,1,Betway,Yes,No,Yes,2,Medium,No,Abuja
+1896,Youth (18–25),Male,11,35.87,637,26.4,1,6,BetKing,No,No,Yes,9,Low,Yes,Ibadan
+1897,Youth (18–25),Male,24,17.26,587,30.8,10,7,1xBet,Yes,Yes,No,4,Medium,No,Enugu
+1898,Old (41–60),Male,17,51.36,806,24.9,3,6,Bet9ja,No,No,No,3,Low,Yes,Port Harcourt
+1899,Youth (18–25),Female,5,12.57,699,17.1,15,9,BetKing,No,No,No,7,Medium,No,Abuja
+1900,Youth (18–25),Female,14,47.75,1476,9.6,18,2,1xBet,No,No,No,9,Medium,Yes,Kano
+1901,Old (41–60),Female,22,59.4,674,26.1,8,4,BetKing,Yes,No,Yes,3,Low,No,Lagos
+1902,Old (41–60),Female,12,54.08,949,25.2,17,7,Betway,No,Yes,Yes,11,Medium,No,Ibadan
+1903,Youth (18–25),Male,3,53.38,451,30.2,16,7,Betway,Yes,No,No,10,Medium,Yes,Port Harcourt
+1904,Old (41–60),Female,20,23.46,721,26.4,5,3,Bet9ja,No,Yes,Yes,7,Low,No,Port Harcourt
+1905,Old (41–60),Female,2,14.87,1222,18.3,13,5,Bet9ja,No,No,Yes,2,Low,No,Port Harcourt
+1906,Adult (26–40),Male,22,16.61,1310,8.7,14,3,BetKing,Yes,No,No,10,Medium,Yes,Enugu
+1907,Adult (26–40),Female,1,12.95,322,22.5,20,4,1xBet,No,No,No,12,Low,Yes,Ibadan
+1908,Youth (18–25),Male,16,36.17,1254,13.1,4,7,Bet9ja,Yes,Yes,Yes,2,Low,Yes,Enugu
+1909,Youth (18–25),Male,21,13.13,941,11.2,17,8,NairaBet,No,No,No,9,Low,No,Ibadan
+1910,Adult (26–40),Male,4,14.21,624,28.5,12,5,Bet9ja,No,No,No,6,Low,Yes,Enugu
+1911,Old (41–60),Male,5,30.59,337,22.6,20,5,Bet9ja,Yes,No,No,6,High,No,Lagos
+1912,Adult (26–40),Female,18,10.27,771,4.3,5,9,SportyBet,No,Yes,Yes,3,Low,Yes,Abuja
+1913,Adult (26–40),Female,12,58.6,470,4.8,8,1,SportyBet,Yes,No,Yes,8,High,Yes,Enugu
+1914,Youth (18–25),Female,18,28.81,806,29.1,12,8,BetKing,Yes,No,No,9,Medium,Yes,Port Harcourt
+1915,Adult (26–40),Female,10,38.69,1293,6.6,18,6,NairaBet,Yes,Yes,Yes,12,Low,Yes,Lagos
+1916,Adult (26–40),Female,1,39.93,534,33.7,15,9,SportyBet,Yes,No,Yes,8,High,No,Abuja
+1917,Adult (26–40),Female,12,34.23,1256,21.9,8,8,SportyBet,No,No,No,1,Medium,Yes,Abuja
+1918,Adult (26–40),Female,21,31.04,1034,5.5,10,5,BetKing,No,Yes,Yes,6,Low,No,Enugu
+1919,Youth (18–25),Male,7,57.02,1428,9.4,15,8,BetKing,No,No,No,10,Medium,Yes,Ibadan
+1920,Adult (26–40),Female,19,47.89,1212,6.1,14,3,Betway,No,Yes,Yes,12,Medium,Yes,Port Harcourt
+1921,Adult (26–40),Male,24,53.66,710,21.2,1,6,SportyBet,Yes,Yes,No,11,High,No,Enugu
+1922,Adult (26–40),Male,25,49.32,697,33.6,3,6,NairaBet,No,Yes,Yes,7,Low,No,Abuja
+1923,Youth (18–25),Female,21,37.16,662,14.9,12,8,NairaBet,Yes,Yes,Yes,1,Low,No,Ibadan
+1924,Old (41–60),Female,9,59.78,1118,20.7,2,9,SportyBet,No,No,Yes,3,High,Yes,Ibadan
+1925,Old (41–60),Male,11,24.9,1032,25.9,18,3,Betway,Yes,Yes,No,2,High,Yes,Port Harcourt
+1926,Old (41–60),Male,18,47.48,781,20,10,3,Betway,Yes,Yes,Yes,1,High,No,Enugu
+1927,Old (41–60),Female,11,27.22,1225,11.5,1,4,SportyBet,Yes,Yes,No,3,Medium,No,Enugu
+1928,Old (41–60),Female,10,46.7,1016,25.9,16,1,Betway,Yes,Yes,Yes,7,Low,No,Kano
+1929,Youth (18–25),Male,19,46.45,951,6,10,6,SportyBet,Yes,Yes,Yes,6,Medium,No,Port Harcourt
+1930,Adult (26–40),Female,11,21.71,848,10.5,2,8,NairaBet,No,Yes,No,6,Low,No,Port Harcourt
+1931,Youth (18–25),Female,25,12.88,1002,5.9,10,5,Bet9ja,No,No,No,9,Medium,No,Lagos
+1932,Youth (18–25),Male,24,52.46,1409,16.1,3,1,Bet9ja,No,Yes,No,6,Low,No,Enugu
+1933,Old (41–60),Male,20,48.92,1094,24.7,11,3,BetKing,Yes,Yes,Yes,5,High,Yes,Abuja
+1934,Old (41–60),Male,18,53.69,437,8.7,14,9,Betway,No,No,Yes,6,Low,Yes,Abuja
+1935,Old (41–60),Male,22,35.53,428,21.4,6,3,SportyBet,No,No,No,4,Low,No,Enugu
+1936,Adult (26–40),Male,14,46.66,635,5,10,5,BetKing,No,Yes,Yes,10,High,No,Port Harcourt
+1937,Old (41–60),Female,3,58.59,723,14.9,1,8,NairaBet,No,No,No,5,Low,No,Enugu
+1938,Old (41–60),Female,20,40.5,313,5.3,13,1,SportyBet,No,No,Yes,9,Medium,No,Lagos
+1939,Youth (18–25),Female,6,24.76,1197,12.5,18,10,1xBet,Yes,No,No,2,Low,Yes,Enugu
+1940,Old (41–60),Male,21,19.65,1061,24.1,3,1,NairaBet,Yes,No,Yes,8,High,No,Enugu
+1941,Adult (26–40),Female,8,40.4,1048,6.9,7,8,BetKing,Yes,No,No,12,Medium,Yes,Ibadan
+1942,Adult (26–40),Male,2,48.46,513,25.9,19,1,Betway,Yes,No,Yes,4,Medium,No,Enugu
+1943,Youth (18–25),Female,14,13.5,1374,15.7,18,10,SportyBet,Yes,No,No,1,Low,Yes,Lagos
+1944,Youth (18–25),Male,22,19.82,1400,16.4,8,6,NairaBet,Yes,Yes,Yes,7,Medium,Yes,Enugu
+1945,Old (41–60),Female,12,20.55,1311,32.3,18,7,NairaBet,Yes,Yes,Yes,8,High,No,Lagos
+1946,Adult (26–40),Female,23,30.65,1021,6.1,7,10,SportyBet,No,Yes,No,6,Medium,Yes,Enugu
+1947,Adult (26–40),Male,6,59.7,612,29.7,4,4,1xBet,Yes,No,No,1,High,Yes,Enugu
+1948,Youth (18–25),Male,7,34.3,1467,27.8,13,1,SportyBet,No,No,No,1,High,No,Abuja
+1949,Old (41–60),Male,14,26.06,380,5,13,4,NairaBet,No,Yes,Yes,11,Low,No,Kano
+1950,Old (41–60),Male,4,50.96,853,25.5,2,6,NairaBet,Yes,No,No,9,Medium,No,Ibadan
+1951,Youth (18–25),Male,23,39,984,32.4,19,1,NairaBet,No,Yes,No,6,Low,Yes,Kano
+1952,Youth (18–25),Male,2,32.21,1407,3.6,8,10,NairaBet,Yes,No,No,1,Medium,Yes,Lagos
+1953,Youth (18–25),Male,19,41.4,1137,13.2,19,5,BetKing,No,No,No,5,Low,No,Kano
+1954,Old (41–60),Female,8,56.57,1075,21.9,20,3,Betway,Yes,No,No,3,Low,Yes,Enugu
+1955,Old (41–60),Female,9,56.33,717,20.2,9,4,Bet9ja,Yes,Yes,Yes,6,High,Yes,Port Harcourt
+1956,Old (41–60),Female,9,20.71,491,34.9,9,1,Bet9ja,No,Yes,No,11,Medium,No,Kano
+1957,Youth (18–25),Female,19,12.47,1227,8.3,8,1,SportyBet,No,Yes,Yes,2,High,No,Abuja
+1958,Youth (18–25),Female,14,11.51,567,30.3,14,2,Bet9ja,Yes,No,No,12,Medium,No,Port Harcourt
+1959,Old (41–60),Female,4,23.1,1349,16.7,19,9,SportyBet,No,No,No,12,Low,No,Abuja
+1960,Old (41–60),Female,15,47.81,1425,19,4,2,Bet9ja,Yes,Yes,Yes,10,Low,No,Lagos
+1961,Adult (26–40),Male,1,33.35,763,27.8,16,3,BetKing,No,No,No,8,Low,No,Lagos
+1962,Youth (18–25),Female,20,35.28,443,24,2,9,NairaBet,Yes,Yes,No,6,Medium,No,Abuja
+1963,Youth (18–25),Female,18,23.38,1010,27.1,1,6,NairaBet,Yes,Yes,Yes,9,Low,No,Ibadan
+1964,Adult (26–40),Female,19,38.55,1456,6.6,2,2,1xBet,Yes,Yes,Yes,8,High,No,Ibadan
+1965,Adult (26–40),Female,8,26,1392,3.4,7,9,Bet9ja,Yes,No,Yes,11,Low,No,Lagos
+1966,Adult (26–40),Male,21,16.52,758,29,5,6,Betway,Yes,Yes,No,11,Medium,Yes,Abuja
+1967,Youth (18–25),Female,23,46.34,1059,16.7,3,6,Betway,No,Yes,No,7,Low,Yes,Kano
+1968,Old (41–60),Male,8,38.92,620,20.8,9,10,BetKing,No,Yes,Yes,9,High,No,Enugu
+1969,Youth (18–25),Male,25,11.43,368,32.2,7,3,Betway,No,No,Yes,7,High,No,Ibadan
+1970,Adult (26–40),Male,21,57.3,561,16.4,2,9,SportyBet,No,Yes,Yes,12,Low,Yes,Ibadan
+1971,Adult (26–40),Female,25,38.72,812,21.8,15,7,Betway,No,No,Yes,7,Low,Yes,Ibadan
+1972,Old (41–60),Male,24,26.89,923,20.5,18,10,SportyBet,Yes,Yes,Yes,11,High,Yes,Lagos
+1973,Adult (26–40),Male,13,14.23,1181,27.4,15,8,NairaBet,Yes,Yes,No,9,Medium,Yes,Abuja
+1974,Old (41–60),Male,12,32.61,367,3.4,20,8,SportyBet,No,Yes,Yes,12,High,No,Enugu
+1975,Adult (26–40),Male,11,23.74,1057,30.5,14,9,1xBet,Yes,Yes,No,2,Low,No,Kano
+1976,Youth (18–25),Male,25,18.36,1429,7.8,16,5,Bet9ja,No,Yes,No,2,Low,No,Lagos
+1977,Adult (26–40),Female,19,37.27,780,7.7,20,6,1xBet,Yes,Yes,Yes,4,Medium,No,Lagos
+1978,Old (41–60),Female,22,37.23,1231,20.3,3,2,NairaBet,No,Yes,No,12,Low,Yes,Port Harcourt
+1979,Adult (26–40),Male,8,18.83,562,14.4,18,5,SportyBet,Yes,No,Yes,2,High,No,Enugu
+1980,Adult (26–40),Male,19,41.85,608,4.3,4,6,Bet9ja,Yes,No,Yes,8,Low,No,Abuja
+1981,Youth (18–25),Female,19,39.47,652,14.2,13,5,Bet9ja,No,No,No,1,Medium,Yes,Enugu
+1982,Youth (18–25),Male,3,19.35,517,29.5,14,1,Betway,No,Yes,Yes,4,High,Yes,Kano
+1983,Adult (26–40),Male,22,31.1,1119,20.2,9,3,SportyBet,No,No,Yes,3,High,No,Kano
+1984,Adult (26–40),Male,10,45.38,429,15.6,10,2,BetKing,No,Yes,No,3,Medium,No,Kano
+1985,Adult (26–40),Female,23,34.57,1345,24.2,4,8,BetKing,Yes,Yes,No,4,Low,Yes,Enugu
+1986,Adult (26–40),Female,10,24.2,825,8.5,5,3,SportyBet,No,Yes,Yes,4,Medium,Yes,Abuja
+1987,Youth (18–25),Female,3,19.75,843,5.1,12,3,Bet9ja,Yes,Yes,Yes,7,High,No,Abuja
+1988,Youth (18–25),Female,17,42.54,333,32.6,12,2,1xBet,No,No,Yes,2,Low,Yes,Port Harcourt
+1989,Old (41–60),Female,1,21.52,648,24.4,2,6,Betway,Yes,No,Yes,3,Medium,No,Enugu
+1990,Old (41–60),Female,19,37.18,1330,11.5,20,9,BetKing,No,No,No,11,High,No,Port Harcourt
+1991,Adult (26–40),Male,25,16.8,902,13.1,16,4,SportyBet,No,No,No,9,Medium,Yes,Port Harcourt
+1992,Old (41–60),Male,6,29.18,439,12.1,1,5,SportyBet,Yes,No,Yes,9,High,No,Port Harcourt
+1993,Youth (18–25),Female,20,35.42,631,17.9,6,9,BetKing,Yes,No,No,6,High,No,Ibadan
+1994,Adult (26–40),Female,11,40.6,651,20,2,10,NairaBet,No,Yes,No,8,Low,Yes,Enugu
+1995,Youth (18–25),Male,8,25.96,612,18.2,15,8,Bet9ja,Yes,No,Yes,11,High,No,Kano
+1996,Old (41–60),Female,15,30.41,641,27,18,4,BetKing,Yes,Yes,Yes,8,High,Yes,Lagos
+1997,Old (41–60),Female,22,57.7,657,18.5,4,7,Betway,Yes,Yes,Yes,11,Medium,Yes,Port Harcourt
+1998,Old (41–60),Female,24,12.91,591,22.9,19,7,Betway,Yes,No,No,9,Low,Yes,Enugu
+1999,Youth (18–25),Male,25,42.85,1199,15.1,6,4,Betway,No,Yes,No,4,Low,Yes,Enugu
+2000,Youth (18–25),Female,6,37.04,904,32.2,20,4,SportyBet,No,No,No,2,Low,Yes,Lagos
