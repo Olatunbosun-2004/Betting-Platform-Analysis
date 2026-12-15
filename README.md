@@ -55,10 +55,12 @@ The dashboard is available in the [View Betting Addiction Dashboard (PDF)](./Das
 
 ## Project Files
 
-- `excel-dashboard.xlsx` – Excel workbook containing the dataset, pivot tables and dashboard.
-- `betting-addiction-dataset.csv` – Dataset used for the analysis.
-- `Dashboard.pdf` – PDF version of the dashboard.
+## Project Files
 
+- 📊 [Excel Dashboard and Workbook](./excel-dashboard.xlsx) – Contains the dataset, pivot tables and dashboard.
+- 📁 [Download Dataset (CSV)](./betting-addiction-dataset.csv) – Raw dataset used for the analysis.
+- 📄 [View Dashboard (PDF)](./Dashboard.pdf) – PDF version of the completed dashboard.
+  
 ## Conclusion
 
 This project provided an opportunity to apply Excel skills to a real-world data analysis topic. Through data organization, analysis and visualization, I explored patterns in betting activities across different platforms, age groups and locations in Nigeria.
