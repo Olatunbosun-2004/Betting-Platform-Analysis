@@ -51,7 +51,11 @@ The dashboard presents the following key indicators:
 
 ## Dashboard Preview
 
-The dashboard is available in the [View Betting Addiction Dashboard (PDF)](./Dashboard.pdf) file included in this repository.
+![Betting Addiction Among Nigerians Dashboard](./dashboard-preview.png)
+
+Click below to view or download the full dashboard:
+
+[View Betting Addiction Dashboard (PDF)](./Dashboard.pdf)
 
 ## Project Files
 
